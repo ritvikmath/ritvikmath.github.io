@@ -15,7 +15,7 @@ search_terms: stock market sectors sector rotation ETF total return heatmap S&P 
   <a class="back-link" href="{{ '/experiments/' | relative_url }}">← All experiments</a>
   <p class="eyebrow"><span></span> Sector performance</p>
   <h1>{{ page.title }}</h1>
-  <p class="experiment-status experiment-status-static experiment-auto-status">Auto-updating · Rolling returns through <strong>{{ study.end | date: '%B %-d, %Y' }}</strong></p>
+  <p class="experiment-status experiment-status-static experiment-auto-status">Live · Rolling returns through <strong>{{ study.end | date: '%B %-d, %Y' }}</strong></p>
 </header>
 <div class="article-content" markdown="1">
 
