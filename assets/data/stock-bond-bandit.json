@@ -9,7 +9,7 @@
   "last_completed_quarter": "2026-10-01",
   "starting_value": 1000.0,
   "base_quarterly_contribution": 1000.0,
-  "final_quarterly_contribution": 0.0,
+  "final_quarterly_contribution": 1768.74,
   "total_contributed": 116078.43291404609,
   "starting_age": 22.0,
   "ending_age": 44.15,
@@ -5017,7 +5017,7 @@
     "end_cpi": 337.476,
     "cumulative_inflation_percent": 76.87,
     "base_quarterly_contribution": 1000.0,
-    "final_quarterly_contribution": 0.0,
+    "final_quarterly_contribution": 1768.74,
     "contribution_policy": "The quarterly contribution starts at $1,000 and changes in proportion to CPI."
   }
 }

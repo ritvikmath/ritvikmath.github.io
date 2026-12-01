@@ -330,6 +330,7 @@ def run_backtest(closes, cpi):
 
     # The current quarter is not learned from until it closes, but every portfolio
     # is marked to the latest daily close so the published values remain current.
+    final_contribution = points[-1]["quarterly_contribution"]
     market_date = closes.index[-1]
     if pending is not None and market_date > pending["execution_date"]:
         live_returns = {
@@ -347,7 +348,7 @@ def run_backtest(closes, cpi):
 
     start_date, end_date = first_entry, dates[-1]
     summary = {key: metrics(points, key, period_returns[key], contributions) for key in values}
-    inflation = contribution_inflation_summary(cpi, start_date, end_date, points[-1]["quarterly_contribution"])
+    inflation = contribution_inflation_summary(cpi, start_date, end_date, final_contribution)
     choices = {symbol: sum(decision["action"] == symbol for decision in decisions) for symbol in SYMBOLS}
     stock_weights = [decision["allocation"]["SPY"] for decision in decisions]
     return {
@@ -361,7 +362,7 @@ def run_backtest(closes, cpi):
         "last_completed_quarter": decisions[-1]["end"],
         "starting_value": STARTING_VALUE,
         "base_quarterly_contribution": BASE_QUARTERLY_CONTRIBUTION,
-        "final_quarterly_contribution": points[-1]["quarterly_contribution"],
+        "final_quarterly_contribution": final_contribution,
         "total_contributed": contributions,
         "starting_age": STARTING_AGE,
         "ending_age": round(STARTING_AGE + (market_date - start_date).days / 365.25, 2),

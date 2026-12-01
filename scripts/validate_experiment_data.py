@@ -43,6 +43,14 @@ def main():
 
     stock_bond = load("stock-bond-bandit.json")
     increasing(stock_bond["points"], "stock/bond bandit")
+    latest_deposit = next(
+        point["quarterly_contribution"]
+        for point in reversed(stock_bond["points"])
+        if point["quarterly_contribution"] > 0
+    )
+    if any(section["final_quarterly_contribution"] != latest_deposit
+           for section in (stock_bond, stock_bond["inflation"])):
+        raise ValueError("Stock/bond contribution summary must match the latest actual deposit")
     if stock_bond["backtest_end"] > stock_bond["market_date"]:
         raise ValueError("Completed stock/bond quarter exceeds market date")
 
