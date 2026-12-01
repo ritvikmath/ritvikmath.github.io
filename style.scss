@@ -488,7 +488,7 @@ body {
 @media (prefers-reduced-motion: no-preference) {
   .experiment-auto-label::before,
   .experiment-auto-status::before {
-    animation: experiment-auto-pulse 1.6s ease-out 3;
+    animation: experiment-auto-pulse 1.6s ease-out infinite;
   }
 }
 @keyframes experiment-auto-pulse {
