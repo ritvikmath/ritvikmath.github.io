@@ -362,6 +362,7 @@ body {
 .experiment-archive-header h1 { margin: 0; font: 500 clamp(52px, 6vw, 72px)/1 var(--serif); letter-spacing: -.035em; }
 .experiment-archive-header > p:last-child { max-width: 610px; margin: 18px 0 0; color: var(--muted); font-size: 15px; }
 .experiment-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
+.experiment-card .card-meta { font-size: 12px; line-height: 1.35; gap: 0.4rem 0.75rem; flex-wrap: wrap; }
 .experiment-card-visual { padding: 24px; background-color: #e9eef2; background-image: linear-gradient(rgba(49,95,186,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(49,95,186,.1) 1px, transparent 1px); background-size: 22px 22px; }
 .comparison-sketch { position: absolute; inset: 25px 18px; width: calc(100% - 36px); height: calc(100% - 50px); overflow: visible; }
 .comparison-baseline { stroke: rgba(39,47,59,.25); stroke-width: 1; stroke-dasharray: 4 5; }
@@ -466,6 +467,7 @@ body {
 .experiment-header > p:not(.eyebrow) { max-width: 680px; margin: 23px auto 0; color: var(--muted); font-size: 16px; line-height: 1.75; }
 .experiment-status { width: fit-content; max-width: 100%; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 7px; margin: 25px auto 0; padding: 8px 11px; border: 1px solid var(--line); background: rgba(255,253,248,.72); color: var(--muted); font: 10px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .05em; }
 .experiment-status > span { width: 7px; height: 7px; border-radius: 50%; background: #49a77e; box-shadow: 0 0 0 3px rgba(73,167,126,.12); }
+.experiment-status.experiment-auto-status { font-size: clamp(12px, 1.5vw, 14px); }
 .experiment-status strong { color: var(--ink); font-weight: 500; }
 .experiment-status time { color: var(--ink); font-weight: 500; }
 .experiment-auto-label {
