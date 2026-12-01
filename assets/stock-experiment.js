@@ -414,7 +414,7 @@
 
   function loadMarketData() {
     const baseUrl = marketCanvas.dataset.marketDataUrl || '/assets/data/stock-bandit-1y.json';
-    fetch(baseUrl)
+    fetch(baseUrl, { cache: 'no-store' })
       .then(function (response) { if (!response.ok) throw new Error('Market data request failed'); return response.json(); })
       .then(function (payload) {
         if (payload.experiment !== 'adaptive-stock-bandit' || !payload.points || !payload.allocation_points || payload.series.length !== 12) {

@@ -182,8 +182,8 @@ def build():
             "positive_bps": round(positive_total * 10000, 3),
             "negative_bps": round(negative_total * 10000, 3),
         },
-        "top_positive": [clean(item) for item in records[:12]],
-        "top_negative": [clean(item) for item in records[-12:][::-1]],
+        "top_positive": [clean(item) for item in positive[:12]],
+        "top_negative": [clean(item) for item in negative[-12:][::-1]],
         "constituents": [clean(item) for item in records],
         "method": {
             "weight_source": "State Street SPY fund holdings",

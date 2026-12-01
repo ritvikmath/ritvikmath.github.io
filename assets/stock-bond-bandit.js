@@ -38,7 +38,7 @@
 
   function buildInterface() {
     const endingAge = Math.round(data.ending_age);
-    document.querySelector('#sb-period').textContent = 'Age ' + data.starting_age.toFixed(0) + ' to ' + endingAge;
+    document.querySelector('#sb-period').textContent = fullDate.format(parseDate(data.market_date));
     const cards = document.querySelector('#sb-scorecards');
     const keys = ['bandit', 'allocation', 'spy', 'balanced', 'agg'];
     cards.innerHTML = keys.map(function (key) {
@@ -174,7 +174,7 @@
   regime.addEventListener('pointermove', regimeMove); regime.addEventListener('pointerleave', leaveRegime);
   window.addEventListener('resize', resize, { passive: true });
 
-  fetch(growth.dataset.source).then(function (response) { if (!response.ok) throw new Error('Experiment data unavailable'); return response.json(); }).then(function (payload) {
+  fetch(growth.dataset.source, { cache: 'no-store' }).then(function (response) { if (!response.ok) throw new Error('Experiment data unavailable'); return response.json(); }).then(function (payload) {
     if (payload.experiment !== 'stock-bond-contextual-bandit') throw new Error('Unexpected experiment data');
     data = payload; buildInterface(); resize();
   }).catch(function (error) { document.querySelector('#sb-result-note').textContent = error.message; });

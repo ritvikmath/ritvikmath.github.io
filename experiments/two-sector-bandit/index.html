@@ -39,7 +39,7 @@ permalink: /experiments/two-sector-bandit/
         <article><span>02</span><h4>The Performance Chaser</h4><p>If one sector beats every other sector by at least 1.5 percentage points, put 60% into that week's winner.</p></article>
         <article><span>03</span><h4>The Dip Buyer</h4><p>If one sector loses at least 2% and trails the next-worst sector by at least 1 percentage point, put 60% into the sector that just fell.</p></article>
       </div>
-      <p>If nothing triggers a rule, it does nothing. The remaining 40% is divided evenly among the other four sectors. Every choice uses last week's returns, and every trade costs 0.10% of the money moved.</p>
+      <p>If nothing triggers a rule, it keeps its previous target weights. When a rule puts 60% into one sector, the remaining 40% is divided evenly among the other four. The simulation charges 0.10% on turnover between target weights. It does not charge for trades needed to restore those weights after prices drift.</p>
     </section>
   </section>
 
@@ -65,7 +65,8 @@ permalink: /experiments/two-sector-bandit/
 
   <section class="experiment-method" aria-labelledby="two-stock-method-heading">
     <p class="notebook-kicker">inside the model</p><h2 id="two-stock-method-heading">So How Does the Bandit Choose?</h2>
-    <p class="method-intro">The model can divide the money among all five sectors, but it must keep at least 5% in each one. It estimates which sectors are more likely to do well next week, turns those predictions into a split, and tries not to completely rearrange the portfolio every Friday.</p>
+    <p class="method-intro">The model can divide the money among all five sectors, but it must keep at least 5% in each one. It estimates which sectors are more likely to do well next week, turns those predictions into a split, and tries not to completely rearrange the portfolio after each period.</p>
+    <p>Here a week means five trading sessions, not a calendar week. The last period can be shorter. The simulation uses a closing price both to finish measuring the signal and to enter the next allocation, an optimistic assumption. A tradable test would use the next available price.</p>
     <ol class="method-steps">
       <li><span>01</span><div><h3>Start With What We Know</h3><p>Before each week, the model compares every sector's four-week return, thirteen-week return, volatility, and drawdown with the average of the other sectors. Everything comes from prices that were already known at the time.</p></div></li>
       <li><span>02</span><div><h3>Make Five Predictions</h3><p>An online ridge regression estimates how each sector might perform relative to the five-sector average next week. The model starts with equal allocations and learns only after each week is finished.</p></div></li>
@@ -90,4 +91,4 @@ permalink: /experiments/two-sector-bandit/
     <p>The three profiles are intentionally simplified trading rules, not diagnoses of real investors. Their ideas echo research on <a href="https://www.aeaweb.org/conference/2018/preliminary/paper/f29rn7fR" target="_blank" rel="noopener">loss aversion ↗</a>, <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1993.tb04702.x" target="_blank" rel="noopener">buying recent winners ↗</a>, and <a href="https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1985.tb05004.x" target="_blank" rel="noopener">market overreaction and reversals ↗</a>. Barber and Odean’s study also found that <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/0022-1082.00226" target="_blank" rel="noopener">frequent individual trading was associated with worse performance ↗</a>. <a href="https://www.jmlr.org/papers/v21/19-650.html" target="_blank" rel="noopener">Krishnamurthy et al. study contextual bandits with continuous actions ↗</a>, while <a href="https://www.web.stanford.edu/~boyd/papers/portfolio.html" target="_blank" rel="noopener">Boyd et al. incorporate transaction costs into portfolio optimization ↗</a>. Adjusted daily prices come from Yahoo Finance and refresh after completed market sessions. This experiment is for education and is not investment advice.</p>
   </section>
 </article>
-<script src="{{ site.baseurl }}/assets/two-sector-bandit.js" defer></script>
+<script src="{{ site.baseurl }}/assets/two-sector-bandit.js?v=20261201-1" defer></script>

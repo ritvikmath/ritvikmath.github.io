@@ -68,8 +68,33 @@ def main():
         raise ValueError("Attribution coverage is below 99.5%")
     if abs(sum(item["weight_pct"] for item in attribution["constituents"]) - 100) > 0.1:
         raise ValueError("Attribution opening weights do not sum to 100%")
+    for key, sign in (("top_positive", 1), ("top_negative", -1)):
+        if any(sign * item["contribution_bps"] < 0 for item in attribution[key]):
+            raise ValueError(f"Attribution {key} includes a contribution with the opposite sign")
+    if abs(sum(item["contribution_bps"] for item in attribution["constituents"])
+           - snapshot["basket_return_pct"] * 100) > 0.3:
+        raise ValueError("Attribution contributions do not reconcile with the basket return")
 
-    print("Validated all five experiment datasets.")
+    sector_returns = json.loads((ROOT / "_data" / "sector_returns.json").read_text(encoding="utf-8"))
+    end = date.fromisoformat(sector_returns["end"])
+    starts = [date.fromisoformat(start) for start in sector_returns["starts"]]
+    if len(starts) != 6 or starts != sorted(set(starts), reverse=True) or starts[0] >= end:
+        raise ValueError("Sector return windows must be distinct and precede the closing date")
+    if sector_returns["rows"][0]["ticker"] != "SPY":
+        raise ValueError("Sector return benchmark must be first")
+    for fund in sector_returns["rows"]:
+        if len(fund["cells"]) != len(starts) or not math.isfinite(fund["close"]) or fund["close"] <= 0:
+            raise ValueError(f"Invalid sector return history for {fund['ticker']}")
+        for cell in fund["cells"]:
+            start, value = cell["close"], cell["value"]
+            if start is None and value is None and cell["label"] == "N/A":
+                continue
+            if (start is None or value is None or start <= 0 or not math.isfinite(start)
+                    or not math.isclose(value, 100 * (fund["close"] / start - 1), abs_tol=1e-7)
+                    or cell["label"] != f"{value:+.1f}%"):
+                raise ValueError(f"Invalid sector return for {fund['ticker']}")
+
+    print("Validated all six experiment datasets.")
 
 
 if __name__ == "__main__":

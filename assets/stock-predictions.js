@@ -28,9 +28,12 @@
       metricCard('Up or down', pct(metrics.direction_accuracy), 'direction correct') +
       metricCard('Majority baseline', pct(metrics.majority_accuracy), 'always guess the common class');
     const lift = metrics.balanced_accuracy - 25;
-    const directionGap = Math.abs(metrics.direction_accuracy - 50);
-    const directionVerdict = directionGap < 0.1 ? 'effectively a coin flip' : 'only ' + directionGap.toFixed(1) + ' point' + (directionGap.toFixed(1) === '1.0' ? '' : 's') + ' from a coin flip';
-    document.querySelector('#prediction-verdict').innerHTML = '<strong>Bottom line:</strong> the four-way model scores ' + lift.toFixed(1) + ' points above balanced chance, but its up-or-down result is ' + directionVerdict + '. This suggests a small classification pattern, but not a dependable trading edge.';
+    const comparison = (gap) => Math.abs(gap) < 0.05 ? 'matches' :
+      'is ' + Math.abs(gap).toFixed(1) + ' percentage points ' + (gap > 0 ? 'above' : 'below');
+    document.querySelector('#prediction-verdict').textContent =
+      'Four-class balanced accuracy ' + comparison(lift) + ' the 25% chance reference. Direction accuracy ' +
+      comparison(metrics.direction_accuracy - 50) + ' a 50% coin-flip reference. ' +
+      'Neither comparison measures returns after trading costs.';
   }
 
   function renderConfusion() {
@@ -58,12 +61,12 @@
 
   function renderImportance() {
     const container = document.querySelector('#feature-importance');
-    const maximum = Math.max.apply(null, data.feature_importance.map(function (item) { return item.importance; }).concat([0.001]));
+    const maximum = Math.max.apply(null, data.feature_importance.map(function (item) { return Math.max(0, item.importance); }).concat([0.001]));
     container.innerHTML = '<h3>Held-out permutation importance</h3><p>Drop in balanced accuracy when shuffled</p>';
     data.feature_importance.slice(0, 10).forEach(function (item, index) {
       const row = document.createElement('div');
       row.className = 'importance-row';
-      row.innerHTML = '<span>' + String(index + 1).padStart(2, '0') + '</span><strong>' + item.label + '</strong><div><i style="width:' + (item.importance / maximum * 100) + '%"></i></div><small>' + item.importance.toFixed(2) + ' pts</small>';
+      row.innerHTML = '<span>' + String(index + 1).padStart(2, '0') + '</span><strong>' + item.label + '</strong><div><i style="width:' + (Math.max(0, item.importance) / maximum * 100) + '%"></i></div><small>' + item.importance.toFixed(2) + ' pts</small>';
       container.appendChild(row);
     });
   }
@@ -143,7 +146,7 @@
   chart.addEventListener('pointerleave', function () { selected = -1; tooltip.hidden = true; requestDraw(); });
   window.addEventListener('resize', resize, { passive: true });
 
-  fetch('/assets/data/stock-direction-xgb.json')
+  fetch(chart.dataset.source, { cache: 'no-store' })
     .then(function (response) { if (!response.ok) throw new Error('Prediction data unavailable'); return response.json(); })
     .then(function (payload) {
       if (payload.experiment !== 'stock-direction-xgboost') throw new Error('Unexpected prediction dataset');
@@ -154,6 +157,7 @@
       renderMetrics(); renderConfusion(); renderStockAccuracy(); renderImportance(); resize();
     })
     .catch(function (error) {
-      document.querySelector('#prediction-metrics').innerHTML = '<p class="market-source">' + error.message + '</p>';
+      document.querySelector('#prediction-metrics').textContent = error.message;
+      document.querySelector('#prediction-market-date').textContent = 'Data unavailable';
     });
 }());

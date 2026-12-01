@@ -136,7 +136,7 @@
     allocationTooltip.querySelector('time').textContent = date.format(parseDate(item.date)) + ' allocation';
     allocationTooltip.querySelector('div').innerHTML = data.assets.map(function (asset) {
       return '<span><i style="background:' + colors[asset.id] + '"></i>' + asset.symbol + ' <strong>' + item.weights[asset.id].toFixed(1) + '%</strong></span>';
-    }).join('') + '<span>Portfolio return that week <strong>' + signed(item.weekly_return) + '</strong></span>';
+    }).join('') + '<span>Period return before trading costs <strong>' + signed(item.weekly_return) + '</strong></span>';
     allocationTooltip.hidden = false;
     const desiredLeft = event.clientX - rect.left + 12;
     allocationTooltip.style.left = Math.max(8, Math.min(allocationWidth - allocationTooltip.offsetWidth - 8, desiredLeft)) + 'px';
