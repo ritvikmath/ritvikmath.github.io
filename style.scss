@@ -468,6 +468,33 @@ body {
 .experiment-status > span { width: 7px; height: 7px; border-radius: 50%; background: #49a77e; box-shadow: 0 0 0 3px rgba(73,167,126,.12); }
 .experiment-status strong { color: var(--ink); font-weight: 500; }
 .experiment-status time { color: var(--ink); font-weight: 500; }
+.experiment-auto-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #246549;
+  white-space: nowrap;
+}
+.experiment-auto-label::before,
+.experiment-auto-status::before {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #27845c;
+  box-shadow: 0 0 0 2px rgba(39,132,92,.18);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .experiment-auto-label::before,
+  .experiment-auto-status::before {
+    animation: experiment-auto-pulse 1.6s ease-out 3;
+  }
+}
+@keyframes experiment-auto-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(39,132,92,.45); }
+  80%, 100% { box-shadow: 0 0 0 7px rgba(39,132,92,0); }
+}
 .market-panel { position: relative; padding: 34px 36px 27px; border: 1px solid #cfc8ba; background: rgba(255,253,248,.9); box-shadow: 5px 7px 0 rgba(49,70,100,.07); }
 .market-panel:before { content: ""; position: absolute; top: -8px; left: 50%; width: 72px; height: 17px; transform: translateX(-50%) rotate(-1deg); background: rgba(220,175,68,.42); }
 .market-panel-header { display: flex; align-items: end; justify-content: space-between; gap: 30px; padding-bottom: 25px; border-bottom: 1px dashed var(--line); }
