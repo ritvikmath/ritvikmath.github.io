@@ -1,18 +1,18 @@
 {
   "experiment": "stock-bond-contextual-bandit",
   "live_evaluation": true,
-  "generated_at": "2026-12-01T14:02:16+00:00",
+  "generated_at": "2026-12-02T22:51:33+00:00",
   "data_start": "2003-09-29",
   "backtest_start": "2004-10-04",
   "backtest_end": "2026-10-01",
-  "market_date": "2026-11-30",
+  "market_date": "2026-12-02",
   "last_completed_quarter": "2026-10-01",
   "starting_value": 1000.0,
   "base_quarterly_contribution": 1000.0,
   "final_quarterly_contribution": 1768.74,
   "total_contributed": 116078.43291404609,
   "starting_age": 22.0,
-  "ending_age": 44.15,
+  "ending_age": 44.16,
   "assets": [
     {
       "symbol": "SPY",
@@ -121,10 +121,10 @@
       "quarterly_contribution": 1021.49,
       "contributed": 4040.88,
       "bandit": 4159.22,
-      "allocation": 4141.9,
-      "spy": 4151.55,
-      "agg": 4127.06,
-      "balanced": 4141.9
+      "allocation": 4141.89,
+      "spy": 4151.56,
+      "agg": 4127.05,
+      "balanced": 4141.89
     },
     {
       "date": "2005-10-03",
@@ -132,20 +132,20 @@
       "quarterly_contribution": 1043.5,
       "contributed": 5084.38,
       "bandit": 5293.57,
-      "allocation": 5232.76,
+      "allocation": 5232.75,
       "spy": 5285.74,
-      "agg": 5153.31,
-      "balanced": 5232.76
+      "agg": 5153.3,
+      "balanced": 5232.75
     },
     {
       "date": "2006-01-03",
       "age": 23.25,
       "quarterly_contribution": 1044.55,
       "contributed": 6128.93,
-      "bandit": 6606.76,
+      "bandit": 6606.75,
       "allocation": 6452.52,
       "spy": 6598.53,
-      "agg": 6236.97,
+      "agg": 6236.96,
       "balanced": 6452.52
     },
     {
@@ -153,198 +153,198 @@
       "age": 23.49,
       "quarterly_contribution": 1051.89,
       "contributed": 7180.82,
-      "bandit": 7811.54,
-      "allocation": 7564.33,
-      "spy": 7803.12,
+      "bandit": 7811.53,
+      "allocation": 7564.32,
+      "spy": 7803.11,
       "agg": 7217.14,
-      "balanced": 7564.33
+      "balanced": 7564.32
     },
     {
       "date": "2006-07-03",
       "age": 23.74,
       "quarterly_contribution": 1063.42,
       "contributed": 8244.23,
-      "bandit": 8743.62,
-      "allocation": 8536.31,
-      "spy": 8735.34,
+      "bandit": 8743.6,
+      "allocation": 8536.3,
+      "spy": 8735.33,
       "agg": 8252.47,
-      "balanced": 8539.66
+      "balanced": 8539.65
     },
     {
       "date": "2006-10-02",
       "age": 23.99,
       "quarterly_contribution": 1058.18,
       "contributed": 9302.41,
-      "bandit": 10168.18,
-      "allocation": 10009.39,
-      "spy": 10246.91,
+      "bandit": 10168.16,
+      "allocation": 10009.38,
+      "spy": 10246.89,
       "agg": 9665.05,
-      "balanced": 10010.47
+      "balanced": 10010.46
     },
     {
       "date": "2007-01-03",
       "age": 24.25,
       "quarterly_contribution": 1066.23,
       "contributed": 10368.64,
-      "bandit": 11364.75,
-      "allocation": 11540.08,
-      "spy": 11989.12,
-      "agg": 10855.18,
-      "balanced": 11524.26
+      "bandit": 11364.73,
+      "allocation": 11540.06,
+      "spy": 11989.1,
+      "agg": 10855.17,
+      "balanced": 11524.25
     },
     {
       "date": "2007-04-02",
       "age": 24.49,
       "quarterly_contribution": 1079.16,
       "contributed": 11447.8,
-      "bandit": 12517.01,
-      "allocation": 12718.56,
-      "spy": 13157.47,
-      "agg": 12049.53,
-      "balanced": 12703.78
+      "bandit": 12516.98,
+      "allocation": 12718.54,
+      "spy": 13157.45,
+      "agg": 12049.51,
+      "balanced": 12703.76
     },
     {
       "date": "2007-07-02",
       "age": 24.74,
       "quarterly_contribution": 1088.07,
       "contributed": 12535.87,
-      "bandit": 14367.66,
-      "allocation": 14274.09,
-      "spy": 15047.15,
-      "agg": 13080.62,
-      "balanced": 14232.2
+      "bandit": 14367.64,
+      "allocation": 14274.07,
+      "spy": 15047.12,
+      "agg": 13080.6,
+      "balanced": 14232.18
     },
     {
       "date": "2007-10-01",
       "age": 24.99,
       "quarterly_contribution": 1096.38,
       "contributed": 13632.25,
-      "bandit": 15809.74,
-      "allocation": 15661.67,
-      "spy": 16409.44,
-      "agg": 14505.13,
-      "balanced": 15622.29
+      "bandit": 15809.71,
+      "allocation": 15661.65,
+      "spy": 16409.4,
+      "agg": 14505.12,
+      "balanced": 15622.27
     },
     {
       "date": "2008-01-02",
       "age": 25.24,
       "quarterly_contribution": 1112.02,
       "contributed": 14744.28,
-      "bandit": 16045.91,
-      "allocation": 16422.95,
-      "spy": 16627.91,
-      "agg": 16090.37,
-      "balanced": 16427.76
+      "bandit": 16045.88,
+      "allocation": 16422.91,
+      "spy": 16627.87,
+      "agg": 16090.35,
+      "balanced": 16427.73
     },
     {
       "date": "2008-04-01",
       "age": 25.49,
       "quarterly_contribution": 1121.29,
       "contributed": 15865.57,
-      "bandit": 17285.64,
-      "allocation": 17052.43,
-      "spy": 16879.84,
-      "agg": 17346.65,
-      "balanced": 17088.84
+      "bandit": 17285.6,
+      "allocation": 17052.41,
+      "spy": 16879.8,
+      "agg": 17346.63,
+      "balanced": 17088.82
     },
     {
       "date": "2008-07-01",
       "age": 25.74,
       "quarterly_contribution": 1147.88,
       "contributed": 17013.45,
-      "bandit": 17446.35,
-      "allocation": 17607.62,
-      "spy": 17079.65,
-      "agg": 18348.53,
-      "balanced": 17603.31
+      "bandit": 17446.31,
+      "allocation": 17607.59,
+      "spy": 17079.62,
+      "agg": 18348.51,
+      "balanced": 17603.28
     },
     {
       "date": "2008-10-01",
       "age": 25.99,
       "quarterly_contribution": 1137.29,
       "contributed": 18150.74,
-      "bandit": 18411.51,
-      "allocation": 17949.45,
-      "spy": 16938.04,
-      "agg": 19322.97,
-      "balanced": 17887.23
+      "bandit": 18411.48,
+      "allocation": 17949.42,
+      "spy": 16938.01,
+      "agg": 19322.96,
+      "balanced": 17887.21
     },
     {
       "date": "2009-01-02",
       "age": 26.25,
       "quarterly_contribution": 1110.76,
       "contributed": 19261.5,
-      "bandit": 20822.23,
-      "allocation": 18494.56,
-      "spy": 15302.45,
-      "agg": 21798.04,
-      "balanced": 17763.02
+      "bandit": 20822.2,
+      "allocation": 18494.54,
+      "spy": 15302.44,
+      "agg": 21798.03,
+      "balanced": 17763.01
     },
     {
       "date": "2009-04-01",
       "age": 26.49,
       "quarterly_contribution": 1114.83,
       "contributed": 20376.33,
-      "bandit": 21326.87,
-      "allocation": 18567.54,
-      "spy": 14569.82,
+      "bandit": 21326.85,
+      "allocation": 18567.52,
+      "spy": 14569.8,
       "agg": 22274.09,
-      "balanced": 17382.92
+      "balanced": 17382.91
     },
     {
       "date": "2009-07-01",
       "age": 26.74,
       "quarterly_contribution": 1125.4,
       "contributed": 21501.72,
-      "bandit": 24836.92,
-      "allocation": 20570.34,
-      "spy": 17340.54,
-      "agg": 23842.48,
-      "balanced": 19824.4
+      "bandit": 24836.91,
+      "allocation": 20570.32,
+      "spy": 17340.53,
+      "agg": 23842.46,
+      "balanced": 19824.39
     },
     {
       "date": "2009-10-01",
       "age": 26.99,
       "quarterly_contribution": 1134.74,
       "contributed": 22636.47,
-      "bandit": 29746.69,
-      "allocation": 23358.25,
-      "spy": 21110.92,
-      "agg": 25872.97,
-      "balanced": 23064.96
+      "bandit": 29746.68,
+      "allocation": 23358.22,
+      "spy": 21110.91,
+      "agg": 25872.94,
+      "balanced": 23064.95
     },
     {
       "date": "2010-01-04",
       "age": 27.25,
       "quarterly_contribution": 1139.87,
       "contributed": 23776.34,
-      "bandit": 34209.85,
-      "allocation": 25793.12,
+      "bandit": 34209.84,
+      "allocation": 25793.06,
       "spy": 24609.29,
-      "agg": 26929.33,
-      "balanced": 25721.14
+      "agg": 26929.28,
+      "balanced": 25721.11
     },
     {
       "date": "2010-04-01",
       "age": 27.49,
       "quarterly_contribution": 1139.43,
       "contributed": 24915.77,
-      "bandit": 35654.68,
-      "allocation": 27646.61,
-      "spy": 26756.9,
-      "agg": 28336.37,
-      "balanced": 27595.05
+      "bandit": 35654.64,
+      "allocation": 27646.52,
+      "spy": 26756.89,
+      "agg": 28336.28,
+      "balanced": 27595.01
     },
     {
       "date": "2010-07-01",
       "age": 27.74,
       "quarterly_contribution": 1140.49,
       "contributed": 26056.26,
-      "bandit": 38399.67,
-      "allocation": 27244.55,
-      "spy": 24402.7,
-      "agg": 30752.02,
-      "balanced": 27069.76
+      "bandit": 38399.63,
+      "allocation": 27244.51,
+      "spy": 24402.69,
+      "agg": 30751.94,
+      "balanced": 27069.73
     },
     {
       "date": "2010-10-01",
@@ -352,43 +352,43 @@
       "quarterly_contribution": 1147.98,
       "contributed": 27204.24,
       "bandit": 40407.46,
-      "allocation": 30345.95,
-      "spy": 28660.38,
-      "agg": 32588.58,
-      "balanced": 30529.94
+      "allocation": 30345.9,
+      "spy": 28660.35,
+      "agg": 32588.52,
+      "balanced": 30529.9
     },
     {
       "date": "2011-01-03",
       "age": 28.25,
       "quarterly_contribution": 1159.26,
       "contributed": 28363.5,
-      "bandit": 46483.28,
-      "allocation": 33204.06,
-      "spy": 33339.06,
-      "agg": 33253.59,
-      "balanced": 33753.38
+      "bandit": 46483.26,
+      "allocation": 33204.01,
+      "spy": 33339.02,
+      "agg": 33253.53,
+      "balanced": 33753.33
     },
     {
       "date": "2011-04-01",
       "age": 28.49,
       "quarterly_contribution": 1174.49,
       "contributed": 29537.99,
-      "bandit": 50128.14,
-      "allocation": 35474.27,
-      "spy": 36285.36,
-      "agg": 34495.69,
-      "balanced": 36031.62
+      "bandit": 50128.13,
+      "allocation": 35474.22,
+      "spy": 36285.33,
+      "agg": 34495.65,
+      "balanced": 36031.59
     },
     {
       "date": "2011-07-01",
       "age": 28.74,
       "quarterly_contribution": 1181.32,
       "contributed": 30719.31,
-      "bandit": 51807.5,
-      "allocation": 37161.57,
-      "spy": 37827.19,
-      "agg": 36400.3,
-      "balanced": 37729.93
+      "bandit": 51807.48,
+      "allocation": 37161.54,
+      "spy": 37827.15,
+      "agg": 36400.31,
+      "balanced": 37729.91
     },
     {
       "date": "2011-10-03",
@@ -397,8 +397,8 @@
       "contributed": 31907.73,
       "bandit": 55024.21,
       "allocation": 35411.22,
-      "spy": 32425.65,
-      "agg": 39051.67,
+      "spy": 32425.64,
+      "agg": 39051.7,
       "balanced": 35581.1
     },
     {
@@ -407,76 +407,76 @@
       "quarterly_contribution": 1194.14,
       "contributed": 33101.87,
       "bandit": 63976.94,
-      "allocation": 38871.65,
-      "spy": 38228.95,
-      "agg": 40576.74,
-      "balanced": 39930.46
+      "allocation": 38871.61,
+      "spy": 38228.93,
+      "agg": 40576.7,
+      "balanced": 39930.43
     },
     {
       "date": "2012-04-02",
       "age": 29.49,
       "quarterly_contribution": 1201.19,
       "contributed": 34303.06,
-      "bandit": 72573.61,
-      "allocation": 42271.14,
-      "spy": 43849.25,
-      "agg": 41974.34,
-      "balanced": 43978.44
+      "bandit": 72573.6,
+      "allocation": 42271.09,
+      "spy": 43849.22,
+      "agg": 41974.29,
+      "balanced": 43978.41
     },
     {
       "date": "2012-07-02",
       "age": 29.74,
       "quarterly_contribution": 1198.06,
       "contributed": 35501.12,
-      "bandit": 71694.69,
-      "allocation": 43228.81,
-      "spy": 43792.4,
-      "agg": 44262.52,
-      "balanced": 44878.2
+      "bandit": 71694.67,
+      "allocation": 43228.76,
+      "spy": 43792.36,
+      "agg": 44262.47,
+      "balanced": 44878.16
     },
     {
       "date": "2012-10-01",
       "age": 29.99,
       "quarterly_contribution": 1214.04,
       "contributed": 36715.15,
-      "bandit": 76931.76,
-      "allocation": 46113.26,
-      "spy": 47463.77,
-      "agg": 46128.05,
-      "balanced": 47867.42
+      "bandit": 76931.73,
+      "allocation": 46113.2,
+      "spy": 47463.73,
+      "agg": 46128.01,
+      "balanced": 47867.38
     },
     {
       "date": "2013-01-02",
       "age": 30.25,
       "quarterly_contribution": 1214.25,
       "contributed": 37929.4,
-      "bandit": 77929.8,
-      "allocation": 47770.99,
-      "spy": 49530.71,
-      "agg": 47258.71,
-      "balanced": 49562.94
+      "bandit": 77929.72,
+      "allocation": 47770.91,
+      "spy": 49530.64,
+      "agg": 47258.63,
+      "balanced": 49562.87
     },
     {
       "date": "2013-04-01",
       "age": 30.49,
       "quarterly_contribution": 1214.87,
       "contributed": 39144.27,
-      "bandit": 84950.7,
-      "allocation": 51178.48,
-      "spy": 54489.06,
-      "agg": 48722.22,
-      "balanced": 53129.66
+      "bandit": 84950.59,
+      "allocation": 51178.38,
+      "spy": 54488.97,
+      "agg": 48722.16,
+      "balanced": 53129.59
     },
     {
       "date": "2013-07-01",
       "age": 30.74,
       "quarterly_contribution": 1220.65,
       "contributed": 40364.92,
-      "bandit": 89093.17,
-      "allocation": 53005.37,
-      "spy": 57583.82,
-      "agg": 48749.92,
-      "balanced": 54926.38
+      "bandit": 89093.12,
+      "allocation": 53005.27,
+      "spy": 57583.77,
+      "agg": 48749.82,
+      "balanced": 54926.31
     },
     {
       "date": "2013-10-01",
@@ -484,317 +484,317 @@
       "quarterly_contribution": 1224.68,
       "contributed": 41589.6,
       "bandit": 95267.05,
-      "allocation": 56118.2,
-      "spy": 62007.33,
-      "agg": 50141.25,
-      "balanced": 58056.89
+      "allocation": 56118.11,
+      "spy": 62007.31,
+      "agg": 50141.16,
+      "balanced": 58056.84
     },
     {
       "date": "2014-01-02",
       "age": 31.25,
       "quarterly_contribution": 1233.17,
       "contributed": 42822.77,
-      "bandit": 96432.2,
-      "allocation": 60376.36,
-      "spy": 68640.45,
-      "agg": 51388.78,
-      "balanced": 62330.26
+      "bandit": 96432.21,
+      "allocation": 60376.23,
+      "spy": 68640.38,
+      "agg": 51388.69,
+      "balanced": 62330.19
     },
     {
       "date": "2014-04-01",
       "age": 31.49,
       "quarterly_contribution": 1239.35,
       "contributed": 44062.12,
-      "bandit": 100836.14,
-      "allocation": 63227.03,
-      "spy": 72203.32,
-      "agg": 53404.81,
-      "balanced": 65212.38
+      "bandit": 100836.08,
+      "allocation": 63226.87,
+      "spy": 72203.19,
+      "agg": 53404.72,
+      "balanced": 65212.28
     },
     {
       "date": "2014-07-01",
       "age": 31.74,
       "quarterly_contribution": 1244.75,
       "contributed": 45306.87,
-      "bandit": 106935.92,
-      "allocation": 66872.84,
-      "spy": 76924.49,
-      "agg": 55799.76,
-      "balanced": 68902.83
+      "bandit": 106935.8,
+      "allocation": 66872.66,
+      "spy": 76924.33,
+      "agg": 55799.71,
+      "balanced": 68902.72
     },
     {
       "date": "2014-10-01",
       "age": 31.99,
       "quarterly_contribution": 1244.39,
       "contributed": 46551.26,
-      "bandit": 107111.36,
-      "allocation": 68039.96,
-      "spy": 77399.93,
-      "agg": 57776.82,
-      "balanced": 70095.85
+      "bandit": 107111.28,
+      "allocation": 68039.82,
+      "spy": 77399.79,
+      "agg": 57776.8,
+      "balanced": 70095.77
     },
     {
       "date": "2015-01-02",
       "age": 32.25,
       "quarterly_contribution": 1230.33,
       "contributed": 47781.59,
-      "bandit": 115055.44,
-      "allocation": 72363.59,
-      "spy": 83481.7,
-      "agg": 60026.46,
-      "balanced": 74457.01
+      "bandit": 115055.37,
+      "allocation": 72363.45,
+      "spy": 83481.56,
+      "agg": 60026.45,
+      "balanced": 74456.93
     },
     {
       "date": "2015-04-01",
       "age": 32.49,
       "quarterly_contribution": 1238.06,
       "contributed": 49019.65,
-      "bandit": 119087.32,
-      "allocation": 75058.18,
-      "spy": 86746.89,
-      "agg": 62069.76,
-      "balanced": 77179.39
+      "bandit": 119087.2,
+      "allocation": 75058.01,
+      "spy": 86746.72,
+      "agg": 62069.75,
+      "balanced": 77179.29
     },
     {
       "date": "2015-07-01",
       "age": 32.74,
       "quarterly_contribution": 1247.56,
       "contributed": 50267.21,
-      "bandit": 121528.58,
-      "allocation": 76121.88,
-      "spy": 88863.98,
-      "agg": 61914.24,
-      "balanced": 78193.27
+      "bandit": 121528.45,
+      "allocation": 76121.69,
+      "spy": 88863.8,
+      "agg": 61914.18,
+      "balanced": 78193.15
     },
     {
       "date": "2015-10-01",
       "age": 32.99,
       "quarterly_contribution": 1245.98,
       "contributed": 51513.19,
-      "bandit": 114461.34,
-      "allocation": 74376.63,
-      "spy": 84031.17,
-      "agg": 64109.89,
-      "balanced": 76709.69
+      "bandit": 114461.23,
+      "allocation": 74376.46,
+      "spy": 84031.01,
+      "agg": 64109.83,
+      "balanced": 76709.58
     },
     {
       "date": "2016-01-04",
       "age": 33.25,
       "quarterly_contribution": 1245.56,
       "contributed": 52758.74,
-      "bandit": 119942.78,
-      "allocation": 76989.89,
-      "spy": 88386.49,
-      "agg": 64762.67,
-      "balanced": 79374.82
+      "bandit": 119942.61,
+      "allocation": 76989.68,
+      "spy": 88386.28,
+      "agg": 64762.61,
+      "balanced": 79374.68
     },
     {
       "date": "2016-04-01",
       "age": 33.49,
       "quarterly_contribution": 1252.58,
       "contributed": 54011.32,
-      "bandit": 125142.91,
-      "allocation": 80674.19,
-      "spy": 92548.03,
-      "agg": 67913.57,
-      "balanced": 83125.48
+      "bandit": 125142.81,
+      "allocation": 80674.03,
+      "spy": 92547.88,
+      "agg": 67913.56,
+      "balanced": 83125.39
     },
     {
       "date": "2016-07-01",
       "age": 33.74,
       "quarterly_contribution": 1258.39,
       "contributed": 55269.71,
-      "bandit": 129290.43,
-      "allocation": 83826.39,
-      "spy": 95943.05,
-      "agg": 70814.0,
-      "balanced": 86339.26
+      "bandit": 129290.33,
+      "allocation": 83826.22,
+      "spy": 95942.89,
+      "agg": 70813.99,
+      "balanced": 86339.17
     },
     {
       "date": "2016-10-03",
       "age": 34.0,
       "quarterly_contribution": 1266.99,
       "contributed": 56536.7,
-      "bandit": 135805.67,
-      "allocation": 87222.54,
-      "spy": 101104.63,
-      "agg": 71928.68,
-      "balanced": 89634.82
+      "bandit": 135805.6,
+      "allocation": 87222.36,
+      "spy": 101104.49,
+      "agg": 71928.66,
+      "balanced": 89634.73
     },
     {
       "date": "2017-01-03",
       "age": 34.25,
       "quarterly_contribution": 1276.82,
       "contributed": 57813.52,
-      "bandit": 144602.56,
-      "allocation": 90813.42,
-      "spy": 107979.99,
-      "agg": 71351.69,
-      "balanced": 92965.62
+      "bandit": 144602.46,
+      "allocation": 90813.17,
+      "spy": 107979.82,
+      "agg": 71351.61,
+      "balanced": 92965.5
     },
     {
       "date": "2017-04-03",
       "age": 34.5,
       "quarterly_contribution": 1279.84,
       "contributed": 59093.36,
-      "bandit": 147251.29,
-      "allocation": 94956.38,
-      "spy": 113917.66,
-      "agg": 73379.08,
-      "balanced": 97041.17
+      "bandit": 147251.19,
+      "allocation": 94956.1,
+      "spy": 113917.47,
+      "agg": 73379.0,
+      "balanced": 97041.03
     },
     {
       "date": "2017-07-03",
       "age": 34.74,
       "quarterly_contribution": 1280.1,
       "contributed": 60373.46,
-      "bandit": 150178.36,
-      "allocation": 98670.21,
-      "spy": 119024.92,
-      "agg": 75479.91,
-      "balanced": 100711.53
+      "bandit": 150178.29,
+      "allocation": 98669.94,
+      "spy": 119024.76,
+      "agg": 75479.85,
+      "balanced": 100711.42
     },
     {
       "date": "2017-10-02",
       "age": 34.99,
       "quarterly_contribution": 1292.59,
       "contributed": 61666.05,
-      "bandit": 152801.34,
-      "allocation": 103103.34,
-      "spy": 125613.62,
-      "agg": 77441.16,
-      "balanced": 105049.73
+      "bandit": 152801.37,
+      "allocation": 103103.05,
+      "spy": 125613.41,
+      "agg": 77441.14,
+      "balanced": 105049.63
     },
     {
       "date": "2018-01-02",
       "age": 35.25,
       "quarterly_contribution": 1304.29,
       "contributed": 62970.34,
-      "bandit": 154309.78,
-      "allocation": 108999.05,
-      "spy": 135504.0,
-      "agg": 78848.91,
-      "balanced": 110718.45
+      "bandit": 154309.8,
+      "allocation": 108998.74,
+      "spy": 135503.81,
+      "agg": 78848.89,
+      "balanced": 110718.36
     },
     {
       "date": "2018-04-02",
       "age": 35.49,
       "quarterly_contribution": 1311.46,
       "contributed": 64281.8,
-      "bandit": 153416.35,
-      "allocation": 106647.99,
-      "spy": 130819.19,
-      "agg": 79033.72,
-      "balanced": 108457.42
+      "bandit": 153416.41,
+      "allocation": 106647.71,
+      "spy": 130819.01,
+      "agg": 79033.73,
+      "balanced": 108457.34
     },
     {
       "date": "2018-07-02",
       "age": 35.74,
       "quarterly_contribution": 1316.64,
       "contributed": 65598.44,
-      "bandit": 161814.99,
-      "allocation": 111184.75,
-      "spy": 138311.7,
-      "agg": 80298.11,
-      "balanced": 112817.49
+      "bandit": 161815.04,
+      "allocation": 111184.43,
+      "spy": 138311.5,
+      "agg": 80298.12,
+      "balanced": 112817.4
     },
     {
       "date": "2018-10-01",
       "age": 35.99,
       "quarterly_contribution": 1324.8,
       "contributed": 66923.24,
-      "bandit": 176370.91,
-      "allocation": 118281.24,
-      "spy": 150945.83,
-      "agg": 81443.89,
-      "balanced": 119576.53
+      "bandit": 176370.93,
+      "allocation": 118280.84,
+      "spy": 150945.57,
+      "agg": 81443.9,
+      "balanced": 119576.43
     },
     {
       "date": "2019-01-02",
       "age": 36.25,
       "quarterly_contribution": 1323.69,
       "contributed": 68246.93,
-      "bandit": 153546.68,
-      "allocation": 110046.88,
-      "spy": 131602.68,
-      "agg": 84472.71,
-      "balanced": 112078.48
+      "bandit": 153546.73,
+      "allocation": 110046.63,
+      "spy": 131602.5,
+      "agg": 84472.74,
+      "balanced": 112078.41
     },
     {
       "date": "2019-04-01",
       "age": 36.49,
       "quarterly_contribution": 1337.7,
       "contributed": 69584.63,
-      "bandit": 181844.51,
-      "allocation": 123184.51,
-      "spy": 156047.53,
-      "agg": 87471.56,
-      "balanced": 126105.21
+      "bandit": 181844.52,
+      "allocation": 123184.17,
+      "spy": 156047.27,
+      "agg": 87471.63,
+      "balanced": 126105.13
     },
     {
       "date": "2019-07-01",
       "age": 36.74,
       "quarterly_contribution": 1340.68,
       "contributed": 70925.31,
-      "bandit": 190261.32,
-      "allocation": 129024.33,
-      "spy": 163460.5,
-      "agg": 91662.62,
-      "balanced": 132033.9
+      "bandit": 190261.38,
+      "allocation": 129023.98,
+      "spy": 163460.27,
+      "agg": 91662.64,
+      "balanced": 132033.8
     },
     {
       "date": "2019-10-01",
       "age": 36.99,
       "quarterly_contribution": 1347.77,
       "contributed": 72273.09,
-      "bandit": 190430.78,
-      "allocation": 130934.97,
-      "spy": 163795.94,
-      "agg": 95087.08,
-      "balanced": 134087.58
+      "bandit": 190430.84,
+      "allocation": 130934.63,
+      "spy": 163795.72,
+      "agg": 95087.11,
+      "balanced": 134087.49
     },
     {
       "date": "2020-01-02",
       "age": 37.24,
       "quarterly_contribution": 1358.11,
       "contributed": 73631.19,
-      "bandit": 217179.19,
-      "allocation": 143434.99,
-      "spy": 186993.1,
-      "agg": 96587.92,
-      "balanced": 146253.0
+      "bandit": 217179.23,
+      "allocation": 143434.59,
+      "spy": 186992.83,
+      "agg": 96587.93,
+      "balanced": 146252.89
     },
     {
       "date": "2020-04-01",
       "age": 37.49,
       "quarterly_contribution": 1341.89,
       "contributed": 74973.08,
-      "bandit": 223007.12,
-      "allocation": 124809.69,
-      "spy": 144944.76,
-      "agg": 100023.6,
-      "balanced": 128500.97
+      "bandit": 223007.16,
+      "allocation": 124809.38,
+      "spy": 144944.58,
+      "agg": 100023.61,
+      "balanced": 128500.88
     },
     {
       "date": "2020-07-01",
       "age": 37.74,
       "quarterly_contribution": 1354.05,
       "contributed": 76327.13,
-      "bandit": 277267.77,
-      "allocation": 141565.15,
-      "spy": 180865.27,
-      "agg": 104709.91,
-      "balanced": 149954.37
+      "bandit": 277267.84,
+      "allocation": 141564.87,
+      "spy": 180865.06,
+      "agg": 104710.02,
+      "balanced": 149954.33
     },
     {
       "date": "2020-10-01",
       "age": 37.99,
       "quarterly_contribution": 1364.36,
       "contributed": 77691.48,
-      "bandit": 301862.06,
-      "allocation": 148440.0,
-      "spy": 197382.81,
-      "agg": 106457.6,
+      "bandit": 301862.16,
+      "allocation": 148439.76,
+      "spy": 197382.6,
+      "agg": 106457.76,
       "balanced": 159076.36
     },
     {
@@ -802,54 +802,54 @@
       "age": 38.25,
       "quarterly_contribution": 1376.77,
       "contributed": 79068.25,
-      "bandit": 336262.43,
-      "allocation": 159308.14,
-      "spy": 220353.18,
-      "agg": 108435.11,
-      "balanced": 171253.94
+      "bandit": 336262.55,
+      "allocation": 159307.91,
+      "spy": 220352.96,
+      "agg": 108435.27,
+      "balanced": 171253.93
     },
     {
       "date": "2021-04-01",
       "age": 38.49,
       "quarterly_contribution": 1397.35,
       "contributed": 80465.6,
-      "bandit": 365362.84,
-      "allocation": 167337.95,
-      "spy": 239904.38,
-      "agg": 106768.98,
-      "balanced": 179181.28
+      "bandit": 365362.87,
+      "allocation": 167337.72,
+      "spy": 239904.08,
+      "agg": 106769.14,
+      "balanced": 179181.25
     },
     {
       "date": "2021-07-01",
       "age": 38.74,
       "quarterly_contribution": 1425.07,
       "contributed": 81890.67,
-      "bandit": 372191.64,
-      "allocation": 176045.92,
-      "spy": 256371.1,
-      "agg": 109881.63,
-      "balanced": 188479.84
+      "bandit": 372191.88,
+      "allocation": 176045.78,
+      "spy": 256370.86,
+      "agg": 109881.85,
+      "balanced": 188479.88
     },
     {
       "date": "2021-10-01",
       "age": 38.99,
       "quarterly_contribution": 1449.42,
       "contributed": 83340.09,
-      "bandit": 374907.29,
-      "allocation": 178061.99,
-      "spy": 258950.23,
-      "agg": 111476.02,
-      "balanced": 190527.05
+      "bandit": 374907.51,
+      "allocation": 178061.85,
+      "spy": 258949.96,
+      "agg": 111476.24,
+      "balanced": 190527.08
     },
     {
       "date": "2022-01-03",
       "age": 39.25,
       "quarterly_contribution": 1480.83,
       "contributed": 84820.92,
-      "bandit": 420774.79,
-      "allocation": 192075.93,
-      "spy": 291089.14,
-      "agg": 111826.82,
+      "bandit": 420775.03,
+      "allocation": 192075.84,
+      "spy": 291088.84,
+      "agg": 111827.0,
       "balanced": 204769.66
     },
     {
@@ -857,220 +857,220 @@
       "age": 39.49,
       "quarterly_contribution": 1512.37,
       "contributed": 86333.3,
-      "bandit": 401825.25,
-      "allocation": 183892.85,
-      "spy": 278446.1,
-      "agg": 107347.86,
-      "balanced": 195919.0
+      "bandit": 401825.42,
+      "allocation": 183892.77,
+      "spy": 278445.78,
+      "agg": 107348.06,
+      "balanced": 195919.01
     },
     {
       "date": "2022-07-01",
       "age": 39.74,
       "quarterly_contribution": 1545.67,
       "contributed": 87878.96,
-      "bandit": 338353.02,
-      "allocation": 164259.96,
-      "spy": 234937.41,
-      "agg": 104927.98,
-      "balanced": 175549.11
+      "bandit": 338353.17,
+      "allocation": 164259.83,
+      "spy": 234937.14,
+      "agg": 104928.21,
+      "balanced": 175549.15
     },
     {
       "date": "2022-10-03",
       "age": 40.0,
       "quarterly_contribution": 1561.88,
       "contributed": 89440.84,
-      "bandit": 327651.34,
-      "allocation": 158956.53,
-      "spy": 227984.01,
-      "agg": 101349.59,
-      "balanced": 169853.38
+      "bandit": 327651.46,
+      "allocation": 158956.44,
+      "spy": 227983.74,
+      "agg": 101349.86,
+      "balanced": 169853.45
     },
     {
       "date": "2023-01-03",
       "age": 40.25,
       "quarterly_contribution": 1574.53,
       "contributed": 91015.37,
-      "bandit": 333212.42,
-      "allocation": 162380.71,
-      "spy": 232332.43,
-      "agg": 104030.34,
-      "balanced": 173409.45
+      "bandit": 333212.48,
+      "allocation": 162380.6,
+      "spy": 232332.11,
+      "agg": 104030.62,
+      "balanced": 173409.5
     },
     {
       "date": "2023-04-03",
       "age": 40.49,
       "quarterly_contribution": 1587.24,
       "contributed": 92602.61,
-      "bandit": 359770.1,
-      "allocation": 172952.3,
-      "spy": 251330.31,
-      "agg": 108226.42,
-      "balanced": 184533.2
+      "bandit": 359770.13,
+      "allocation": 172952.22,
+      "spy": 251329.95,
+      "agg": 108226.75,
+      "balanced": 184533.27
     },
     {
       "date": "2023-07-03",
       "age": 40.74,
       "quarterly_contribution": 1596.48,
       "contributed": 94199.09,
-      "bandit": 393735.46,
-      "allocation": 183964.21,
-      "spy": 275539.24,
-      "agg": 107820.65,
-      "balanced": 194725.68
+      "bandit": 393735.5,
+      "allocation": 183964.1,
+      "spy": 275538.84,
+      "agg": 107820.92,
+      "balanced": 194725.72
     },
     {
       "date": "2023-10-02",
       "age": 40.99,
       "quarterly_contribution": 1612.66,
       "contributed": 95811.76,
-      "bandit": 381800.24,
-      "allocation": 179566.25,
-      "spy": 268252.22,
-      "agg": 105827.57,
-      "balanced": 189959.85
+      "bandit": 381800.31,
+      "allocation": 179566.16,
+      "spy": 268251.86,
+      "agg": 105827.84,
+      "balanced": 189959.9
     },
     {
       "date": "2024-01-02",
       "age": 41.24,
       "quarterly_contribution": 1623.16,
       "contributed": 97434.91,
-      "bandit": 413362.66,
-      "allocation": 200980.08,
-      "spy": 303583.48,
-      "agg": 115749.31,
-      "balanced": 211863.38
+      "bandit": 413362.81,
+      "allocation": 200980.02,
+      "spy": 303583.12,
+      "agg": 115749.62,
+      "balanced": 211863.47
     },
     {
       "date": "2024-04-01",
       "age": 41.49,
       "quarterly_contribution": 1640.58,
       "contributed": 99075.49,
-      "bandit": 410710.01,
-      "allocation": 217807.03,
-      "spy": 340836.57,
-      "agg": 116187.71,
-      "balanced": 227535.64
+      "bandit": 410710.12,
+      "allocation": 217806.93,
+      "spy": 340836.08,
+      "agg": 116188.0,
+      "balanced": 227535.69
     },
     {
       "date": "2024-07-01",
       "age": 41.74,
       "quarterly_contribution": 1643.44,
       "contributed": 100718.94,
-      "bandit": 413554.98,
-      "allocation": 227643.61,
-      "spy": 361044.11,
-      "agg": 118171.06,
-      "balanced": 236881.15
+      "bandit": 413555.06,
+      "allocation": 227643.54,
+      "spy": 361043.68,
+      "agg": 118171.34,
+      "balanced": 236881.24
     },
     {
       "date": "2024-10-01",
       "age": 41.99,
       "quarterly_contribution": 1654.25,
       "contributed": 102373.19,
-      "bandit": 439183.23,
-      "allocation": 239571.8,
-      "spy": 376741.45,
-      "agg": 126675.74,
-      "balanced": 249556.46
+      "bandit": 439183.24,
+      "allocation": 239571.7,
+      "spy": 376740.95,
+      "agg": 126676.03,
+      "balanced": 249556.51
     },
     {
       "date": "2025-01-02",
       "age": 42.25,
       "quarterly_contribution": 1671.7,
       "contributed": 104044.89,
-      "bandit": 454103.99,
-      "allocation": 243807.6,
-      "spy": 390166.99,
-      "agg": 124357.79,
-      "balanced": 252755.74
+      "bandit": 454103.95,
+      "allocation": 243807.47,
+      "spy": 390166.44,
+      "agg": 124358.04,
+      "balanced": 252755.76
     },
     {
       "date": "2025-04-01",
       "age": 42.49,
       "quarterly_contribution": 1678.73,
       "contributed": 105723.62,
-      "bandit": 469909.48,
-      "allocation": 239927.63,
-      "spy": 372538.38,
-      "agg": 130033.54,
-      "balanced": 250179.49
+      "bandit": 469909.4,
+      "allocation": 239927.5,
+      "spy": 372537.9,
+      "agg": 130033.79,
+      "balanced": 250179.51
     },
     {
       "date": "2025-07-01",
       "age": 42.74,
       "quarterly_contribution": 1688.52,
       "contributed": 107412.14,
-      "bandit": 516827.93,
-      "allocation": 258058.88,
-      "spy": 410493.43,
-      "agg": 132918.47,
-      "balanced": 267401.7
+      "bandit": 516827.9,
+      "allocation": 258058.78,
+      "spy": 410492.94,
+      "agg": 132918.73,
+      "balanced": 267401.75
     },
     {
       "date": "2025-10-01",
       "age": 42.99,
       "quarterly_contribution": 1699.4,
       "contributed": 109111.54,
-      "bandit": 560054.45,
-      "allocation": 274314.37,
-      "spy": 445175.98,
-      "agg": 137993.59,
-      "balanced": 284709.01
+      "bandit": 560054.53,
+      "allocation": 274314.32,
+      "spy": 445175.53,
+      "agg": 137993.86,
+      "balanced": 284709.1
     },
     {
       "date": "2026-01-02",
       "age": 43.25,
       "quarterly_contribution": 1711.68,
       "contributed": 110823.21,
-      "bandit": 564254.83,
-      "allocation": 280753.19,
-      "spy": 457510.31,
-      "agg": 140457.21,
-      "balanced": 291117.44
+      "bandit": 564254.95,
+      "allocation": 280753.18,
+      "spy": 457509.94,
+      "agg": 140457.5,
+      "balanced": 291117.57
     },
     {
       "date": "2026-04-01",
       "age": 43.49,
       "quarterly_contribution": 1742.18,
       "contributed": 112565.39,
-      "bandit": 540277.2,
-      "allocation": 273768.39,
-      "spy": 438835.39,
-      "agg": 142104.27,
-      "balanced": 284985.82
+      "bandit": 540277.32,
+      "allocation": 273768.37,
+      "spy": 438835.03,
+      "agg": 142104.56,
+      "balanced": 284985.95
     },
     {
       "date": "2026-07-01",
       "age": 43.74,
       "quarterly_contribution": 1744.3,
       "contributed": 114309.69,
-      "bandit": 617689.2,
-      "allocation": 302225.41,
-      "spy": 502040.11,
-      "agg": 144225.43,
-      "balanced": 310980.38
+      "bandit": 617689.27,
+      "allocation": 302225.38,
+      "spy": 502039.65,
+      "agg": 144225.72,
+      "balanced": 310980.51
     },
     {
       "date": "2026-10-01",
       "age": 43.99,
       "quarterly_contribution": 1768.74,
       "contributed": 116078.43,
-      "bandit": 636963.27,
-      "allocation": 307434.38,
-      "spy": 518036.68,
-      "agg": 141321.12,
-      "balanced": 314006.61
+      "bandit": 636963.35,
+      "allocation": 307434.35,
+      "spy": 518036.22,
+      "agg": 141321.39,
+      "balanced": 314006.72
     },
     {
-      "date": "2026-11-30",
-      "age": 44.15,
+      "date": "2026-12-02",
+      "age": 44.16,
       "quarterly_contribution": 0.0,
       "contributed": 116078.43,
-      "bandit": 606573.34,
-      "allocation": 298937.79,
-      "spy": 493320.81,
-      "agg": 144758.78,
-      "balanced": 308073.03
+      "bandit": 611489.43,
+      "allocation": 299746.23,
+      "spy": 497318.52,
+      "agg": 143269.33,
+      "balanced": 308203.2
     }
   ],
   "decisions": [
@@ -1142,7 +1142,7 @@
       "best_action": "AGG",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.09529,
+        "SPY": 0.0953,
         "AGG": 0.08358
       },
       "estimates": {
@@ -1191,7 +1191,7 @@
       },
       "estimates": {
         "SPY": 0.03382,
-        "AGG": -0.00085
+        "AGG": -0.00086
       },
       "bonuses": {
         "SPY": 0.05523,
@@ -1231,7 +1231,7 @@
       "correct_choice": true,
       "scores": {
         "SPY": 0.07363,
-        "AGG": 0.05718
+        "AGG": 0.05717
       },
       "estimates": {
         "SPY": 0.02901,
@@ -1322,7 +1322,7 @@
         "AGG": 0.0555
       },
       "estimates": {
-        "SPY": 0.03262,
+        "SPY": 0.03261,
         "AGG": -0.00092
       },
       "bonuses": {
@@ -1335,7 +1335,7 @@
         "relative_volatility_3m": 0.3182,
         "stock_drawdown_12m": -0.0114,
         "stock_bond_correlation_6m": 0.007,
-        "relative_trend_10m": 0.1794
+        "relative_trend_10m": 0.1793
       }
     },
     {
@@ -1422,7 +1422,7 @@
         "relative_momentum_12m": 0.1983,
         "relative_volatility_3m": 0.3692,
         "stock_drawdown_12m": -0.107,
-        "stock_bond_correlation_6m": 0.1509,
+        "stock_bond_correlation_6m": 0.1508,
         "relative_trend_10m": 0.0966
       }
     },
@@ -1454,7 +1454,7 @@
         "AGG": 0.06425
       },
       "estimates": {
-        "SPY": 0.02355,
+        "SPY": 0.02354,
         "AGG": 0.01641
       },
       "bonuses": {
@@ -1531,7 +1531,7 @@
       "allocation_return": 3.68,
       "allocation_turnover": 0.0,
       "allocation_target": 65.84,
-      "allocation_confidence": 56.17,
+      "allocation_confidence": 56.18,
       "predicted_excess_return": 1.81,
       "spy_return": 6.09,
       "agg_return": -0.47,
@@ -1554,7 +1554,7 @@
         "relative_momentum_12m": 0.0987,
         "relative_volatility_3m": 0.4137,
         "stock_drawdown_12m": -0.0757,
-        "stock_bond_correlation_6m": -0.1404,
+        "stock_bond_correlation_6m": -0.1403,
         "relative_trend_10m": 0.1111
       }
     },
@@ -1596,9 +1596,9 @@
       "context": {
         "relative_momentum_3m": 0.3123,
         "relative_momentum_12m": 0.3056,
-        "relative_volatility_3m": 0.3017,
+        "relative_volatility_3m": 0.3016,
         "stock_drawdown_12m": -0.0358,
-        "stock_bond_correlation_6m": 0.0149,
+        "stock_bond_correlation_6m": 0.015,
         "relative_trend_10m": 0.2573
       }
     },
@@ -1642,7 +1642,7 @@
         "relative_momentum_12m": 0.2631,
         "relative_volatility_3m": 0.5886,
         "stock_drawdown_12m": -0.0008,
-        "stock_bond_correlation_6m": -0.2063,
+        "stock_bond_correlation_6m": -0.2062,
         "relative_trend_10m": 0.1586
       }
     },
@@ -1723,14 +1723,14 @@
       },
       "bonuses": {
         "SPY": 0.07271,
-        "AGG": 0.06172
+        "AGG": 0.06171
       },
       "context": {
         "relative_momentum_3m": -0.3366,
         "relative_momentum_12m": -0.1752,
         "relative_volatility_3m": 0.6921,
         "stock_drawdown_12m": -0.3933,
-        "stock_bond_correlation_6m": -0.5325,
+        "stock_bond_correlation_6m": -0.5324,
         "relative_trend_10m": -0.3212
       }
     },
@@ -1762,7 +1762,7 @@
         "AGG": 0.07627
       },
       "estimates": {
-        "SPY": -0.01077,
+        "SPY": -0.01076,
         "AGG": 0.00893
       },
       "bonuses": {
@@ -1811,7 +1811,7 @@
       },
       "bonuses": {
         "SPY": 0.08127,
-        "AGG": 0.07638
+        "AGG": 0.07637
       },
       "context": {
         "relative_momentum_3m": -0.264,
@@ -1850,7 +1850,7 @@
         "AGG": 0.18585
       },
       "estimates": {
-        "SPY": -0.04204,
+        "SPY": -0.04205,
         "AGG": 0.06901
       },
       "bonuses": {
@@ -1938,7 +1938,7 @@
         "AGG": 0.10158
       },
       "estimates": {
-        "SPY": 0.0531,
+        "SPY": 0.05309,
         "AGG": 0.02501
       },
       "bonuses": {
@@ -1950,7 +1950,7 @@
         "relative_momentum_12m": -0.6562,
         "relative_volatility_3m": 0.7617,
         "stock_drawdown_12m": -0.9152,
-        "stock_bond_correlation_6m": -0.0423,
+        "stock_bond_correlation_6m": -0.0424,
         "relative_trend_10m": 0.0643
       }
     },
@@ -1965,8 +1965,8 @@
       "return": 11.17,
       "net_return": 11.17,
       "allocation": {
-        "SPY": 51.17,
-        "AGG": 48.83
+        "SPY": 51.16,
+        "AGG": 48.84
       },
       "allocation_return": 5.54,
       "allocation_turnover": 13.69,
@@ -1994,7 +1994,7 @@
         "relative_momentum_12m": -0.4209,
         "relative_volatility_3m": 0.4867,
         "stock_drawdown_12m": -0.1851,
-        "stock_bond_correlation_6m": -0.2737,
+        "stock_bond_correlation_6m": -0.2738,
         "relative_trend_10m": 0.4376
       }
     },
@@ -2031,14 +2031,14 @@
       },
       "bonuses": {
         "SPY": 0.04966,
-        "AGG": 0.05896
+        "AGG": 0.05897
       },
       "context": {
         "relative_momentum_3m": 0.4598,
         "relative_momentum_12m": 0.42,
         "relative_volatility_3m": 0.4881,
         "stock_drawdown_12m": 0.0,
-        "stock_bond_correlation_6m": -0.3457,
+        "stock_bond_correlation_6m": -0.3458,
         "relative_trend_10m": 0.5523
       }
     },
@@ -2082,7 +2082,7 @@
         "relative_momentum_12m": 0.8304,
         "relative_volatility_3m": 0.4504,
         "stock_drawdown_12m": 0.0,
-        "stock_bond_correlation_6m": -0.2599,
+        "stock_bond_correlation_6m": -0.26,
         "relative_trend_10m": 0.4082
       }
     },
@@ -2146,7 +2146,7 @@
       },
       "allocation_return": 5.6,
       "allocation_turnover": 4.56,
-      "allocation_target": 56.16,
+      "allocation_target": 56.17,
       "allocation_confidence": 50.29,
       "predicted_excess_return": -1.3,
       "spy_return": 12.28,
@@ -2258,7 +2258,7 @@
         "relative_momentum_12m": 0.1771,
         "relative_volatility_3m": 0.3812,
         "stock_drawdown_12m": -0.0199,
-        "stock_bond_correlation_6m": -0.2074,
+        "stock_bond_correlation_6m": -0.2073,
         "relative_trend_10m": 0.4918
       }
     },
@@ -2279,7 +2279,7 @@
       "allocation_return": -7.91,
       "allocation_turnover": 5.16,
       "allocation_target": 50.44,
-      "allocation_confidence": 54.55,
+      "allocation_confidence": 54.56,
       "predicted_excess_return": -3.34,
       "spy_return": -17.42,
       "agg_return": 4.02,
@@ -2374,7 +2374,7 @@
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.13294,
+        "SPY": 0.13295,
         "AGG": 0.07779
       },
       "estimates": {
@@ -2390,7 +2390,7 @@
         "relative_momentum_12m": -0.1029,
         "relative_volatility_3m": 0.9022,
         "stock_drawdown_12m": -0.1666,
-        "stock_bond_correlation_6m": -0.5135,
+        "stock_bond_correlation_6m": -0.5134,
         "relative_trend_10m": -0.0288
       }
     },
@@ -2418,7 +2418,7 @@
       "best_action": "AGG",
       "correct_choice": false,
       "scores": {
-        "SPY": 0.08806,
+        "SPY": 0.08807,
         "AGG": 0.06877
       },
       "estimates": {
@@ -2434,8 +2434,8 @@
         "relative_momentum_12m": 0.0208,
         "relative_volatility_3m": 0.2679,
         "stock_drawdown_12m": 0.0,
-        "stock_bond_correlation_6m": -0.5635,
-        "relative_trend_10m": 0.456
+        "stock_bond_correlation_6m": -0.5636,
+        "relative_trend_10m": 0.4559
       }
     },
     {
@@ -2475,7 +2475,7 @@
       },
       "context": {
         "relative_momentum_3m": -0.2167,
-        "relative_momentum_12m": -0.0704,
+        "relative_momentum_12m": -0.0703,
         "relative_volatility_3m": 0.5479,
         "stock_drawdown_12m": -0.1086,
         "stock_bond_correlation_6m": -0.4725,
@@ -2506,7 +2506,7 @@
       "best_action": "SPY",
       "correct_choice": false,
       "scores": {
-        "SPY": 0.05609,
+        "SPY": 0.0561,
         "AGG": 0.0578
       },
       "estimates": {
@@ -2638,7 +2638,7 @@
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.06245,
+        "SPY": 0.06244,
         "AGG": 0.05843
       },
       "estimates": {
@@ -2710,7 +2710,7 @@
       "action": "SPY",
       "reason": "LinUCB",
       "switched": true,
-      "return": 3.39,
+      "return": 3.38,
       "net_return": 3.28,
       "allocation": {
         "SPY": 61.77,
@@ -2721,16 +2721,16 @@
       "allocation_target": 63.49,
       "allocation_confidence": 57.17,
       "predicted_excess_return": 1.03,
-      "spy_return": 3.39,
+      "spy_return": 3.38,
       "agg_return": 1.51,
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.06382,
+        "SPY": 0.06381,
         "AGG": 0.05764
       },
       "estimates": {
-        "SPY": 0.02609,
+        "SPY": 0.02608,
         "AGG": 0.02248
       },
       "bonuses": {
@@ -2742,7 +2742,7 @@
         "relative_momentum_12m": 0.5913,
         "relative_volatility_3m": 0.3078,
         "stock_drawdown_12m": -0.0319,
-        "stock_bond_correlation_6m": 0.158,
+        "stock_bond_correlation_6m": 0.1579,
         "relative_trend_10m": 0.4083
       }
     },
@@ -2806,7 +2806,7 @@
       },
       "allocation_return": -0.12,
       "allocation_turnover": 0.0,
-      "allocation_target": 59.35,
+      "allocation_target": 59.34,
       "allocation_confidence": 67.77,
       "predicted_excess_return": -0.16,
       "spy_return": -1.0,
@@ -3065,8 +3065,8 @@
       "return": 3.29,
       "net_return": 3.29,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 3.16,
       "allocation_turnover": 4.59,
@@ -3094,7 +3094,7 @@
         "relative_momentum_12m": -0.0058,
         "relative_volatility_3m": 0.462,
         "stock_drawdown_12m": -0.1462,
-        "stock_bond_correlation_6m": -0.3349,
+        "stock_bond_correlation_6m": -0.335,
         "relative_trend_10m": -0.0528
       }
     },
@@ -3109,8 +3109,8 @@
       "return": 2.31,
       "net_return": 2.31,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 2.35,
       "allocation_turnover": 0.0,
@@ -3153,8 +3153,8 @@
       "return": 4.06,
       "net_return": 4.06,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 2.54,
       "allocation_turnover": 0.0,
@@ -3166,7 +3166,7 @@
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.05126,
+        "SPY": 0.05127,
         "AGG": 0.04171
       },
       "estimates": {
@@ -3175,7 +3175,7 @@
       },
       "bonuses": {
         "SPY": 0.01904,
-        "AGG": 0.02904
+        "AGG": 0.02905
       },
       "context": {
         "relative_momentum_3m": -0.0044,
@@ -3197,8 +3197,8 @@
       "return": 5.54,
       "net_return": 5.54,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 2.65,
       "allocation_turnover": 0.0,
@@ -3241,8 +3241,8 @@
       "return": 1.05,
       "net_return": 0.95,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 3.15,
       "allocation_turnover": 0.0,
@@ -3285,8 +3285,8 @@
       "return": 1.12,
       "net_return": 1.12,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 2.56,
       "allocation_turnover": 0.0,
@@ -3329,8 +3329,8 @@
       "return": 0.89,
       "net_return": 0.89,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 3.18,
       "allocation_turnover": 0.0,
@@ -3373,8 +3373,8 @@
       "return": 0.13,
       "net_return": 0.13,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 4.45,
       "allocation_turnover": 0.0,
@@ -3417,8 +3417,8 @@
       "return": -1.43,
       "net_return": -1.43,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": -3.36,
       "allocation_turnover": 0.0,
@@ -3434,7 +3434,7 @@
         "AGG": 0.03851
       },
       "estimates": {
-        "SPY": 0.01756,
+        "SPY": 0.01757,
         "AGG": 0.01643
       },
       "bonuses": {
@@ -3461,8 +3461,8 @@
       "return": 4.72,
       "net_return": 4.62,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 3.02,
       "allocation_turnover": 0.0,
@@ -3505,8 +3505,8 @@
       "return": 8.18,
       "net_return": 8.18,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": 5.19,
       "allocation_turnover": 0.0,
@@ -3549,13 +3549,13 @@
       "return": -13.69,
       "net_return": -13.69,
       "allocation": {
-        "SPY": 64.46,
-        "AGG": 35.54
+        "SPY": 64.45,
+        "AGG": 35.55
       },
       "allocation_return": -8.08,
       "allocation_turnover": 0.0,
       "allocation_target": 68.68,
-      "allocation_confidence": 72.08,
+      "allocation_confidence": 72.09,
       "predicted_excess_return": 2.13,
       "spy_return": -13.69,
       "agg_return": 2.09,
@@ -3578,7 +3578,7 @@
         "relative_momentum_12m": 0.3916,
         "relative_volatility_3m": 0.1983,
         "stock_drawdown_12m": -0.006,
-        "stock_bond_correlation_6m": -0.1337,
+        "stock_bond_correlation_6m": -0.1338,
         "relative_trend_10m": 0.2758
       }
     },
@@ -3659,7 +3659,7 @@
       },
       "bonuses": {
         "SPY": 0.02417,
-        "AGG": 0.03662
+        "AGG": 0.03661
       },
       "context": {
         "relative_momentum_3m": 0.5261,
@@ -3752,9 +3752,9 @@
       "context": {
         "relative_momentum_3m": -0.1154,
         "relative_momentum_12m": -0.1586,
-        "relative_volatility_3m": 0.446,
-        "stock_drawdown_12m": -0.0819,
-        "stock_bond_correlation_6m": -0.3002,
+        "relative_volatility_3m": 0.4459,
+        "stock_drawdown_12m": -0.0818,
+        "stock_bond_correlation_6m": -0.3003,
         "relative_trend_10m": -0.0037
       }
     },
@@ -3842,7 +3842,7 @@
         "relative_momentum_12m": -0.4161,
         "relative_volatility_3m": 1.5665,
         "stock_drawdown_12m": -0.894,
-        "stock_bond_correlation_6m": 0.1422,
+        "stock_bond_correlation_6m": 0.1421,
         "relative_trend_10m": -0.8142
       }
     },
@@ -3870,7 +3870,7 @@
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.14812,
+        "SPY": 0.14811,
         "AGG": 0.08287
       },
       "estimates": {
@@ -3930,7 +3930,7 @@
         "relative_momentum_12m": 0.2511,
         "relative_volatility_3m": 0.578,
         "stock_drawdown_12m": -0.18,
-        "stock_bond_correlation_6m": 0.1381,
+        "stock_bond_correlation_6m": 0.1382,
         "relative_trend_10m": 0.2835
       }
     },
@@ -3959,7 +3959,7 @@
       "correct_choice": true,
       "scores": {
         "SPY": 0.07487,
-        "AGG": 0.05302
+        "AGG": 0.05301
       },
       "estimates": {
         "SPY": 0.0473,
@@ -4060,7 +4060,7 @@
       "context": {
         "relative_momentum_3m": 0.2568,
         "relative_momentum_12m": 0.8267,
-        "relative_volatility_3m": 0.3193,
+        "relative_volatility_3m": 0.3194,
         "stock_drawdown_12m": 0.0,
         "stock_bond_correlation_6m": 0.2691,
         "relative_trend_10m": 0.5303
@@ -4106,7 +4106,7 @@
         "relative_momentum_12m": 0.6288,
         "relative_volatility_3m": 0.3169,
         "stock_drawdown_12m": -0.1292,
-        "stock_bond_correlation_6m": 0.0802,
+        "stock_bond_correlation_6m": 0.0801,
         "relative_trend_10m": 0.2222
       }
     },
@@ -4236,7 +4236,7 @@
       "context": {
         "relative_momentum_3m": -0.4576,
         "relative_momentum_12m": -0.0142,
-        "relative_volatility_3m": 0.8022,
+        "relative_volatility_3m": 0.8023,
         "stock_drawdown_12m": -0.6534,
         "stock_bond_correlation_6m": 0.1502,
         "relative_trend_10m": -0.2646
@@ -4618,7 +4618,7 @@
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.04416,
+        "SPY": 0.04415,
         "AGG": 0.04094
       },
       "estimates": {
@@ -4734,8 +4734,8 @@
       "action": "SPY",
       "reason": "LinUCB",
       "switched": false,
-      "return": 8.03,
-      "net_return": 8.03,
+      "return": 8.04,
+      "net_return": 8.04,
       "allocation": {
         "SPY": 56.63,
         "AGG": 43.37
@@ -4745,12 +4745,12 @@
       "allocation_target": 45.96,
       "allocation_confidence": 54.61,
       "predicted_excess_return": 5.85,
-      "spy_return": 8.03,
+      "spy_return": 8.04,
       "agg_return": 2.54,
       "best_action": "SPY",
       "correct_choice": true,
       "scores": {
-        "SPY": 0.11292,
+        "SPY": 0.11291,
         "AGG": 0.05151
       },
       "estimates": {
@@ -4927,7 +4927,7 @@
       "correct_choice": true,
       "scores": {
         "SPY": 0.06051,
-        "AGG": 0.04684
+        "AGG": 0.04683
       },
       "estimates": {
         "SPY": 0.03273,
@@ -4949,45 +4949,45 @@
   ],
   "summary": {
     "bandit": {
-      "terminal_value": 606573.34,
+      "terminal_value": 611489.43,
       "contributed": 116078.43,
-      "investment_gain": 490494.91,
+      "investment_gain": 495411.0,
       "annualized_return": 13.81,
       "annualized_volatility": 12.29,
       "max_drawdown": -23.15,
       "worst_quarter": -16.18
     },
     "allocation": {
-      "terminal_value": 298937.79,
+      "terminal_value": 299746.23,
       "contributed": 116078.43,
-      "investment_gain": 182859.36,
+      "investment_gain": 183667.8,
       "annualized_return": 7.76,
       "annualized_volatility": 9.36,
       "max_drawdown": -20.12,
       "worst_quarter": -13.92
     },
     "spy": {
-      "terminal_value": 493320.81,
+      "terminal_value": 497318.52,
       "contributed": 116078.43,
-      "investment_gain": 377242.38,
+      "investment_gain": 381240.09,
       "annualized_return": 10.91,
       "annualized_volatility": 16.2,
       "max_drawdown": -42.36,
       "worst_quarter": -23.2
     },
     "agg": {
-      "terminal_value": 144758.78,
+      "terminal_value": 143269.33,
       "contributed": 116078.43,
-      "investment_gain": 28680.35,
+      "investment_gain": 27190.9,
       "annualized_return": 2.74,
       "annualized_volatility": 4.66,
       "max_drawdown": -16.63,
       "worst_quarter": -5.36
     },
     "balanced": {
-      "terminal_value": 308073.03,
+      "terminal_value": 308203.2,
       "contributed": 116078.43,
-      "investment_gain": 191994.6,
+      "investment_gain": 192124.77,
       "annualized_return": 7.95,
       "annualized_volatility": 9.95,
       "max_drawdown": -25.56,

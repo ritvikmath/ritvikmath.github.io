@@ -1,12 +1,12 @@
 {
-  "end": "2026-11-30",
+  "end": "2026-12-02",
   "starts": [
-    "2026-10-30",
-    "2026-08-28",
-    "2026-05-29",
-    "2025-11-28",
-    "2024-11-29",
-    "2021-11-30"
+    "2026-11-02",
+    "2026-09-02",
+    "2026-06-02",
+    "2025-12-02",
+    "2024-12-02",
+    "2021-12-02"
   ],
   "windows": [
     "1 month",
@@ -26,49 +26,49 @@
       "reason": "Large US companies in the S&P 500.",
       "cells": [
         {
-          "value": -3.01698892,
-          "label": "-3.0%",
-          "close": 755.719970703125,
-          "color": "#f3ebe6",
+          "value": -1.76040296,
+          "label": "-1.8%",
+          "close": 752.0999755859375,
+          "color": "#f5efea",
           "ink": "#000"
         },
         {
-          "value": -4.49860571,
-          "label": "-4.5%",
-          "close": 767.4442749023438,
-          "color": "#f1e7e2",
+          "value": -3.19740514,
+          "label": "-3.2%",
+          "close": 763.2646484375,
+          "color": "#f3ebe5",
           "ink": "#000"
         },
         {
-          "value": -2.62362085,
-          "label": "-2.6%",
-          "close": 752.6671142578125,
-          "color": "#f4ece7",
+          "value": -2.23377836,
+          "label": "-2.2%",
+          "close": 755.7415771484375,
+          "color": "#f4eee8",
           "ink": "#000"
         },
         {
-          "value": 8.4047393,
-          "label": "+8.4%",
-          "close": 676.0958862304688,
-          "color": "#dae5dc",
+          "value": 9.58156445,
+          "label": "+9.6%",
+          "close": 674.2557373046875,
+          "color": "#d7e3da",
           "ink": "#000"
         },
         {
-          "value": 24.44342677,
-          "label": "+24.4%",
-          "close": 588.9583740234375,
-          "color": "#bad1c5",
+          "value": 25.22752641,
+          "label": "+25.2%",
+          "close": 590.0140380859375,
+          "color": "#b9d0c4",
           "ink": "#000"
         },
         {
-          "value": 72.01204698,
-          "label": "+72.0%",
-          "close": 426.08642578125,
-          "color": "#7aa895",
+          "value": 72.70860439,
+          "label": "+72.7%",
+          "close": 427.8072814941406,
+          "color": "#79a795",
           "ink": "#000"
         }
       ],
-      "close": 732.9199829101562
+      "close": 738.8599853515625
     },
     {
       "group": "Sectors",
@@ -77,49 +77,49 @@
       "reason": "S&P 500 companies classified as information technology.",
       "cells": [
         {
-          "value": -9.83788588,
-          "label": "-9.8%",
-          "close": 179.50999450683594,
-          "color": "#ecdbd7",
+          "value": -5.82596362,
+          "label": "-5.8%",
+          "close": 174.22000122070312,
+          "color": "#f0e4df",
           "ink": "#000"
         },
         {
-          "value": -12.73688328,
-          "label": "-12.7%",
-          "close": 185.4735565185547,
-          "color": "#ead6d2",
+          "value": -10.53297094,
+          "label": "-10.5%",
+          "close": 183.38600158691406,
+          "color": "#ecdad5",
           "ink": "#000"
         },
         {
-          "value": -15.0706254,
-          "label": "-15.1%",
-          "close": 190.5701141357422,
-          "color": "#e8d2ce",
+          "value": -17.02874646,
+          "label": "-17.0%",
+          "close": 197.74319458007812,
+          "color": "#e7cfcb",
           "ink": "#000"
         },
         {
-          "value": 13.67492963,
-          "label": "+13.7%",
-          "close": 142.3796844482422,
-          "color": "#ceddd3",
+          "value": 14.00731916,
+          "label": "+14.0%",
+          "close": 143.9118194580078,
+          "color": "#cdddd3",
           "ink": "#000"
         },
         {
-          "value": 40.08770701,
-          "label": "+40.1%",
-          "close": 115.5347671508789,
-          "color": "#a2c2b3",
+          "value": 40.6730739,
+          "label": "+40.7%",
+          "close": 116.63213348388672,
+          "color": "#a2c1b2",
           "ink": "#000"
         },
         {
-          "value": 99.07696772,
-          "label": "+99.1%",
-          "close": 81.30021667480469,
-          "color": "#5d9580",
+          "value": 102.74494516,
+          "label": "+102.7%",
+          "close": 80.9243392944336,
+          "color": "#59937d",
           "ink": "#000"
         }
       ],
-      "close": 161.85000610351562
+      "close": 164.07000732421875
     },
     {
       "group": "Sectors",
@@ -128,49 +128,49 @@
       "reason": "S&P 500 drugmakers, health insurers, equipment makers and other health businesses.",
       "cells": [
         {
-          "value": -0.84924115,
-          "label": "-0.8%",
-          "close": 184.8699951171875,
-          "color": "#f6f3ed",
+          "value": -0.41170625,
+          "label": "-0.4%",
+          "close": 184.60000610351562,
+          "color": "#f7f5ef",
           "ink": "#000"
         },
         {
-          "value": 7.50263818,
-          "label": "+7.5%",
-          "close": 170.5074462890625,
-          "color": "#dce6dd",
+          "value": 6.70342791,
+          "label": "+6.7%",
+          "close": 172.29061889648438,
+          "color": "#dee8df",
           "ink": "#000"
         },
         {
-          "value": 23.64555217,
-          "label": "+23.6%",
-          "close": 148.246337890625,
-          "color": "#bcd2c6",
+          "value": 26.61029308,
+          "label": "+26.6%",
+          "close": 145.2014617919922,
+          "color": "#b7cfc2",
           "ink": "#000"
         },
         {
-          "value": 18.21314631,
-          "label": "+18.2%",
-          "close": 155.05889892578125,
-          "color": "#c5d8cd",
+          "value": 21.08838396,
+          "label": "+21.1%",
+          "close": 151.82298278808594,
+          "color": "#c0d5c9",
           "ink": "#000"
         },
         {
-          "value": 28.68312941,
-          "label": "+28.7%",
-          "close": 142.4429168701172,
-          "color": "#b3ccbf",
+          "value": 29.29027556,
+          "label": "+29.3%",
+          "close": 142.19166564941406,
+          "color": "#b2ccbf",
           "ink": "#000"
         },
         {
-          "value": 53.26476528,
-          "label": "+53.3%",
-          "close": 119.59696197509766,
+          "value": 53.24373316,
+          "label": "+53.2%",
+          "close": 119.96575164794922,
           "color": "#91b6a6",
           "ink": "#000"
         }
       ],
-      "close": 183.3000030517578
+      "close": 183.83999633789062
     },
     {
       "group": "Sectors",
@@ -179,49 +179,49 @@
       "reason": "S&P 500 banks, insurers and other financial companies.",
       "cells": [
         {
-          "value": 0.63705649,
-          "label": "+0.6%",
-          "close": 56.5099983215332,
-          "color": "#f3f5ef",
+          "value": -0.60806512,
+          "label": "-0.6%",
+          "close": 57.560001373291016,
+          "color": "#f7f4ee",
           "ink": "#000"
         },
         {
-          "value": -1.7706174,
-          "label": "-1.8%",
-          "close": 57.89509963989258,
-          "color": "#f5efea",
+          "value": -0.42928137,
+          "label": "-0.4%",
+          "close": 57.45664978027344,
+          "color": "#f7f5ef",
           "ink": "#000"
         },
         {
-          "value": 11.03371208,
-          "label": "+11.0%",
-          "close": 51.21867752075195,
-          "color": "#d4e1d7",
+          "value": 11.95801016,
+          "label": "+12.0%",
+          "close": 51.09951400756836,
+          "color": "#d2e0d6",
           "ink": "#000"
         },
         {
-          "value": 8.31947866,
-          "label": "+8.3%",
-          "close": 52.502098083496094,
-          "color": "#dae5dc",
+          "value": 9.97755828,
+          "label": "+10.0%",
+          "close": 52.01970291137695,
+          "color": "#d6e3d9",
           "ink": "#000"
         },
         {
-          "value": 14.17163445,
-          "label": "+14.2%",
-          "close": 49.810970306396484,
-          "color": "#cdddd2",
+          "value": 16.00658326,
+          "label": "+16.0%",
+          "close": 49.316165924072266,
+          "color": "#c9dbd0",
           "ink": "#000"
         },
         {
-          "value": 63.2520048,
-          "label": "+63.3%",
-          "close": 34.83571243286133,
-          "color": "#84af9d",
+          "value": 61.25435386,
+          "label": "+61.3%",
+          "close": 35.478111267089844,
+          "color": "#87b09f",
           "ink": "#000"
         }
       ],
-      "close": 56.869998931884766
+      "close": 57.209999084472656
     },
     {
       "group": "Sectors",
@@ -230,49 +230,49 @@
       "reason": "S&P 500 oil, gas and energy services companies.",
       "cells": [
         {
-          "value": -11.13966838,
-          "label": "-11.1%",
-          "close": 70.0199966430664,
-          "color": "#ebd9d4",
+          "value": -5.36803065,
+          "label": "-5.4%",
+          "close": 67.25,
+          "color": "#f0e5e0",
           "ink": "#000"
         },
         {
-          "value": -0.14384634,
-          "label": "-0.1%",
-          "close": 62.30963134765625,
-          "color": "#f8f7f1",
+          "value": -1.66163505,
+          "label": "-1.7%",
+          "close": 64.71533203125,
+          "color": "#f5f0ea",
           "ink": "#000"
         },
         {
-          "value": 11.99363795,
-          "label": "+12.0%",
-          "close": 55.55672836303711,
-          "color": "#d1e0d6",
+          "value": 11.24907142,
+          "label": "+11.2%",
+          "close": 57.20497131347656,
+          "color": "#d3e1d7",
           "ink": "#000"
         },
         {
-          "value": 41.50140919,
-          "label": "+41.5%",
-          "close": 43.97129440307617,
-          "color": "#a0c0b1",
+          "value": 45.228541,
+          "label": "+45.2%",
+          "close": 43.820587158203125,
+          "color": "#9bbdae",
           "ink": "#000"
         },
         {
-          "value": 38.43337882,
-          "label": "+38.4%",
-          "close": 44.94580841064453,
-          "color": "#a5c3b5",
+          "value": 43.10574364,
+          "label": "+43.1%",
+          "close": 44.470611572265625,
+          "color": "#9ebfb0",
           "ink": "#000"
         },
         {
-          "value": 171.76606118,
-          "label": "+171.8%",
-          "close": 22.894691467285156,
-          "color": "#1a6a4e",
+          "value": 173.01712768,
+          "label": "+173.0%",
+          "close": 23.309892654418945,
+          "color": "#196a4d",
           "ink": "#fff"
         }
       ],
-      "close": 62.220001220703125
+      "close": 63.63999938964844
     },
     {
       "group": "Sectors",
@@ -281,49 +281,49 @@
       "reason": "S&P 500 manufacturers, transport and industrial service firms.",
       "cells": [
         {
-          "value": -0.26881539,
-          "label": "-0.3%",
-          "close": 167.39999389648438,
-          "color": "#f8f6f0",
+          "value": 0.68941024,
+          "label": "+0.7%",
+          "close": 169.7100067138672,
+          "color": "#f3f5ee",
           "ink": "#000"
         },
         {
-          "value": -5.49921273,
-          "label": "-5.5%",
-          "close": 176.66519165039062,
-          "color": "#f0e5e0",
+          "value": -0.83385586,
+          "label": "-0.8%",
+          "close": 172.31687927246094,
+          "color": "#f6f3ed",
           "ink": "#000"
         },
         {
-          "value": -3.07252006,
-          "label": "-3.1%",
-          "close": 172.24217224121094,
-          "color": "#f3ebe6",
+          "value": -1.39456335,
+          "label": "-1.4%",
+          "close": 173.29673767089844,
+          "color": "#f5f1eb",
           "ink": "#000"
         },
         {
-          "value": 9.86951706,
-          "label": "+9.9%",
-          "close": 151.95297241210938,
-          "color": "#d6e3d9",
+          "value": 13.14048209,
+          "label": "+13.1%",
+          "close": 151.03347778320312,
+          "color": "#cfded4",
           "ink": "#000"
         },
         {
-          "value": 19.07282342,
-          "label": "+19.1%",
-          "close": 140.20831298828125,
-          "color": "#c4d7cb",
+          "value": 22.77968996,
+          "label": "+22.8%",
+          "close": 139.17611694335938,
+          "color": "#bdd3c7",
           "ink": "#000"
         },
         {
-          "value": 78.57465202,
-          "label": "+78.6%",
-          "close": 93.49031066894531,
-          "color": "#73a390",
+          "value": 80.00949331,
+          "label": "+80.0%",
+          "close": 94.92832946777344,
+          "color": "#71a28f",
           "ink": "#000"
         }
       ],
-      "close": 166.9499969482422
+      "close": 170.8800048828125
     },
     {
       "group": "Sectors",
@@ -332,49 +332,49 @@
       "reason": "S&P 500 companies selling goods and services people can put off buying.",
       "cells": [
         {
-          "value": 4.25550683,
-          "label": "+4.3%",
-          "close": 115.37999725341797,
-          "color": "#e5ece4",
+          "value": 2.70818961,
+          "label": "+2.7%",
+          "close": 118.16000366210938,
+          "color": "#eaefe8",
           "ink": "#000"
         },
         {
-          "value": 2.85379779,
-          "label": "+2.9%",
-          "close": 116.9524154663086,
-          "color": "#e9efe8",
+          "value": 5.89177295,
+          "label": "+5.9%",
+          "close": 114.60758209228516,
+          "color": "#e0e9e1",
           "ink": "#000"
         },
         {
-          "value": -0.06192153,
-          "label": "-0.1%",
-          "close": 120.36453247070312,
-          "color": "#f9f8f2",
+          "value": 3.63947124,
+          "label": "+3.6%",
+          "close": 117.0982437133789,
+          "color": "#e7ede6",
           "ink": "#000"
         },
         {
-          "value": 2.57775998,
-          "label": "+2.6%",
-          "close": 117.26713562011719,
-          "color": "#eaf0e8",
+          "value": 3.49896006,
+          "label": "+3.5%",
+          "close": 117.25721740722656,
+          "color": "#e7eee6",
           "ink": "#000"
         },
         {
-          "value": 10.04622784,
-          "label": "+10.0%",
-          "close": 109.30860900878906,
+          "value": 10.06459928,
+          "label": "+10.1%",
+          "close": 110.26251983642578,
           "color": "#d6e2d9",
           "ink": "#000"
         },
         {
-          "value": 22.71079413,
-          "label": "+22.7%",
-          "close": 98.02723693847656,
-          "color": "#bdd3c7",
+          "value": 24.30699986,
+          "label": "+24.3%",
+          "close": 97.62925720214844,
+          "color": "#bad1c5",
           "ink": "#000"
         }
       ],
-      "close": 120.29000091552734
+      "close": 121.36000061035156
     },
     {
       "group": "Sectors",
@@ -383,49 +383,49 @@
       "reason": "S&P 500 producers and sellers of everyday goods.",
       "cells": [
         {
-          "value": 2.00179037,
-          "label": "+2.0%",
-          "close": 89.41999816894531,
-          "color": "#edf1ea",
+          "value": 0.92480053,
+          "label": "+0.9%",
+          "close": 90.83000183105469,
+          "color": "#f2f4ed",
           "ink": "#000"
         },
         {
-          "value": 7.44279438,
-          "label": "+7.4%",
-          "close": 84.89168548583984,
-          "color": "#dce6de",
+          "value": 7.88365983,
+          "label": "+7.9%",
+          "close": 84.97116088867188,
+          "color": "#dbe6dd",
           "ink": "#000"
         },
         {
-          "value": 11.50270543,
-          "label": "+11.5%",
-          "close": 81.80070495605469,
-          "color": "#d3e0d7",
+          "value": 13.54409391,
+          "label": "+13.5%",
+          "close": 80.73515319824219,
+          "color": "#ceded3",
           "ink": "#000"
         },
         {
-          "value": 18.07119623,
-          "label": "+18.1%",
-          "close": 77.25,
-          "color": "#c5d8cd",
+          "value": 19.57056631,
+          "label": "+19.6%",
+          "close": 76.66602325439453,
+          "color": "#c3d6cb",
           "ink": "#000"
         },
         {
-          "value": 15.63489824,
-          "label": "+15.6%",
-          "close": 78.87757110595703,
-          "color": "#cadbd0",
+          "value": 16.35790726,
+          "label": "+16.4%",
+          "close": 78.78278350830078,
+          "color": "#c9dacf",
           "ink": "#000"
         },
         {
-          "value": 48.13025937,
-          "label": "+48.1%",
-          "close": 61.57418441772461,
-          "color": "#97bbab",
+          "value": 48.03489573,
+          "label": "+48.0%",
+          "close": 61.92458724975586,
+          "color": "#98bbab",
           "ink": "#000"
         }
       ],
-      "close": 91.20999908447266
+      "close": 91.66999816894531
     },
     {
       "group": "Sectors",
@@ -434,49 +434,49 @@
       "reason": "S&P 500 telecom, media and interactive platform businesses.",
       "cells": [
         {
-          "value": 9.36936984,
-          "label": "+9.4%",
-          "close": 99.9000015258789,
-          "color": "#d7e3da",
+          "value": 10.28326086,
+          "label": "+10.3%",
+          "close": 100.26000213623047,
+          "color": "#d5e2d9",
           "ink": "#000"
         },
         {
-          "value": -2.98247917,
-          "label": "-3.0%",
-          "close": 112.61883544921875,
-          "color": "#f3ebe6",
+          "value": -1.32146001,
+          "label": "-1.3%",
+          "close": 112.05070495605469,
+          "color": "#f6f1eb",
           "ink": "#000"
         },
         {
-          "value": -5.00019536,
-          "label": "-5.0%",
-          "close": 115.0107650756836,
-          "color": "#f1e6e1",
+          "value": -2.06656102,
+          "label": "-2.1%",
+          "close": 112.90321350097656,
+          "color": "#f4eee9",
           "ink": "#000"
         },
         {
-          "value": -4.13992336,
-          "label": "-4.1%",
-          "close": 113.97863006591797,
-          "color": "#f2e8e3",
+          "value": -2.85589361,
+          "label": "-2.9%",
+          "close": 113.82059478759766,
+          "color": "#f3ece6",
           "ink": "#000"
         },
         {
-          "value": 13.7068462,
-          "label": "+13.7%",
-          "close": 96.08920288085938,
-          "color": "#ceddd3",
+          "value": 14.13066179,
+          "label": "+14.1%",
+          "close": 96.88018798828125,
+          "color": "#cdddd2",
           "ink": "#000"
         },
         {
-          "value": 52.85785663,
-          "label": "+52.9%",
-          "close": 71.4781723022461,
-          "color": "#91b7a6",
+          "value": 55.72362559,
+          "label": "+55.7%",
+          "close": 71.00399780273438,
+          "color": "#8eb4a4",
           "ink": "#000"
         }
       ],
-      "close": 109.26000213623047
+      "close": 110.56999969482422
     },
     {
       "group": "Sectors",
@@ -485,49 +485,49 @@
       "reason": "S&P 500 real estate companies, including equity REITs.",
       "cells": [
         {
-          "value": 1.2045413,
-          "label": "+1.2%",
-          "close": 43.16999816894531,
-          "color": "#f0f3ec",
+          "value": 0.34372486,
+          "label": "+0.3%",
+          "close": 43.63999938964844,
+          "color": "#f5f6f0",
           "ink": "#000"
         },
         {
-          "value": -0.9492999,
-          "label": "-0.9%",
-          "close": 44.10872268676758,
-          "color": "#f6f3ed",
-          "ink": "#000"
-        },
-        {
-          "value": 1.03164909,
+          "value": 0.98009566,
           "label": "+1.0%",
-          "close": 43.243873596191406,
+          "close": 43.36498260498047,
           "color": "#f1f4ed",
           "ink": "#000"
         },
         {
-          "value": 8.54700223,
-          "label": "+8.5%",
-          "close": 40.24984359741211,
-          "color": "#d9e5dc",
+          "value": 2.42710226,
+          "label": "+2.4%",
+          "close": 42.752357482910156,
+          "color": "#ebf0e9",
           "ink": "#000"
         },
         {
-          "value": 3.95811747,
-          "label": "+4.0%",
-          "close": 42.02653884887695,
-          "color": "#e6ede5",
+          "value": 10.6003012,
+          "label": "+10.6%",
+          "close": 39.593021392822266,
+          "color": "#d5e2d8",
           "ink": "#000"
         },
         {
-          "value": 9.27948123,
-          "label": "+9.3%",
-          "close": 39.98005676269531,
-          "color": "#d8e4da",
+          "value": 5.79473237,
+          "label": "+5.8%",
+          "close": 41.391475677490234,
+          "color": "#e0e9e1",
+          "ink": "#000"
+        },
+        {
+          "value": 8.02515938,
+          "label": "+8.0%",
+          "close": 40.5368537902832,
+          "color": "#dbe6dc",
           "ink": "#000"
         }
       ],
-      "close": 43.689998626708984
+      "close": 43.790000915527344
     },
     {
       "group": "Sectors",
@@ -536,49 +536,49 @@
       "reason": "S&P 500 electric, gas and other utilities.",
       "cells": [
         {
-          "value": 0.29933472,
-          "label": "+0.3%",
-          "close": 43.43000030517578,
-          "color": "#f5f7f0",
+          "value": 1.90062255,
+          "label": "+1.9%",
+          "close": 43.66999816894531,
+          "color": "#edf1ea",
           "ink": "#000"
         },
         {
-          "value": 2.69200895,
-          "label": "+2.7%",
-          "close": 42.4181022644043,
+          "value": 5.05555772,
+          "label": "+5.1%",
+          "close": 42.35853958129883,
+          "color": "#e2ebe2",
+          "ink": "#000"
+        },
+        {
+          "value": 2.76412164,
+          "label": "+2.8%",
+          "close": 43.30305099487305,
           "color": "#eaefe8",
           "ink": "#000"
         },
         {
-          "value": -0.58421068,
-          "label": "-0.6%",
-          "close": 43.81597900390625,
-          "color": "#f7f4ee",
+          "value": 4.16294318,
+          "label": "+4.2%",
+          "close": 42.721527099609375,
+          "color": "#e5ece4",
           "ink": "#000"
         },
         {
-          "value": -1.13121236,
-          "label": "-1.1%",
-          "close": 44.05839538574219,
-          "color": "#f6f2ec",
+          "value": 16.11492358,
+          "label": "+16.1%",
+          "close": 38.324100494384766,
+          "color": "#c9dad0",
           "ink": "#000"
         },
         {
-          "value": 11.22252418,
-          "label": "+11.2%",
-          "close": 39.164730072021484,
-          "color": "#d3e1d7",
-          "ink": "#000"
-        },
-        {
-          "value": 53.93626625,
-          "label": "+53.9%",
-          "close": 28.297426223754883,
-          "color": "#90b6a5",
+          "value": 54.99574059,
+          "label": "+55.0%",
+          "close": 28.710466384887695,
+          "color": "#8fb5a4",
           "ink": "#000"
         }
       ],
-      "close": 43.560001373291016
+      "close": 44.5
     },
     {
       "group": "Sectors",
@@ -587,49 +587,49 @@
       "reason": "S&P 500 chemicals, packaging, metals and other materials companies.",
       "cells": [
         {
-          "value": -1.70648748,
-          "label": "-1.7%",
-          "close": 52.7400016784668,
-          "color": "#f5f0ea",
+          "value": -3.93142699,
+          "label": "-3.9%",
+          "close": 53.66999816894531,
+          "color": "#f2e9e3",
           "ink": "#000"
         },
         {
-          "value": -2.07113866,
-          "label": "-2.1%",
-          "close": 52.93638610839844,
-          "color": "#f4eee9",
+          "value": -2.17699448,
+          "label": "-2.2%",
+          "close": 52.70743942260742,
+          "color": "#f4eee8",
           "ink": "#000"
         },
         {
-          "value": 2.1960785,
-          "label": "+2.2%",
-          "close": 50.726016998291016,
-          "color": "#ecf1e9",
+          "value": 0.91411559,
+          "label": "+0.9%",
+          "close": 51.092952728271484,
+          "color": "#f2f4ee",
           "ink": "#000"
         },
         {
-          "value": 18.06889981,
-          "label": "+18.1%",
-          "close": 43.90656661987305,
-          "color": "#c5d8cd",
+          "value": 18.79991052,
+          "label": "+18.8%",
+          "close": 43.40070724487305,
+          "color": "#c4d7cc",
           "ink": "#000"
         },
         {
-          "value": 13.59088093,
-          "label": "+13.6%",
-          "close": 45.63746643066406,
-          "color": "#ceded3",
+          "value": 13.04891304,
+          "label": "+13.0%",
+          "close": 45.608577728271484,
+          "color": "#cfded4",
           "ink": "#000"
         },
         {
-          "value": 35.26577429,
-          "label": "+35.3%",
-          "close": 38.32455062866211,
-          "color": "#a9c6b8",
+          "value": 33.19768982,
+          "label": "+33.2%",
+          "close": 38.709381103515625,
+          "color": "#acc8ba",
           "ink": "#000"
         }
       ],
-      "close": 51.84000015258789
+      "close": 51.560001373291016
     },
     {
       "group": "Themes and industries",
@@ -638,49 +638,49 @@
       "reason": "Global X fund covering AI developers and businesses that supply enabling hardware or data.",
       "cells": [
         {
-          "value": -6.43498332,
-          "label": "-6.4%",
-          "close": 60.13999938964844,
-          "color": "#efe3de",
+          "value": -3.13688948,
+          "label": "-3.1%",
+          "close": 59.1349983215332,
+          "color": "#f3ebe6",
           "ink": "#000"
         },
         {
-          "value": -12.37932204,
-          "label": "-12.4%",
-          "close": 64.22000122070312,
-          "color": "#ead7d2",
+          "value": -9.194678,
+          "label": "-9.2%",
+          "close": 63.08000183105469,
+          "color": "#edddd8",
           "ink": "#000"
         },
         {
-          "value": -16.41414036,
-          "label": "-16.4%",
-          "close": 67.31999969482422,
-          "color": "#e7d0cc",
+          "value": -18.33476008,
+          "label": "-18.3%",
+          "close": 70.13999938964844,
+          "color": "#e6cdc9",
           "ink": "#000"
         },
         {
-          "value": 12.32394323,
-          "label": "+12.3%",
-          "close": 50.09617614746094,
-          "color": "#d1dfd5",
+          "value": 13.66000133,
+          "label": "+13.7%",
+          "close": 50.39591598510742,
+          "color": "#ceddd3",
           "ink": "#000"
         },
         {
-          "value": 45.28208376,
-          "label": "+45.3%",
-          "close": 38.73154830932617,
-          "color": "#9bbdae",
+          "value": 46.75566323,
+          "label": "+46.8%",
+          "close": 39.030860900878906,
+          "color": "#99bcac",
           "ink": "#000"
         },
         {
-          "value": 79.94054494,
-          "label": "+79.9%",
-          "close": 31.271440505981445,
-          "color": "#71a28f",
+          "value": 84.39496035,
+          "label": "+84.4%",
+          "close": 31.06375503540039,
+          "color": "#6c9f8b",
           "ink": "#000"
         }
       ],
-      "close": 56.27000045776367
+      "close": 57.279998779296875
     },
     {
       "group": "Themes and industries",
@@ -689,49 +689,49 @@
       "reason": "iShares portfolio of US-listed chip companies and equipment makers.",
       "cells": [
         {
-          "value": -12.25424364,
-          "label": "-12.3%",
-          "close": 157.1699981689453,
-          "color": "#ead7d2",
+          "value": -6.65049467,
+          "label": "-6.7%",
+          "close": 151.21665954589844,
+          "color": "#efe2dd",
           "ink": "#000"
         },
         {
-          "value": -18.60317355,
-          "label": "-18.6%",
-          "close": 169.42921447753906,
-          "color": "#e6ccc8",
+          "value": -15.49200797,
+          "label": "-15.5%",
+          "close": 167.03746032714844,
+          "color": "#e8d1cd",
           "ink": "#000"
         },
         {
-          "value": -27.21636062,
-          "label": "-27.2%",
-          "close": 189.47940063476562,
-          "color": "#e0c0bc",
+          "value": -29.9265965,
+          "label": "-29.9%",
+          "close": 201.44590759277344,
+          "color": "#dfbcb9",
           "ink": "#000"
         },
         {
-          "value": 39.87313861,
-          "label": "+39.9%",
-          "close": 98.59648895263672,
-          "color": "#a3c2b3",
+          "value": 40.28558411,
+          "label": "+40.3%",
+          "close": 100.6233139038086,
+          "color": "#a2c1b3",
           "ink": "#000"
         },
         {
-          "value": 94.07352405,
-          "label": "+94.1%",
-          "close": 71.06069946289062,
-          "color": "#629983",
+          "value": 93.56095581,
+          "label": "+93.6%",
+          "close": 72.92793273925781,
+          "color": "#639984",
           "ink": "#000"
         },
         {
-          "value": 143.60033548,
-          "label": "+143.6%",
-          "close": 56.613224029541016,
-          "color": "#327a60",
+          "value": 150.98662368,
+          "label": "+151.0%",
+          "close": 56.242042541503906,
+          "color": "#2c765b",
           "ink": "#fff"
         }
       ],
-      "close": 137.91000366210938
+      "close": 141.16000366210938
     },
     {
       "group": "Themes and industries",
@@ -740,49 +740,49 @@
       "reason": "iShares portfolio focused on North American software and related businesses.",
       "cells": [
         {
-          "value": -5.31211129,
-          "label": "-5.3%",
-          "close": 104.29000091552734,
-          "color": "#f0e5e0",
+          "value": -1.47203138,
+          "label": "-1.5%",
+          "close": 101.9000015258789,
+          "color": "#f5f0eb",
           "ink": "#000"
         },
         {
-          "value": -9.8173516,
-          "label": "-9.8%",
-          "close": 109.5,
-          "color": "#ecdbd7",
-          "ink": "#000"
-        },
-        {
-          "value": -2.84427248,
-          "label": "-2.8%",
-          "close": 101.64094543457031,
+          "value": -2.92012831,
+          "label": "-2.9%",
+          "close": 103.41999816894531,
           "color": "#f3ece6",
           "ink": "#000"
         },
         {
-          "value": -5.11238185,
-          "label": "-5.1%",
-          "close": 104.07048034667969,
-          "color": "#f1e6e1",
+          "value": -4.1164703,
+          "label": "-4.1%",
+          "close": 104.71037292480469,
+          "color": "#f2e8e3",
           "ink": "#000"
         },
         {
-          "value": -5.71925077,
-          "label": "-5.7%",
-          "close": 104.74036407470703,
-          "color": "#f0e4df",
+          "value": -4.56298951,
+          "label": "-4.6%",
+          "close": 105.20027923583984,
+          "color": "#f1e7e2",
           "ink": "#000"
         },
         {
-          "value": 19.04505035,
-          "label": "+19.0%",
-          "close": 82.95178985595703,
-          "color": "#c4d7cc",
+          "value": -4.23534057,
+          "label": "-4.2%",
+          "close": 104.84034729003906,
+          "color": "#f2e8e3",
+          "ink": "#000"
+        },
+        {
+          "value": 24.2843203,
+          "label": "+24.3%",
+          "close": 80.78251647949219,
+          "color": "#bad1c5",
           "ink": "#000"
         }
       ],
-      "close": 98.75
+      "close": 100.4000015258789
     },
     {
       "group": "Themes and industries",
@@ -791,49 +791,49 @@
       "reason": "First Trust fund tracking companies in the cybersecurity industry.",
       "cells": [
         {
-          "value": 0.16826504,
-          "label": "+0.2%",
-          "close": 101.02999877929688,
-          "color": "#f7f7f1",
+          "value": 5.65374803,
+          "label": "+5.7%",
+          "close": 96.75,
+          "color": "#e1e9e1",
           "ink": "#000"
         },
         {
-          "value": 2.68153564,
-          "label": "+2.7%",
-          "close": 98.5571517944336,
-          "color": "#eaefe8",
+          "value": 9.28260822,
+          "label": "+9.3%",
+          "close": 93.53730010986328,
+          "color": "#d8e4da",
           "ink": "#000"
         },
         {
-          "value": 13.75779055,
-          "label": "+13.8%",
-          "close": 88.9609375,
-          "color": "#ceddd3",
+          "value": 8.47206623,
+          "label": "+8.5%",
+          "close": 94.23624420166016,
+          "color": "#d9e5dc",
           "ink": "#000"
         },
         {
-          "value": 38.14720804,
-          "label": "+38.1%",
-          "close": 73.25518798828125,
-          "color": "#a5c3b5",
+          "value": 40.28243108,
+          "label": "+40.3%",
+          "close": 72.8672866821289,
+          "color": "#a2c1b3",
           "ink": "#000"
         },
         {
-          "value": 61.47483549,
-          "label": "+61.5%",
-          "close": 62.67230224609375,
-          "color": "#87b09e",
+          "value": 61.59308037,
+          "label": "+61.6%",
+          "close": 63.257659912109375,
+          "color": "#86b09e",
           "ink": "#000"
         },
         {
-          "value": 99.66040611,
-          "label": "+99.7%",
-          "close": 50.68606185913086,
-          "color": "#5c957f",
+          "value": 103.91496869,
+          "label": "+103.9%",
+          "close": 50.12873840332031,
+          "color": "#58927c",
           "ink": "#000"
         }
       ],
-      "close": 101.19999694824219
+      "close": 102.22000122070312
     },
     {
       "group": "Themes and industries",
@@ -842,49 +842,49 @@
       "reason": "iShares portfolio focused on US-listed biotechnology companies.",
       "cells": [
         {
-          "value": 1.32347083,
-          "label": "+1.3%",
-          "close": 217.61000061035156,
-          "color": "#f0f3ec",
+          "value": 5.87024812,
+          "label": "+5.9%",
+          "close": 213.7899932861328,
+          "color": "#e0e9e1",
           "ink": "#000"
         },
         {
-          "value": 5.52852839,
-          "label": "+5.5%",
-          "close": 208.9387664794922,
-          "color": "#e1eae1",
+          "value": 5.87098108,
+          "label": "+5.9%",
+          "close": 213.78851318359375,
+          "color": "#e0e9e1",
           "ink": "#000"
         },
         {
-          "value": 28.08275882,
-          "label": "+28.1%",
-          "close": 172.14651489257812,
-          "color": "#b4cdc0",
+          "value": 37.81214039,
+          "label": "+37.8%",
+          "close": 164.23806762695312,
+          "color": "#a6c4b5",
           "ink": "#000"
         },
         {
-          "value": 27.09696764,
-          "label": "+27.1%",
-          "close": 173.48171997070312,
-          "color": "#b6cec1",
+          "value": 34.02339023,
+          "label": "+34.0%",
+          "close": 168.88096618652344,
+          "color": "#abc7b9",
           "ink": "#000"
         },
         {
-          "value": 56.38272751,
-          "label": "+56.4%",
-          "close": 140.99383544921875,
-          "color": "#8db4a3",
+          "value": 60.32797945,
+          "label": "+60.3%",
+          "close": 141.17311096191406,
+          "color": "#88b19f",
           "ink": "#000"
         },
         {
-          "value": 44.7829173,
-          "label": "+44.8%",
-          "close": 152.29006958007812,
-          "color": "#9cbdae",
+          "value": 51.56273916,
+          "label": "+51.6%",
+          "close": 149.33749389648438,
+          "color": "#93b8a8",
           "ink": "#000"
         }
       ],
-      "close": 220.49000549316406
+      "close": 226.33999633789062
     },
     {
       "group": "Themes and industries",
@@ -893,49 +893,49 @@
       "reason": "iShares global portfolio of clean energy producers and equipment makers.",
       "cells": [
         {
-          "value": -2.74330545,
-          "label": "-2.7%",
-          "close": 15.3100004196167,
-          "color": "#f3ece7",
+          "value": -2.41576079,
+          "label": "-2.4%",
+          "close": 15.729999542236328,
+          "color": "#f4ede8",
           "ink": "#000"
         },
         {
-          "value": -14.81692944,
-          "label": "-14.8%",
-          "close": 17.479999542236328,
-          "color": "#e8d2ce",
+          "value": -11.6292479,
+          "label": "-11.6%",
+          "close": 17.3700008392334,
+          "color": "#ebd8d3",
           "ink": "#000"
         },
         {
-          "value": -36.65691257,
-          "label": "-36.7%",
-          "close": 23.506906509399414,
-          "color": "#dbb3b1",
+          "value": -35.19494451,
+          "label": "-35.2%",
+          "close": 23.686424255371094,
+          "color": "#dcb5b2",
           "ink": "#000"
         },
         {
-          "value": -11.44129179,
-          "label": "-11.4%",
-          "close": 16.813705444335938,
-          "color": "#ebd8d4",
+          "value": -7.23117277,
+          "label": "-7.2%",
+          "close": 16.546506881713867,
+          "color": "#eee1dc",
           "ink": "#000"
         },
         {
-          "value": 23.92576628,
-          "label": "+23.9%",
-          "close": 12.015257835388184,
-          "color": "#bbd1c5",
+          "value": 27.34311076,
+          "label": "+27.3%",
+          "close": 12.054048538208008,
+          "color": "#b5cec1",
           "ink": "#000"
         },
         {
-          "value": -32.27472437,
-          "label": "-32.3%",
-          "close": 21.985883712768555,
-          "color": "#ddb9b6",
+          "value": -27.62515941,
+          "label": "-27.6%",
+          "close": 21.209028244018555,
+          "color": "#e0bfbc",
           "ink": "#000"
         }
       ],
-      "close": 14.890000343322754
+      "close": 15.350000381469727
     },
     {
       "group": "Themes and industries",
@@ -944,49 +944,49 @@
       "reason": "iShares portfolio of US aerospace and defense companies.",
       "cells": [
         {
-          "value": 1.82607861,
-          "label": "+1.8%",
-          "close": 69.913330078125,
-          "color": "#edf2ea",
+          "value": 1.60704523,
+          "label": "+1.6%",
+          "close": 71.55999755859375,
+          "color": "#eef2eb",
           "ink": "#000"
         },
         {
-          "value": -8.16184039,
-          "label": "-8.2%",
-          "close": 77.51679992675781,
-          "color": "#eedfda",
+          "value": -2.23266939,
+          "label": "-2.2%",
+          "close": 74.37044525146484,
+          "color": "#f4eee8",
           "ink": "#000"
         },
         {
-          "value": -9.12007817,
-          "label": "-9.1%",
-          "close": 78.33413696289062,
-          "color": "#edddd8",
+          "value": -4.28933444,
+          "label": "-4.3%",
+          "close": 75.96854400634766,
+          "color": "#f2e8e3",
           "ink": "#000"
         },
         {
-          "value": 4.39130776,
-          "label": "+4.4%",
-          "close": 68.1953353881836,
-          "color": "#e4ece4",
+          "value": 8.62750341,
+          "label": "+8.6%",
+          "close": 66.93516540527344,
+          "color": "#d9e5db",
           "ink": "#000"
         },
         {
-          "value": 38.90656707,
-          "label": "+38.9%",
-          "close": 51.25027847290039,
-          "color": "#a4c3b4",
+          "value": 43.907483,
+          "label": "+43.9%",
+          "close": 50.525516510009766,
+          "color": "#9dbeaf",
           "ink": "#000"
         },
         {
-          "value": 126.48973911,
-          "label": "+126.5%",
-          "close": 31.431888580322266,
-          "color": "#42846c",
+          "value": 128.99123963,
+          "label": "+129.0%",
+          "close": 31.75230598449707,
+          "color": "#40836a",
           "ink": "#000"
         }
       ],
-      "close": 71.19000244140625
+      "close": 72.70999908447266
     },
     {
       "group": "Themes and industries",
@@ -995,49 +995,49 @@
       "reason": "iShares portfolio focused on US homebuilders and related suppliers.",
       "cells": [
         {
-          "value": 3.79556217,
-          "label": "+3.8%",
-          "close": 92.73999786376953,
-          "color": "#e6ede5",
+          "value": -2.46467914,
+          "label": "-2.5%",
+          "close": 96.97000122070312,
+          "color": "#f4ede8",
           "ink": "#000"
         },
         {
-          "value": 0.68747963,
-          "label": "+0.7%",
-          "close": 95.60275268554688,
-          "color": "#f3f5ee",
+          "value": 2.75653616,
+          "label": "+2.8%",
+          "close": 92.04280853271484,
+          "color": "#eaefe8",
           "ink": "#000"
         },
         {
-          "value": 4.48342446,
-          "label": "+4.5%",
-          "close": 92.12944793701172,
-          "color": "#e4ece4",
+          "value": 2.45072703,
+          "label": "+2.5%",
+          "close": 92.31755065917969,
+          "color": "#ebf0e9",
           "ink": "#000"
         },
         {
-          "value": -6.09138862,
-          "label": "-6.1%",
-          "close": 102.50391387939453,
-          "color": "#f0e3de",
+          "value": -7.32902506,
+          "label": "-7.3%",
+          "close": 102.06000518798828,
+          "color": "#eee1dc",
           "ink": "#000"
         },
         {
-          "value": -19.89120002,
-          "label": "-19.9%",
-          "close": 120.16158294677734,
-          "color": "#e5cac6",
+          "value": -20.98300414,
+          "label": "-21.0%",
+          "close": 119.69577026367188,
+          "color": "#e4c9c5",
           "ink": "#000"
         },
         {
-          "value": 33.76537555,
-          "label": "+33.8%",
-          "close": 71.96182250976562,
-          "color": "#abc7ba",
+          "value": 25.32854185,
+          "label": "+25.3%",
+          "close": 75.46565246582031,
+          "color": "#b9d0c3",
           "ink": "#000"
         }
       ],
-      "close": 96.26000213623047
+      "close": 94.58000183105469
     }
   ],
   "rankings": [
@@ -1047,28 +1047,28 @@
         {
           "name": "Communication services",
           "ticker": "XLC",
-          "value": 9.36936984,
-          "label": "+9.4%",
-          "close": 99.9000015258789,
-          "color": "#d7e3da",
+          "value": 10.28326086,
+          "label": "+10.3%",
+          "close": 100.26000213623047,
+          "color": "#d5e2d9",
           "ink": "#000"
         },
         {
-          "name": "Consumer discretionary",
-          "ticker": "XLY",
-          "value": 4.25550683,
-          "label": "+4.3%",
-          "close": 115.37999725341797,
-          "color": "#e5ece4",
+          "name": "Biotechnology",
+          "ticker": "IBB",
+          "value": 5.87024812,
+          "label": "+5.9%",
+          "close": 213.7899932861328,
+          "color": "#e0e9e1",
           "ink": "#000"
         },
         {
-          "name": "Housing and homebuilders",
-          "ticker": "ITB",
-          "value": 3.79556217,
-          "label": "+3.8%",
-          "close": 92.73999786376953,
-          "color": "#e6ede5",
+          "name": "Cybersecurity",
+          "ticker": "CIBR",
+          "value": 5.65374803,
+          "label": "+5.7%",
+          "close": 96.75,
+          "color": "#e1e9e1",
           "ink": "#000"
         }
       ],
@@ -1076,63 +1076,63 @@
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": -12.25424364,
-          "label": "-12.3%",
-          "close": 157.1699981689453,
-          "color": "#ead7d2",
-          "ink": "#000"
-        },
-        {
-          "name": "Energy",
-          "ticker": "XLE",
-          "value": -11.13966838,
-          "label": "-11.1%",
-          "close": 70.0199966430664,
-          "color": "#ebd9d4",
+          "value": -6.65049467,
+          "label": "-6.7%",
+          "close": 151.21665954589844,
+          "color": "#efe2dd",
           "ink": "#000"
         },
         {
           "name": "Information technology",
           "ticker": "XLK",
-          "value": -9.83788588,
-          "label": "-9.8%",
-          "close": 179.50999450683594,
-          "color": "#ecdbd7",
+          "value": -5.82596362,
+          "label": "-5.8%",
+          "close": 174.22000122070312,
+          "color": "#f0e4df",
+          "ink": "#000"
+        },
+        {
+          "name": "Energy",
+          "ticker": "XLE",
+          "value": -5.36803065,
+          "label": "-5.4%",
+          "close": 67.25,
+          "color": "#f0e5e0",
           "ink": "#000"
         }
       ],
-      "scale": 12.25424364,
-      "ahead": 14,
+      "scale": 10.28326086,
+      "ahead": 12,
       "eligible": 19
     },
     {
       "label": "3 months",
       "best": [
         {
-          "name": "Health care",
-          "ticker": "XLV",
-          "value": 7.50263818,
-          "label": "+7.5%",
-          "close": 170.5074462890625,
-          "color": "#dce6dd",
+          "name": "Cybersecurity",
+          "ticker": "CIBR",
+          "value": 9.28260822,
+          "label": "+9.3%",
+          "close": 93.53730010986328,
+          "color": "#d8e4da",
           "ink": "#000"
         },
         {
           "name": "Consumer staples",
           "ticker": "XLP",
-          "value": 7.44279438,
-          "label": "+7.4%",
-          "close": 84.89168548583984,
-          "color": "#dce6de",
+          "value": 7.88365983,
+          "label": "+7.9%",
+          "close": 84.97116088867188,
+          "color": "#dbe6dd",
           "ink": "#000"
         },
         {
-          "name": "Biotechnology",
-          "ticker": "IBB",
-          "value": 5.52852839,
-          "label": "+5.5%",
-          "close": 208.9387664794922,
-          "color": "#e1eae1",
+          "name": "Health care",
+          "ticker": "XLV",
+          "value": 6.70342791,
+          "label": "+6.7%",
+          "close": 172.29061889648438,
+          "color": "#dee8df",
           "ink": "#000"
         }
       ],
@@ -1140,33 +1140,33 @@
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": -18.60317355,
-          "label": "-18.6%",
-          "close": 169.42921447753906,
-          "color": "#e6ccc8",
+          "value": -15.49200797,
+          "label": "-15.5%",
+          "close": 167.03746032714844,
+          "color": "#e8d1cd",
           "ink": "#000"
         },
         {
           "name": "Clean energy",
           "ticker": "ICLN",
-          "value": -14.81692944,
-          "label": "-14.8%",
-          "close": 17.479999542236328,
-          "color": "#e8d2ce",
+          "value": -11.6292479,
+          "label": "-11.6%",
+          "close": 17.3700008392334,
+          "color": "#ebd8d3",
           "ink": "#000"
         },
         {
           "name": "Information technology",
           "ticker": "XLK",
-          "value": -12.73688328,
-          "label": "-12.7%",
-          "close": 185.4735565185547,
-          "color": "#ead6d2",
+          "value": -10.53297094,
+          "label": "-10.5%",
+          "close": 183.38600158691406,
+          "color": "#ecdad5",
           "ink": "#000"
         }
       ],
-      "scale": 18.60317355,
-      "ahead": 12,
+      "scale": 15.49200797,
+      "ahead": 15,
       "eligible": 19
     },
     {
@@ -1175,28 +1175,28 @@
         {
           "name": "Biotechnology",
           "ticker": "IBB",
-          "value": 28.08275882,
-          "label": "+28.1%",
-          "close": 172.14651489257812,
-          "color": "#b4cdc0",
+          "value": 37.81214039,
+          "label": "+37.8%",
+          "close": 164.23806762695312,
+          "color": "#a6c4b5",
           "ink": "#000"
         },
         {
           "name": "Health care",
           "ticker": "XLV",
-          "value": 23.64555217,
-          "label": "+23.6%",
-          "close": 148.246337890625,
-          "color": "#bcd2c6",
+          "value": 26.61029308,
+          "label": "+26.6%",
+          "close": 145.2014617919922,
+          "color": "#b7cfc2",
           "ink": "#000"
         },
         {
-          "name": "Cybersecurity",
-          "ticker": "CIBR",
-          "value": 13.75779055,
-          "label": "+13.8%",
-          "close": 88.9609375,
-          "color": "#ceddd3",
+          "name": "Consumer staples",
+          "ticker": "XLP",
+          "value": 13.54409391,
+          "label": "+13.5%",
+          "close": 80.73515319824219,
+          "color": "#ceded3",
           "ink": "#000"
         }
       ],
@@ -1204,33 +1204,33 @@
         {
           "name": "Clean energy",
           "ticker": "ICLN",
-          "value": -36.65691257,
-          "label": "-36.7%",
-          "close": 23.506906509399414,
-          "color": "#dbb3b1",
+          "value": -35.19494451,
+          "label": "-35.2%",
+          "close": 23.686424255371094,
+          "color": "#dcb5b2",
           "ink": "#000"
         },
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": -27.21636062,
-          "label": "-27.2%",
-          "close": 189.47940063476562,
-          "color": "#e0c0bc",
+          "value": -29.9265965,
+          "label": "-29.9%",
+          "close": 201.44590759277344,
+          "color": "#dfbcb9",
           "ink": "#000"
         },
         {
           "name": "Artificial intelligence",
           "ticker": "AIQ",
-          "value": -16.41414036,
-          "label": "-16.4%",
-          "close": 67.31999969482422,
-          "color": "#e7d0cc",
+          "value": -18.33476008,
+          "label": "-18.3%",
+          "close": 70.13999938964844,
+          "color": "#e6cdc9",
           "ink": "#000"
         }
       ],
-      "scale": 36.65691257,
-      "ahead": 11,
+      "scale": 37.81214039,
+      "ahead": 13,
       "eligible": 19
     },
     {
@@ -1239,62 +1239,62 @@
         {
           "name": "Energy",
           "ticker": "XLE",
-          "value": 41.50140919,
-          "label": "+41.5%",
-          "close": 43.97129440307617,
-          "color": "#a0c0b1",
+          "value": 45.228541,
+          "label": "+45.2%",
+          "close": 43.820587158203125,
+          "color": "#9bbdae",
           "ink": "#000"
         },
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": 39.87313861,
-          "label": "+39.9%",
-          "close": 98.59648895263672,
-          "color": "#a3c2b3",
+          "value": 40.28558411,
+          "label": "+40.3%",
+          "close": 100.6233139038086,
+          "color": "#a2c1b3",
           "ink": "#000"
         },
         {
           "name": "Cybersecurity",
           "ticker": "CIBR",
-          "value": 38.14720804,
-          "label": "+38.1%",
-          "close": 73.25518798828125,
-          "color": "#a5c3b5",
+          "value": 40.28243108,
+          "label": "+40.3%",
+          "close": 72.8672866821289,
+          "color": "#a2c1b3",
           "ink": "#000"
         }
       ],
       "worst": [
         {
-          "name": "Clean energy",
-          "ticker": "ICLN",
-          "value": -11.44129179,
-          "label": "-11.4%",
-          "close": 16.813705444335938,
-          "color": "#ebd8d4",
+          "name": "Housing and homebuilders",
+          "ticker": "ITB",
+          "value": -7.32902506,
+          "label": "-7.3%",
+          "close": 102.06000518798828,
+          "color": "#eee1dc",
           "ink": "#000"
         },
         {
-          "name": "Housing and homebuilders",
-          "ticker": "ITB",
-          "value": -6.09138862,
-          "label": "-6.1%",
-          "close": 102.50391387939453,
-          "color": "#f0e3de",
+          "name": "Clean energy",
+          "ticker": "ICLN",
+          "value": -7.23117277,
+          "label": "-7.2%",
+          "close": 16.546506881713867,
+          "color": "#eee1dc",
           "ink": "#000"
         },
         {
           "name": "Software",
           "ticker": "IGV",
-          "value": -5.11238185,
-          "label": "-5.1%",
-          "close": 104.07048034667969,
-          "color": "#f1e6e1",
+          "value": -4.56298951,
+          "label": "-4.6%",
+          "close": 105.20027923583984,
+          "color": "#f1e7e2",
           "ink": "#000"
         }
       ],
-      "scale": 41.50140919,
-      "ahead": 11,
+      "scale": 45.228541,
+      "ahead": 12,
       "eligible": 19
     },
     {
@@ -1303,28 +1303,28 @@
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": 94.07352405,
-          "label": "+94.1%",
-          "close": 71.06069946289062,
-          "color": "#629983",
+          "value": 93.56095581,
+          "label": "+93.6%",
+          "close": 72.92793273925781,
+          "color": "#639984",
           "ink": "#000"
         },
         {
           "name": "Cybersecurity",
           "ticker": "CIBR",
-          "value": 61.47483549,
-          "label": "+61.5%",
-          "close": 62.67230224609375,
-          "color": "#87b09e",
+          "value": 61.59308037,
+          "label": "+61.6%",
+          "close": 63.257659912109375,
+          "color": "#86b09e",
           "ink": "#000"
         },
         {
           "name": "Biotechnology",
           "ticker": "IBB",
-          "value": 56.38272751,
-          "label": "+56.4%",
-          "close": 140.99383544921875,
-          "color": "#8db4a3",
+          "value": 60.32797945,
+          "label": "+60.3%",
+          "close": 141.17311096191406,
+          "color": "#88b19f",
           "ink": "#000"
         }
       ],
@@ -1332,33 +1332,33 @@
         {
           "name": "Housing and homebuilders",
           "ticker": "ITB",
-          "value": -19.89120002,
-          "label": "-19.9%",
-          "close": 120.16158294677734,
-          "color": "#e5cac6",
+          "value": -20.98300414,
+          "label": "-21.0%",
+          "close": 119.69577026367188,
+          "color": "#e4c9c5",
           "ink": "#000"
         },
         {
           "name": "Software",
           "ticker": "IGV",
-          "value": -5.71925077,
-          "label": "-5.7%",
-          "close": 104.74036407470703,
-          "color": "#f0e4df",
+          "value": -4.23534057,
+          "label": "-4.2%",
+          "close": 104.84034729003906,
+          "color": "#f2e8e3",
           "ink": "#000"
         },
         {
           "name": "Real estate",
           "ticker": "XLRE",
-          "value": 3.95811747,
-          "label": "+4.0%",
-          "close": 42.02653884887695,
-          "color": "#e6ede5",
+          "value": 5.79473237,
+          "label": "+5.8%",
+          "close": 41.391475677490234,
+          "color": "#e0e9e1",
           "ink": "#000"
         }
       ],
-      "scale": 94.07352405,
-      "ahead": 8,
+      "scale": 93.56095581,
+      "ahead": 9,
       "eligible": 19
     },
     {
@@ -1367,28 +1367,28 @@
         {
           "name": "Energy",
           "ticker": "XLE",
-          "value": 171.76606118,
-          "label": "+171.8%",
-          "close": 22.894691467285156,
-          "color": "#1a6a4e",
+          "value": 173.01712768,
+          "label": "+173.0%",
+          "close": 23.309892654418945,
+          "color": "#196a4d",
           "ink": "#fff"
         },
         {
           "name": "Semiconductors",
           "ticker": "SOXX",
-          "value": 143.60033548,
-          "label": "+143.6%",
-          "close": 56.613224029541016,
-          "color": "#327a60",
+          "value": 150.98662368,
+          "label": "+151.0%",
+          "close": 56.242042541503906,
+          "color": "#2c765b",
           "ink": "#fff"
         },
         {
           "name": "Aerospace and defense",
           "ticker": "ITA",
-          "value": 126.48973911,
-          "label": "+126.5%",
-          "close": 31.431888580322266,
-          "color": "#42846c",
+          "value": 128.99123963,
+          "label": "+129.0%",
+          "close": 31.75230598449707,
+          "color": "#40836a",
           "ink": "#000"
         }
       ],
@@ -1396,32 +1396,32 @@
         {
           "name": "Clean energy",
           "ticker": "ICLN",
-          "value": -32.27472437,
-          "label": "-32.3%",
-          "close": 21.985883712768555,
-          "color": "#ddb9b6",
+          "value": -27.62515941,
+          "label": "-27.6%",
+          "close": 21.209028244018555,
+          "color": "#e0bfbc",
           "ink": "#000"
         },
         {
           "name": "Real estate",
           "ticker": "XLRE",
-          "value": 9.27948123,
-          "label": "+9.3%",
-          "close": 39.98005676269531,
-          "color": "#d8e4da",
+          "value": 8.02515938,
+          "label": "+8.0%",
+          "close": 40.5368537902832,
+          "color": "#dbe6dc",
           "ink": "#000"
         },
         {
           "name": "Software",
           "ticker": "IGV",
-          "value": 19.04505035,
-          "label": "+19.0%",
-          "close": 82.95178985595703,
-          "color": "#c4d7cc",
+          "value": 24.2843203,
+          "label": "+24.3%",
+          "close": 80.78251647949219,
+          "color": "#bad1c5",
           "ink": "#000"
         }
       ],
-      "scale": 171.76606118,
+      "scale": 173.01712768,
       "ahead": 7,
       "eligible": 19
     }
@@ -1430,56 +1430,56 @@
     {
       "name": "Energy",
       "ticker": "XLE",
-      "amount": 27176.606118000003,
-      "label": "$27,177"
+      "amount": 27301.712768,
+      "label": "$27,302"
     },
     {
       "name": "Semiconductors",
       "ticker": "SOXX",
-      "amount": 24360.033548000003,
-      "label": "$24,360"
+      "amount": 25098.662367999998,
+      "label": "$25,099"
     },
     {
       "name": "Aerospace and defense",
       "ticker": "ITA",
-      "amount": 22648.973910999997,
-      "label": "$22,649"
+      "amount": 22899.123963000002,
+      "label": "$22,899"
     },
     {
       "name": "Cybersecurity",
       "ticker": "CIBR",
-      "amount": 19966.040611,
-      "label": "$19,966"
+      "amount": 20391.496869000002,
+      "label": "$20,391"
     },
     {
       "name": "Information technology",
       "ticker": "XLK",
-      "amount": 19907.696772,
-      "label": "$19,908"
+      "amount": 20274.494516,
+      "label": "$20,274"
     },
     {
       "name": "Artificial intelligence",
       "ticker": "AIQ",
-      "amount": 17994.054494,
-      "label": "$17,994"
+      "amount": 18439.496035,
+      "label": "$18,439"
     },
     {
       "name": "S&P 500",
       "ticker": "SPY",
-      "amount": 17201.204697999998,
-      "label": "$17,201"
+      "amount": 17270.860439,
+      "label": "$17,271"
     },
     {
       "name": "Real estate",
       "ticker": "XLRE",
-      "amount": 10927.948123,
-      "label": "$10,928"
+      "amount": 10802.515937999999,
+      "label": "$10,803"
     },
     {
       "name": "Clean energy",
       "ticker": "ICLN",
-      "amount": 6772.527563,
-      "label": "$6,773"
+      "amount": 7237.484059,
+      "label": "$7,237"
     }
   ],
   "growth_scale": 30000,
@@ -1488,50 +1488,50 @@
       "ticker": "SPY",
       "name": "S&P 500",
       "moves": [
-        0.40560513239944473,
-        -3.01698892
+        -0.48185804150678857,
+        -1.76040296
       ]
     },
     {
       "ticker": "SOXX",
       "name": "Semiconductors",
       "moves": [
-        -17.051670185562216,
-        -12.25424364
+        -24.934360120342745,
+        -6.65049467
       ]
     },
     {
       "ticker": "XLE",
       "name": "Energy",
       "moves": [
-        26.033333326467023,
-        -11.13966838
+        17.559712828939023,
+        -5.36803065
       ]
     },
     {
       "ticker": "IBB",
       "name": "Biotechnology",
       "moves": [
-        26.40976248990188,
-        1.32347083
+        30.170791933409056,
+        5.87024812
       ]
     },
     {
       "ticker": "XLV",
       "name": "Health care",
       "moves": [
-        24.704594897705423,
-        -0.84924115
+        27.13371051867486,
+        -0.41170625
       ]
     },
     {
       "ticker": "ITB",
       "name": "Housing and homebuilders",
       "moves": [
-        0.662708765144493,
-        3.79556217
+        5.0396165499445145,
+        -2.46467914
       ]
     }
   ],
-  "rotation_scale": 30
+  "rotation_scale": 40
 }
