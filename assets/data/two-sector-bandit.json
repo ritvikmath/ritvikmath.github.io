@@ -2,8 +2,8 @@
   "experiment": "five-sector-behavioral-bandit",
   "data_source": "Yahoo Finance adjusted daily prices",
   "start_date": "2024-12-09",
-  "market_date": "2026-12-08",
-  "generated_at": "2026-12-08T15:58:37+00:00",
+  "market_date": "2026-12-09",
+  "generated_at": "2026-12-09T18:29:25+00:00",
   "live_evaluation": true,
   "starting_value": 1000.0,
   "assets": [
@@ -60,41 +60,41 @@
   "summary": {
     "bandit": {
       "label": "Contextual allocator",
-      "final_value": 1304.18,
-      "return_percent": 30.42
+      "final_value": 1305.84,
+      "return_percent": 30.58
     },
     "panic": {
       "label": "Panic seller",
-      "final_value": 1258.94,
-      "return_percent": 25.89
+      "final_value": 1249.83,
+      "return_percent": 24.98
     },
     "fomo": {
       "label": "Performance chaser",
-      "final_value": 1326.87,
-      "return_percent": 32.69
+      "final_value": 1329.41,
+      "return_percent": 32.94
     },
     "dip": {
       "label": "Dip buyer",
-      "final_value": 1441.04,
-      "return_percent": 44.1
+      "final_value": 1445.49,
+      "return_percent": 44.55
     }
   },
   "average_weights": {
-    "xlk": 22.0,
+    "xlk": 22.1,
     "xlv": 19.4,
     "xle": 21.5,
     "xlf": 18.6,
     "xlp": 18.5
   },
   "maximum_weekly_move": 2.1,
-  "total_turnover": 73.3,
-  "total_cost": 0.8,
+  "total_turnover": 73.8,
+  "total_cost": 0.81,
   "panic_switches": 17,
   "fomo_switches": 27,
-  "dip_switches": 28,
+  "dip_switches": 29,
   "panic_total_cost": 8.99,
   "fomo_total_cost": 15.39,
-  "dip_total_cost": 16.16,
+  "dip_total_cost": 16.89,
   "points": [
     {
       "date": "2024-12-09",
@@ -610,7 +610,7 @@
     {
       "date": "2025-03-27",
       "bandit": 990.95,
-      "panic": 986.02,
+      "panic": 986.03,
       "fomo": 949.9,
       "dip": 953.12
     },
@@ -1556,7 +1556,7 @@
       "date": "2025-10-09",
       "bandit": 1063.83,
       "panic": 1036.79,
-      "fomo": 1037.63,
+      "fomo": 1037.62,
       "dip": 1104.63
     },
     {
@@ -1744,7 +1744,7 @@
     {
       "date": "2025-11-17",
       "bandit": 1066.12,
-      "panic": 1046.86,
+      "panic": 1046.87,
       "fomo": 1018.45,
       "dip": 1089.94
     },
@@ -1879,7 +1879,7 @@
       "bandit": 1095.55,
       "panic": 1061.92,
       "fomo": 1048.01,
-      "dip": 1151.76
+      "dip": 1151.77
     },
     {
       "date": "2025-12-16",
@@ -1940,7 +1940,7 @@
     {
       "date": "2025-12-29",
       "bandit": 1102.31,
-      "panic": 1056.03,
+      "panic": 1056.04,
       "fomo": 1051.93,
       "dip": 1156.07
     },
@@ -2101,9 +2101,9 @@
     {
       "date": "2026-02-02",
       "bandit": 1140.05,
-      "panic": 1073.51,
+      "panic": 1073.52,
       "fomo": 1101.41,
-      "dip": 1175.74
+      "dip": 1175.75
     },
     {
       "date": "2026-02-03",
@@ -2143,7 +2143,7 @@
     {
       "date": "2026-02-10",
       "bandit": 1153.67,
-      "panic": 1079.86,
+      "panic": 1079.87,
       "fomo": 1147.64,
       "dip": 1178.79
     },
@@ -2366,7 +2366,7 @@
     },
     {
       "date": "2026-03-27",
-      "bandit": 1120.17,
+      "bandit": 1120.18,
       "panic": 1021.0,
       "fomo": 1224.95,
       "dip": 1098.85
@@ -2439,7 +2439,7 @@
       "bandit": 1143.95,
       "panic": 1039.77,
       "fomo": 1253.42,
-      "dip": 1133.13
+      "dip": 1133.14
     },
     {
       "date": "2026-04-14",
@@ -2500,7 +2500,7 @@
     {
       "date": "2026-04-24",
       "bandit": 1164.72,
-      "panic": 1100.57,
+      "panic": 1100.58,
       "fomo": 1326.72,
       "dip": 1140.96
     },
@@ -2523,7 +2523,7 @@
       "bandit": 1172.81,
       "panic": 1099.64,
       "fomo": 1325.6,
-      "dip": 1165.68
+      "dip": 1165.69
     },
     {
       "date": "2026-04-30",
@@ -2808,7 +2808,7 @@
     {
       "date": "2026-06-29",
       "bandit": 1232.27,
-      "panic": 1179.57,
+      "panic": 1179.58,
       "fomo": 1396.9,
       "dip": 1242.15
     },
@@ -3598,10 +3598,17 @@
     },
     {
       "date": "2026-12-08",
-      "bandit": 1304.18,
-      "panic": 1258.94,
-      "fomo": 1326.87,
-      "dip": 1441.04
+      "bandit": 1308.98,
+      "panic": 1259.22,
+      "fomo": 1331.83,
+      "dip": 1445.7
+    },
+    {
+      "date": "2026-12-09",
+      "bandit": 1305.84,
+      "panic": 1249.83,
+      "fomo": 1329.41,
+      "dip": 1445.49
     }
   ],
   "decisions": [
@@ -7200,8 +7207,44 @@
         "xlf": 0.074,
         "xlp": 0.084
       },
-      "weekly_return": -0.98,
+      "weekly_return": -0.61,
       "turnover": 1.0,
+      "cost": 0.01,
+      "reason": "continuous contextual estimate"
+    },
+    {
+      "date": "2026-12-08",
+      "week_ending": "2026-12-09",
+      "weights": {
+        "xlk": 28.4,
+        "xlv": 17.0,
+        "xle": 20.4,
+        "xlf": 17.4,
+        "xlp": 16.7
+      },
+      "targets": {
+        "xlk": 29.7,
+        "xlv": 16.4,
+        "xle": 20.6,
+        "xlf": 17.2,
+        "xlp": 16.1
+      },
+      "predictions": {
+        "xlk": 0.634,
+        "xlv": -0.26,
+        "xle": 0.088,
+        "xlf": -0.174,
+        "xlp": -0.289
+      },
+      "uncertainties": {
+        "xlk": 0.175,
+        "xlv": 0.096,
+        "xle": 0.075,
+        "xlf": 0.072,
+        "xlp": 0.094
+      },
+      "weekly_return": -0.24,
+      "turnover": 0.51,
       "cost": 0.01,
       "reason": "continuous contextual estimate"
     }
