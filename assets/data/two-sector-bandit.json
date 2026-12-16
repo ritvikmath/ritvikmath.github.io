@@ -2,8 +2,8 @@
   "experiment": "five-sector-behavioral-bandit",
   "data_source": "Yahoo Finance adjusted daily prices",
   "start_date": "2024-12-16",
-  "market_date": "2026-12-15",
-  "generated_at": "2026-12-15T20:27:36+00:00",
+  "market_date": "2026-12-16",
+  "generated_at": "2026-12-16T15:40:04+00:00",
   "live_evaluation": true,
   "starting_value": 1000.0,
   "assets": [
@@ -60,23 +60,23 @@
   "summary": {
     "bandit": {
       "label": "Contextual allocator",
-      "final_value": 1256.09,
-      "return_percent": 25.61
+      "final_value": 1256.33,
+      "return_percent": 25.63
     },
     "panic": {
       "label": "Panic seller",
-      "final_value": 1218.32,
-      "return_percent": 21.83
+      "final_value": 1214.36,
+      "return_percent": 21.44
     },
     "fomo": {
       "label": "Performance chaser",
-      "final_value": 1254.9,
-      "return_percent": 25.49
+      "final_value": 1253.71,
+      "return_percent": 25.37
     },
     "dip": {
       "label": "Dip buyer",
-      "final_value": 1398.78,
-      "return_percent": 39.88
+      "final_value": 1392.32,
+      "return_percent": 39.23
     }
   },
   "average_weights": {
@@ -84,17 +84,17 @@
     "xlv": 19.3,
     "xle": 21.5,
     "xlf": 18.5,
-    "xlp": 18.5
+    "xlp": 18.4
   },
   "maximum_weekly_move": 2.2,
-  "total_turnover": 64.0,
+  "total_turnover": 64.2,
   "total_cost": 0.72,
   "panic_switches": 17,
   "fomo_switches": 27,
-  "dip_switches": 29,
+  "dip_switches": 30,
   "panic_total_cost": 9.14,
   "fomo_total_cost": 15.64,
-  "dip_total_cost": 17.17,
+  "dip_total_cost": 17.86,
   "points": [
     {
       "date": "2024-12-16",
@@ -332,7 +332,7 @@
       "bandit": 1022.61,
       "panic": 1019.55,
       "fomo": 1022.02,
-      "dip": 1008.89
+      "dip": 1008.9
     },
     {
       "date": "2025-02-06",
@@ -576,7 +576,7 @@
       "date": "2025-03-27",
       "bandit": 1007.32,
       "panic": 1002.25,
-      "fomo": 965.52,
+      "fomo": 965.53,
       "dip": 968.8
     },
     {
@@ -1024,7 +1024,7 @@
       "date": "2025-06-30",
       "bandit": 1025.81,
       "panic": 1000.64,
-      "fomo": 1016.58,
+      "fomo": 1016.59,
       "dip": 1054.2
     },
     {
@@ -1387,7 +1387,7 @@
     {
       "date": "2025-09-12",
       "bandit": 1060.78,
-      "panic": 1007.91,
+      "panic": 1007.9,
       "fomo": 1039.5,
       "dip": 1112.81
     },
@@ -1520,7 +1520,7 @@
     {
       "date": "2025-10-09",
       "bandit": 1080.62,
-      "panic": 1053.84,
+      "panic": 1053.85,
       "fomo": 1054.69,
       "dip": 1122.8
     },
@@ -1667,7 +1667,7 @@
     {
       "date": "2025-11-07",
       "bandit": 1081.79,
-      "panic": 1050.8,
+      "panic": 1050.81,
       "fomo": 1043.29,
       "dip": 1132.61
     },
@@ -1729,7 +1729,7 @@
     },
     {
       "date": "2025-11-20",
-      "bandit": 1069.02,
+      "bandit": 1069.03,
       "panic": 1048.82,
       "fomo": 1027.88,
       "dip": 1078.61
@@ -2472,7 +2472,7 @@
     {
       "date": "2026-04-27",
       "bandit": 1181.63,
-      "panic": 1119.05,
+      "panic": 1119.06,
       "fomo": 1349.0,
       "dip": 1157.8
     },
@@ -2620,7 +2620,7 @@
       "date": "2026-05-27",
       "bandit": 1236.56,
       "panic": 1225.57,
-      "fomo": 1379.54,
+      "fomo": 1379.53,
       "dip": 1185.77
     },
     {
@@ -2766,7 +2766,7 @@
     {
       "date": "2026-06-26",
       "bandit": 1245.7,
-      "panic": 1182.73,
+      "panic": 1182.74,
       "fomo": 1415.33,
       "dip": 1263.12
     },
@@ -2920,7 +2920,7 @@
     {
       "date": "2026-07-29",
       "bandit": 1269.71,
-      "panic": 1205.71,
+      "panic": 1205.72,
       "fomo": 1449.46,
       "dip": 1290.87
     },
@@ -3130,13 +3130,13 @@
     {
       "date": "2026-09-10",
       "bandit": 1325.06,
-      "panic": 1223.65,
+      "panic": 1223.66,
       "fomo": 1446.81,
-      "dip": 1473.15
+      "dip": 1473.14
     },
     {
       "date": "2026-09-11",
-      "bandit": 1332.56,
+      "bandit": 1332.57,
       "panic": 1225.64,
       "fomo": 1449.16,
       "dip": 1486.57
@@ -3223,7 +3223,7 @@
       "bandit": 1326.56,
       "panic": 1210.69,
       "fomo": 1459.53,
-      "dip": 1505.3
+      "dip": 1505.29
     },
     {
       "date": "2026-09-30",
@@ -3335,7 +3335,7 @@
       "bandit": 1383.32,
       "panic": 1263.5,
       "fomo": 1470.49,
-      "dip": 1522.57
+      "dip": 1522.56
     },
     {
       "date": "2026-10-22",
@@ -3438,7 +3438,7 @@
     {
       "date": "2026-11-11",
       "bandit": 1376.31,
-      "panic": 1295.41,
+      "panic": 1295.42,
       "fomo": 1415.58,
       "dip": 1466.93
     },
@@ -3598,10 +3598,17 @@
     },
     {
       "date": "2026-12-15",
-      "bandit": 1256.09,
-      "panic": 1218.32,
-      "fomo": 1254.9,
-      "dip": 1398.78
+      "bandit": 1251.11,
+      "panic": 1213.72,
+      "fomo": 1252.15,
+      "dip": 1390.59
+    },
+    {
+      "date": "2026-12-16",
+      "bandit": 1256.33,
+      "panic": 1214.36,
+      "fomo": 1253.71,
+      "dip": 1392.32
     }
   ],
   "decisions": [
@@ -5769,7 +5776,7 @@
       "date": "2026-03-02",
       "week_ending": "2026-03-09",
       "weights": {
-        "xlk": 21.7,
+        "xlk": 21.6,
         "xlv": 18.2,
         "xle": 22.1,
         "xlf": 19.8,
@@ -7200,9 +7207,45 @@
         "xlf": 0.072,
         "xlp": 0.094
       },
-      "weekly_return": -5.52,
+      "weekly_return": -5.89,
       "turnover": 0.52,
       "cost": 0.01,
+      "reason": "continuous contextual estimate"
+    },
+    {
+      "date": "2026-12-15",
+      "week_ending": "2026-12-16",
+      "weights": {
+        "xlk": 27.9,
+        "xlv": 17.2,
+        "xle": 20.5,
+        "xlf": 17.5,
+        "xlp": 16.8
+      },
+      "targets": {
+        "xlk": 28.3,
+        "xlv": 16.9,
+        "xle": 20.9,
+        "xlf": 17.5,
+        "xlp": 16.3
+      },
+      "predictions": {
+        "xlk": 0.559,
+        "xlv": -0.214,
+        "xle": 0.097,
+        "xlf": -0.159,
+        "xlp": -0.283
+      },
+      "uncertainties": {
+        "xlk": 0.183,
+        "xlv": 0.088,
+        "xle": 0.07,
+        "xlf": 0.069,
+        "xlp": 0.109
+      },
+      "weekly_return": 0.42,
+      "turnover": 0.26,
+      "cost": 0.0,
       "reason": "continuous contextual estimate"
     }
   ]
