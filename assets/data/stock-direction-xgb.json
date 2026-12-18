@@ -1,8 +1,8 @@
 {
   "experiment": "stock-direction-xgboost",
   "live_evaluation": true,
-  "generated_at": "2026-12-16T15:39:54+00:00",
-  "market_date": "2026-12-16",
+  "generated_at": "2026-12-18T06:47:33+00:00",
+  "market_date": "2026-12-17",
   "history_start": "2020-10-30",
   "test_start": "2025-06-24",
   "train_target_end": "2025-06-23",
@@ -96,77 +96,77 @@
   "model": {
     "name": "XGBoost multiclass classifier",
     "training_samples": 11640,
-    "test_samples": 3730,
+    "test_samples": 3740,
     "training_dates": 1164,
-    "test_dates": 373,
+    "test_dates": 374,
     "trees": 260,
     "max_depth": 3,
     "learning_rate": 0.04
   },
   "metrics": {
-    "accuracy": 28.39,
-    "balanced_accuracy": 28.6,
-    "macro_f1": 28.23,
-    "direction_accuracy": 49.46,
-    "majority_accuracy": 28.2,
+    "accuracy": 28.56,
+    "balanced_accuracy": 28.73,
+    "macro_f1": 28.38,
+    "direction_accuracy": 49.55,
+    "majority_accuracy": 28.24,
     "majority_balanced_accuracy": 25.0
   },
   "class_distribution": [
-    831,
-    943,
-    1052,
-    904
+    830,
+    941,
+    1056,
+    913
   ],
   "confusion_matrix": [
     [
-      251,
-      129,
-      149,
-      302
+      252,
+      127,
+      142,
+      309
     ],
     [
-      199,
-      211,
-      247,
-      286
+      200,
+      208,
+      250,
+      283
     ],
     [
-      230,
-      259,
-      270,
-      293
+      226,
+      261,
+      280,
+      289
     ],
     [
-      255,
-      157,
-      165,
-      327
+      260,
+      156,
+      169,
+      328
     ]
   ],
   "confusion_matrix_percent": [
     [
-      30.2,
-      15.5,
-      17.9,
-      36.3
+      30.4,
+      15.3,
+      17.1,
+      37.2
     ],
     [
-      21.1,
-      22.4,
-      26.2,
-      30.3
+      21.3,
+      22.1,
+      26.6,
+      30.1
     ],
     [
-      21.9,
-      24.6,
-      25.7,
-      27.9
+      21.4,
+      24.7,
+      26.5,
+      27.4
     ],
     [
-      28.2,
-      17.4,
-      18.3,
-      36.2
+      28.5,
+      17.1,
+      18.5,
+      35.9
     ]
   ],
   "per_stock": [
@@ -174,1880 +174,1910 @@
       "id": "msft",
       "symbol": "MSFT",
       "name": "Microsoft",
-      "accuracy": 28.69,
-      "direction_accuracy": 47.18,
-      "samples": 373
+      "accuracy": 29.68,
+      "direction_accuracy": 48.13,
+      "samples": 374
     },
     {
       "id": "google",
       "symbol": "GOOGL",
       "name": "Google",
-      "accuracy": 22.52,
-      "direction_accuracy": 46.65,
-      "samples": 373
+      "accuracy": 24.06,
+      "direction_accuracy": 48.4,
+      "samples": 374
     },
     {
       "id": "amazon",
       "symbol": "AMZN",
       "name": "Amazon",
-      "accuracy": 28.95,
-      "direction_accuracy": 48.26,
-      "samples": 373
+      "accuracy": 28.61,
+      "direction_accuracy": 47.86,
+      "samples": 374
     },
     {
       "id": "pg",
       "symbol": "PG",
       "name": "Procter & Gamble",
-      "accuracy": 28.42,
-      "direction_accuracy": 51.47,
-      "samples": 373
+      "accuracy": 29.14,
+      "direction_accuracy": 50.8,
+      "samples": 374
     },
     {
       "id": "jpm",
       "symbol": "JPM",
       "name": "JPMorgan",
-      "accuracy": 25.2,
-      "direction_accuracy": 47.18,
-      "samples": 373
+      "accuracy": 27.01,
+      "direction_accuracy": 48.13,
+      "samples": 374
     },
     {
       "id": "jnj",
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "accuracy": 32.71,
-      "direction_accuracy": 52.82,
-      "samples": 373
+      "accuracy": 33.16,
+      "direction_accuracy": 53.48,
+      "samples": 374
     },
     {
       "id": "xom",
       "symbol": "XOM",
       "name": "Exxon Mobil",
-      "accuracy": 26.01,
-      "direction_accuracy": 49.6,
-      "samples": 373
+      "accuracy": 24.06,
+      "direction_accuracy": 47.59,
+      "samples": 374
     },
     {
       "id": "cat",
       "symbol": "CAT",
       "name": "Caterpillar",
-      "accuracy": 32.44,
-      "direction_accuracy": 49.87,
-      "samples": 373
+      "accuracy": 33.96,
+      "direction_accuracy": 52.41,
+      "samples": 374
     },
     {
       "id": "nee",
       "symbol": "NEE",
       "name": "NextEra Energy",
-      "accuracy": 27.88,
-      "direction_accuracy": 53.35,
-      "samples": 373
+      "accuracy": 27.27,
+      "direction_accuracy": 52.94,
+      "samples": 374
     },
     {
       "id": "lin",
       "symbol": "LIN",
       "name": "Linde",
-      "accuracy": 31.1,
-      "direction_accuracy": 48.26,
-      "samples": 373
+      "accuracy": 28.61,
+      "direction_accuracy": 45.72,
+      "samples": 374
     }
   ],
   "accuracy_history": [
     {
       "date": "2025-07-22",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.5
+      "accuracy": 29.0,
+      "direction_accuracy": 53.0
     },
     {
       "date": "2025-07-23",
-      "accuracy": 32.38,
-      "direction_accuracy": 51.9
+      "accuracy": 29.52,
+      "direction_accuracy": 52.38
     },
     {
       "date": "2025-07-24",
-      "accuracy": 32.73,
-      "direction_accuracy": 51.82
+      "accuracy": 30.0,
+      "direction_accuracy": 52.27
     },
     {
       "date": "2025-07-25",
-      "accuracy": 33.04,
-      "direction_accuracy": 52.17
+      "accuracy": 30.0,
+      "direction_accuracy": 52.61
     },
     {
       "date": "2025-07-28",
-      "accuracy": 32.92,
-      "direction_accuracy": 52.08
+      "accuracy": 30.0,
+      "direction_accuracy": 52.5
     },
     {
       "date": "2025-07-29",
-      "accuracy": 32.4,
-      "direction_accuracy": 50.8
+      "accuracy": 30.0,
+      "direction_accuracy": 51.6
     },
     {
       "date": "2025-07-30",
-      "accuracy": 31.54,
-      "direction_accuracy": 50.77
+      "accuracy": 29.23,
+      "direction_accuracy": 51.92
     },
     {
       "date": "2025-07-31",
-      "accuracy": 31.48,
-      "direction_accuracy": 51.11
+      "accuracy": 29.26,
+      "direction_accuracy": 52.22
     },
     {
       "date": "2025-08-01",
-      "accuracy": 32.5,
-      "direction_accuracy": 51.79
+      "accuracy": 30.36,
+      "direction_accuracy": 52.86
     },
     {
       "date": "2025-08-04",
-      "accuracy": 31.72,
-      "direction_accuracy": 51.38
+      "accuracy": 29.66,
+      "direction_accuracy": 52.07
     },
     {
       "date": "2025-08-05",
-      "accuracy": 31.0,
-      "direction_accuracy": 51.33
+      "accuracy": 29.33,
+      "direction_accuracy": 52.33
     },
     {
       "date": "2025-08-06",
-      "accuracy": 31.29,
-      "direction_accuracy": 51.61
+      "accuracy": 30.0,
+      "direction_accuracy": 52.9
     },
     {
       "date": "2025-08-07",
-      "accuracy": 31.25,
-      "direction_accuracy": 51.56
+      "accuracy": 29.69,
+      "direction_accuracy": 52.19
     },
     {
       "date": "2025-08-08",
-      "accuracy": 31.52,
-      "direction_accuracy": 51.52
+      "accuracy": 30.0,
+      "direction_accuracy": 52.12
     },
     {
       "date": "2025-08-11",
-      "accuracy": 30.88,
-      "direction_accuracy": 51.18
+      "accuracy": 29.71,
+      "direction_accuracy": 52.06
     },
     {
       "date": "2025-08-12",
-      "accuracy": 31.14,
-      "direction_accuracy": 50.86
+      "accuracy": 30.0,
+      "direction_accuracy": 51.71
     },
     {
       "date": "2025-08-13",
-      "accuracy": 31.39,
-      "direction_accuracy": 51.11
-    },
-    {
-      "date": "2025-08-14",
-      "accuracy": 30.81,
-      "direction_accuracy": 50.54
-    },
-    {
-      "date": "2025-08-15",
-      "accuracy": 30.53,
-      "direction_accuracy": 50.53
-    },
-    {
-      "date": "2025-08-18",
-      "accuracy": 30.77,
-      "direction_accuracy": 51.03
-    },
-    {
-      "date": "2025-08-19",
-      "accuracy": 30.75,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-08-20",
-      "accuracy": 30.49,
-      "direction_accuracy": 50.98
-    },
-    {
-      "date": "2025-08-21",
-      "accuracy": 31.19,
+      "accuracy": 30.0,
       "direction_accuracy": 51.67
     },
     {
+      "date": "2025-08-14",
+      "accuracy": 29.46,
+      "direction_accuracy": 51.35
+    },
+    {
+      "date": "2025-08-15",
+      "accuracy": 29.21,
+      "direction_accuracy": 51.58
+    },
+    {
+      "date": "2025-08-18",
+      "accuracy": 29.49,
+      "direction_accuracy": 51.79
+    },
+    {
+      "date": "2025-08-19",
+      "accuracy": 29.5,
+      "direction_accuracy": 51.5
+    },
+    {
+      "date": "2025-08-20",
+      "accuracy": 29.27,
+      "direction_accuracy": 51.46
+    },
+    {
+      "date": "2025-08-21",
+      "accuracy": 29.76,
+      "direction_accuracy": 52.14
+    },
+    {
       "date": "2025-08-22",
-      "accuracy": 31.4,
-      "direction_accuracy": 51.86
+      "accuracy": 30.23,
+      "direction_accuracy": 52.56
     },
     {
       "date": "2025-08-25",
-      "accuracy": 31.59,
-      "direction_accuracy": 51.59
+      "accuracy": 30.23,
+      "direction_accuracy": 52.05
     },
     {
       "date": "2025-08-26",
-      "accuracy": 31.78,
-      "direction_accuracy": 51.56
+      "accuracy": 30.44,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2025-08-27",
-      "accuracy": 32.17,
-      "direction_accuracy": 51.74
+      "accuracy": 30.65,
+      "direction_accuracy": 51.96
     },
     {
       "date": "2025-08-28",
-      "accuracy": 31.91,
-      "direction_accuracy": 51.49
+      "accuracy": 30.64,
+      "direction_accuracy": 51.91
     },
     {
       "date": "2025-08-29",
-      "accuracy": 32.5,
-      "direction_accuracy": 52.29
+      "accuracy": 31.25,
+      "direction_accuracy": 52.71
     },
     {
       "date": "2025-09-02",
-      "accuracy": 32.65,
-      "direction_accuracy": 52.45
+      "accuracy": 31.43,
+      "direction_accuracy": 52.86
     },
     {
       "date": "2025-09-03",
-      "accuracy": 32.6,
-      "direction_accuracy": 52.2
+      "accuracy": 31.4,
+      "direction_accuracy": 52.6
     },
     {
       "date": "2025-09-04",
-      "accuracy": 32.75,
-      "direction_accuracy": 52.55
+      "accuracy": 31.57,
+      "direction_accuracy": 52.94
     },
     {
       "date": "2025-09-05",
-      "accuracy": 33.08,
-      "direction_accuracy": 52.69
+      "accuracy": 31.92,
+      "direction_accuracy": 53.08
     },
     {
       "date": "2025-09-08",
-      "accuracy": 33.02,
-      "direction_accuracy": 52.64
+      "accuracy": 31.7,
+      "direction_accuracy": 52.83
     },
     {
       "date": "2025-09-09",
-      "accuracy": 32.78,
+      "accuracy": 31.3,
       "direction_accuracy": 52.41
     },
     {
       "date": "2025-09-10",
-      "accuracy": 32.55,
-      "direction_accuracy": 52.36
+      "accuracy": 31.27,
+      "direction_accuracy": 52.73
     },
     {
       "date": "2025-09-11",
-      "accuracy": 32.32,
-      "direction_accuracy": 52.14
+      "accuracy": 31.07,
+      "direction_accuracy": 52.5
     },
     {
       "date": "2025-09-12",
-      "accuracy": 32.11,
-      "direction_accuracy": 51.93
+      "accuracy": 30.7,
+      "direction_accuracy": 52.11
     },
     {
       "date": "2025-09-15",
-      "accuracy": 31.9,
-      "direction_accuracy": 51.9
+      "accuracy": 30.52,
+      "direction_accuracy": 52.24
     },
     {
       "date": "2025-09-16",
-      "accuracy": 31.69,
-      "direction_accuracy": 51.69
+      "accuracy": 30.51,
+      "direction_accuracy": 52.37
     },
     {
       "date": "2025-09-17",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.5
+      "accuracy": 30.5,
+      "direction_accuracy": 52.33
     },
     {
       "date": "2025-09-18",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.33
+      "accuracy": 30.17,
+      "direction_accuracy": 52.33
     },
     {
       "date": "2025-09-19",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.0
+      "accuracy": 30.17,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2025-09-22",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.17
+      "accuracy": 30.0,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2025-09-23",
-      "accuracy": 30.83,
-      "direction_accuracy": 51.0
+      "accuracy": 29.5,
+      "direction_accuracy": 51.67
     },
     {
       "date": "2025-09-24",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.17
+      "accuracy": 30.0,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2025-09-25",
-      "accuracy": 30.83,
-      "direction_accuracy": 51.0
+      "accuracy": 29.67,
+      "direction_accuracy": 51.5
     },
     {
       "date": "2025-09-26",
-      "accuracy": 31.5,
+      "accuracy": 30.0,
       "direction_accuracy": 51.33
     },
     {
       "date": "2025-09-29",
-      "accuracy": 31.83,
+      "accuracy": 30.5,
       "direction_accuracy": 51.83
     },
     {
       "date": "2025-09-30",
-      "accuracy": 32.17,
-      "direction_accuracy": 52.17
+      "accuracy": 30.67,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2025-10-01",
-      "accuracy": 31.67,
-      "direction_accuracy": 51.5
+      "accuracy": 30.83,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2025-10-02",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.33
+      "accuracy": 30.5,
+      "direction_accuracy": 51.5
     },
     {
       "date": "2025-10-03",
-      "accuracy": 30.67,
-      "direction_accuracy": 50.67
+      "accuracy": 29.83,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2025-10-06",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.0
+      "accuracy": 30.0,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2025-10-07",
-      "accuracy": 31.33,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-10-08",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-10-09",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.5
-    },
-    {
-      "date": "2025-10-10",
-      "accuracy": 31.83,
-      "direction_accuracy": 52.17
-    },
-    {
-      "date": "2025-10-13",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.83
-    },
-    {
-      "date": "2025-10-14",
-      "accuracy": 31.67,
-      "direction_accuracy": 51.5
-    },
-    {
-      "date": "2025-10-15",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.83
-    },
-    {
-      "date": "2025-10-16",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.83
-    },
-    {
-      "date": "2025-10-17",
-      "accuracy": 31.0,
-      "direction_accuracy": 51.17
-    },
-    {
-      "date": "2025-10-20",
-      "accuracy": 31.0,
-      "direction_accuracy": 50.83
-    },
-    {
-      "date": "2025-10-21",
-      "accuracy": 31.33,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-10-22",
-      "accuracy": 31.17,
-      "direction_accuracy": 51.17
-    },
-    {
-      "date": "2025-10-23",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.17
-    },
-    {
-      "date": "2025-10-24",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.33
-    },
-    {
-      "date": "2025-10-27",
-      "accuracy": 31.5,
-      "direction_accuracy": 51.17
-    },
-    {
-      "date": "2025-10-28",
-      "accuracy": 32.0,
-      "direction_accuracy": 51.67
-    },
-    {
-      "date": "2025-10-29",
-      "accuracy": 32.17,
-      "direction_accuracy": 51.5
-    },
-    {
-      "date": "2025-10-30",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-10-31",
-      "accuracy": 31.5,
-      "direction_accuracy": 50.83
-    },
-    {
-      "date": "2025-11-03",
-      "accuracy": 31.67,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-11-04",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.33
-    },
-    {
-      "date": "2025-11-05",
-      "accuracy": 31.33,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-11-06",
-      "accuracy": 31.0,
-      "direction_accuracy": 51.0
-    },
-    {
-      "date": "2025-11-07",
-      "accuracy": 31.83,
-      "direction_accuracy": 51.67
-    },
-    {
-      "date": "2025-11-10",
-      "accuracy": 31.67,
-      "direction_accuracy": 51.67
-    },
-    {
-      "date": "2025-11-11",
-      "accuracy": 31.67,
-      "direction_accuracy": 51.5
-    },
-    {
-      "date": "2025-11-12",
-      "accuracy": 32.0,
-      "direction_accuracy": 51.5
-    },
-    {
-      "date": "2025-11-13",
-      "accuracy": 32.0,
-      "direction_accuracy": 51.33
-    },
-    {
-      "date": "2025-11-14",
-      "accuracy": 31.33,
+      "accuracy": 30.17,
       "direction_accuracy": 50.67
     },
     {
-      "date": "2025-11-17",
-      "accuracy": 31.17,
-      "direction_accuracy": 50.17
+      "date": "2025-10-08",
+      "accuracy": 30.17,
+      "direction_accuracy": 50.67
     },
     {
-      "date": "2025-11-18",
-      "accuracy": 31.17,
+      "date": "2025-10-09",
+      "accuracy": 30.5,
+      "direction_accuracy": 51.17
+    },
+    {
+      "date": "2025-10-10",
+      "accuracy": 30.67,
+      "direction_accuracy": 51.5
+    },
+    {
+      "date": "2025-10-13",
+      "accuracy": 30.67,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2025-10-14",
+      "accuracy": 30.33,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2025-10-15",
+      "accuracy": 30.5,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2025-10-16",
+      "accuracy": 30.0,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2025-10-17",
+      "accuracy": 29.5,
       "direction_accuracy": 50.33
     },
     {
-      "date": "2025-11-19",
-      "accuracy": 31.0,
+      "date": "2025-10-20",
+      "accuracy": 29.83,
       "direction_accuracy": 50.17
     },
     {
-      "date": "2025-11-20",
-      "accuracy": 30.83,
+      "date": "2025-10-21",
+      "accuracy": 30.17,
       "direction_accuracy": 50.33
     },
     {
-      "date": "2025-11-21",
+      "date": "2025-10-22",
+      "accuracy": 29.83,
+      "direction_accuracy": 50.33
+    },
+    {
+      "date": "2025-10-23",
+      "accuracy": 30.33,
+      "direction_accuracy": 50.17
+    },
+    {
+      "date": "2025-10-24",
       "accuracy": 30.67,
       "direction_accuracy": 50.33
     },
     {
-      "date": "2025-11-24",
-      "accuracy": 30.5,
+      "date": "2025-10-27",
+      "accuracy": 30.33,
+      "direction_accuracy": 50.17
+    },
+    {
+      "date": "2025-10-28",
+      "accuracy": 30.67,
+      "direction_accuracy": 50.67
+    },
+    {
+      "date": "2025-10-29",
+      "accuracy": 30.67,
+      "direction_accuracy": 50.33
+    },
+    {
+      "date": "2025-10-30",
+      "accuracy": 30.17,
+      "direction_accuracy": 49.67
+    },
+    {
+      "date": "2025-10-31",
+      "accuracy": 30.17,
       "direction_accuracy": 50.0
     },
     {
-      "date": "2025-11-25",
-      "accuracy": 30.83,
-      "direction_accuracy": 50.0
-    },
-    {
-      "date": "2025-11-26",
-      "accuracy": 30.5,
+      "date": "2025-11-03",
+      "accuracy": 30.17,
       "direction_accuracy": 49.83
     },
     {
-      "date": "2025-11-28",
+      "date": "2025-11-04",
       "accuracy": 30.17,
-      "direction_accuracy": 49.5
+      "direction_accuracy": 49.83
     },
     {
-      "date": "2025-12-01",
+      "date": "2025-11-05",
       "accuracy": 29.83,
-      "direction_accuracy": 49.33
+      "direction_accuracy": 49.67
     },
     {
-      "date": "2025-12-02",
-      "accuracy": 29.83,
-      "direction_accuracy": 49.17
-    },
-    {
-      "date": "2025-12-03",
+      "date": "2025-11-06",
       "accuracy": 30.0,
-      "direction_accuracy": 49.17
+      "direction_accuracy": 50.17
     },
     {
-      "date": "2025-12-04",
-      "accuracy": 30.0,
+      "date": "2025-11-07",
+      "accuracy": 30.83,
+      "direction_accuracy": 50.67
+    },
+    {
+      "date": "2025-11-10",
+      "accuracy": 31.0,
+      "direction_accuracy": 50.67
+    },
+    {
+      "date": "2025-11-11",
+      "accuracy": 31.17,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2025-11-12",
+      "accuracy": 31.33,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2025-11-13",
+      "accuracy": 31.5,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2025-11-14",
+      "accuracy": 31.0,
+      "direction_accuracy": 49.67
+    },
+    {
+      "date": "2025-11-17",
+      "accuracy": 30.67,
       "direction_accuracy": 49.0
     },
     {
-      "date": "2025-12-05",
+      "date": "2025-11-18",
+      "accuracy": 30.67,
+      "direction_accuracy": 49.17
+    },
+    {
+      "date": "2025-11-19",
+      "accuracy": 30.5,
+      "direction_accuracy": 49.0
+    },
+    {
+      "date": "2025-11-20",
+      "accuracy": 30.5,
+      "direction_accuracy": 49.33
+    },
+    {
+      "date": "2025-11-21",
+      "accuracy": 30.17,
+      "direction_accuracy": 49.17
+    },
+    {
+      "date": "2025-11-24",
+      "accuracy": 30.0,
+      "direction_accuracy": 48.83
+    },
+    {
+      "date": "2025-11-25",
+      "accuracy": 30.5,
+      "direction_accuracy": 49.0
+    },
+    {
+      "date": "2025-11-26",
+      "accuracy": 30.17,
+      "direction_accuracy": 48.83
+    },
+    {
+      "date": "2025-11-28",
+      "accuracy": 29.83,
+      "direction_accuracy": 48.5
+    },
+    {
+      "date": "2025-12-01",
+      "accuracy": 29.67,
+      "direction_accuracy": 48.5
+    },
+    {
+      "date": "2025-12-02",
+      "accuracy": 30.0,
+      "direction_accuracy": 48.67
+    },
+    {
+      "date": "2025-12-03",
       "accuracy": 30.33,
-      "direction_accuracy": 49.5
+      "direction_accuracy": 48.83
+    },
+    {
+      "date": "2025-12-04",
+      "accuracy": 30.17,
+      "direction_accuracy": 48.67
+    },
+    {
+      "date": "2025-12-05",
+      "accuracy": 30.5,
+      "direction_accuracy": 49.0
     },
     {
       "date": "2025-12-08",
-      "accuracy": 30.33,
-      "direction_accuracy": 49.5
+      "accuracy": 30.67,
+      "direction_accuracy": 49.33
     },
     {
       "date": "2025-12-09",
-      "accuracy": 30.5,
-      "direction_accuracy": 49.67
+      "accuracy": 30.67,
+      "direction_accuracy": 49.0
     },
     {
       "date": "2025-12-10",
       "accuracy": 31.0,
-      "direction_accuracy": 50.17
+      "direction_accuracy": 49.33
     },
     {
       "date": "2025-12-11",
-      "accuracy": 31.17,
-      "direction_accuracy": 50.5
+      "accuracy": 31.0,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2025-12-12",
-      "accuracy": 31.17,
-      "direction_accuracy": 50.67
+      "accuracy": 31.0,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2025-12-15",
       "accuracy": 31.17,
-      "direction_accuracy": 50.33
+      "direction_accuracy": 49.83
     },
     {
       "date": "2025-12-16",
       "accuracy": 31.33,
-      "direction_accuracy": 50.33
+      "direction_accuracy": 49.83
     },
     {
       "date": "2025-12-17",
-      "accuracy": 30.83,
-      "direction_accuracy": 50.17
+      "accuracy": 31.0,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2025-12-18",
-      "accuracy": 30.67,
-      "direction_accuracy": 50.0
+      "accuracy": 30.83,
+      "direction_accuracy": 49.67
     },
     {
       "date": "2025-12-19",
-      "accuracy": 31.0,
-      "direction_accuracy": 50.83
+      "accuracy": 31.5,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2025-12-22",
-      "accuracy": 30.5,
-      "direction_accuracy": 50.17
+      "accuracy": 31.17,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2025-12-23",
-      "accuracy": 30.83,
-      "direction_accuracy": 50.0
+      "accuracy": 31.67,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2025-12-24",
-      "accuracy": 30.5,
-      "direction_accuracy": 49.33
+      "accuracy": 31.67,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2025-12-26",
-      "accuracy": 30.83,
-      "direction_accuracy": 49.67
+      "accuracy": 31.83,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2025-12-29",
-      "accuracy": 30.5,
-      "direction_accuracy": 49.0
+      "accuracy": 31.33,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2025-12-30",
-      "accuracy": 31.33,
-      "direction_accuracy": 49.67
+      "accuracy": 32.17,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2025-12-31",
-      "accuracy": 31.17,
-      "direction_accuracy": 49.67
+      "accuracy": 32.17,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-01-02",
-      "accuracy": 31.33,
-      "direction_accuracy": 50.17
+      "accuracy": 32.33,
+      "direction_accuracy": 51.33
     },
     {
       "date": "2026-01-05",
-      "accuracy": 31.5,
-      "direction_accuracy": 50.0
+      "accuracy": 32.5,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2026-01-06",
-      "accuracy": 31.0,
-      "direction_accuracy": 49.5
+      "accuracy": 31.83,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-01-07",
-      "accuracy": 30.17,
-      "direction_accuracy": 48.5
+      "accuracy": 31.33,
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-01-08",
-      "accuracy": 30.67,
-      "direction_accuracy": 48.83
+      "accuracy": 32.0,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-01-09",
-      "accuracy": 30.33,
-      "direction_accuracy": 48.83
+      "accuracy": 31.67,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2026-01-12",
-      "accuracy": 30.67,
-      "direction_accuracy": 48.83
+      "accuracy": 32.0,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2026-01-13",
-      "accuracy": 30.5,
-      "direction_accuracy": 49.0
+      "accuracy": 32.17,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2026-01-14",
-      "accuracy": 30.67,
-      "direction_accuracy": 49.67
+      "accuracy": 32.5,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-01-15",
-      "accuracy": 30.33,
-      "direction_accuracy": 49.67
+      "accuracy": 32.17,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-01-16",
-      "accuracy": 29.5,
-      "direction_accuracy": 49.17
+      "accuracy": 31.33,
+      "direction_accuracy": 51.5
     },
     {
       "date": "2026-01-20",
-      "accuracy": 30.0,
-      "direction_accuracy": 49.67
+      "accuracy": 31.83,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2026-01-21",
-      "accuracy": 30.0,
-      "direction_accuracy": 50.0
+      "accuracy": 31.67,
+      "direction_accuracy": 52.17
     },
     {
       "date": "2026-01-22",
-      "accuracy": 30.0,
-      "direction_accuracy": 49.83
+      "accuracy": 31.83,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2026-01-23",
-      "accuracy": 30.0,
-      "direction_accuracy": 49.83
+      "accuracy": 31.5,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-01-26",
-      "accuracy": 29.83,
-      "direction_accuracy": 49.5
+      "accuracy": 31.67,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-01-27",
-      "accuracy": 29.67,
-      "direction_accuracy": 49.5
+      "accuracy": 31.67,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2026-01-28",
-      "accuracy": 29.5,
-      "direction_accuracy": 49.5
+      "accuracy": 31.5,
+      "direction_accuracy": 52.0
     },
     {
       "date": "2026-01-29",
-      "accuracy": 29.67,
-      "direction_accuracy": 49.83
+      "accuracy": 31.5,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-01-30",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.33
+      "accuracy": 31.33,
+      "direction_accuracy": 51.67
     },
     {
       "date": "2026-02-02",
-      "accuracy": 29.33,
-      "direction_accuracy": 48.83
+      "accuracy": 31.17,
+      "direction_accuracy": 51.33
     },
     {
       "date": "2026-02-03",
-      "accuracy": 29.5,
-      "direction_accuracy": 49.33
+      "accuracy": 31.17,
+      "direction_accuracy": 51.67
     },
     {
       "date": "2026-02-04",
-      "accuracy": 29.67,
-      "direction_accuracy": 49.0
+      "accuracy": 30.83,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-02-05",
-      "accuracy": 29.5,
-      "direction_accuracy": 48.83
+      "accuracy": 30.67,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-02-06",
-      "accuracy": 29.67,
-      "direction_accuracy": 48.67
+      "accuracy": 30.5,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-02-09",
-      "accuracy": 29.17,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-02-10",
-      "accuracy": 28.83,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-02-11",
-      "accuracy": 29.0,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-02-12",
-      "accuracy": 28.67,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-02-13",
-      "accuracy": 29.0,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-02-17",
-      "accuracy": 28.83,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-02-18",
-      "accuracy": 28.67,
-      "direction_accuracy": 48.83
-    },
-    {
-      "date": "2026-02-19",
-      "accuracy": 28.33,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-02-20",
-      "accuracy": 28.5,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-02-23",
-      "accuracy": 28.17,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-02-24",
-      "accuracy": 27.5,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-02-25",
-      "accuracy": 28.0,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-02-26",
-      "accuracy": 28.33,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-02-27",
-      "accuracy": 28.67,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-03-02",
-      "accuracy": 28.83,
-      "direction_accuracy": 48.83
-    },
-    {
-      "date": "2026-03-03",
-      "accuracy": 28.5,
-      "direction_accuracy": 49.33
-    },
-    {
-      "date": "2026-03-04",
-      "accuracy": 28.67,
-      "direction_accuracy": 49.33
-    },
-    {
-      "date": "2026-03-05",
-      "accuracy": 28.5,
-      "direction_accuracy": 49.17
-    },
-    {
-      "date": "2026-03-06",
-      "accuracy": 28.83,
-      "direction_accuracy": 49.17
-    },
-    {
-      "date": "2026-03-09",
-      "accuracy": 28.67,
-      "direction_accuracy": 49.0
-    },
-    {
-      "date": "2026-03-10",
-      "accuracy": 28.33,
-      "direction_accuracy": 48.83
-    },
-    {
-      "date": "2026-03-11",
-      "accuracy": 28.5,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-03-12",
-      "accuracy": 28.5,
-      "direction_accuracy": 49.0
-    },
-    {
-      "date": "2026-03-13",
-      "accuracy": 28.5,
-      "direction_accuracy": 50.17
-    },
-    {
-      "date": "2026-03-16",
-      "accuracy": 28.33,
+      "accuracy": 30.0,
       "direction_accuracy": 50.0
     },
     {
+      "date": "2026-02-10",
+      "accuracy": 29.83,
+      "direction_accuracy": 50.0
+    },
+    {
+      "date": "2026-02-11",
+      "accuracy": 29.83,
+      "direction_accuracy": 49.83
+    },
+    {
+      "date": "2026-02-12",
+      "accuracy": 29.83,
+      "direction_accuracy": 50.17
+    },
+    {
+      "date": "2026-02-13",
+      "accuracy": 30.17,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2026-02-17",
+      "accuracy": 30.17,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-02-18",
+      "accuracy": 29.83,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2026-02-19",
+      "accuracy": 29.67,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2026-02-20",
+      "accuracy": 29.83,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-02-23",
+      "accuracy": 29.5,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2026-02-24",
+      "accuracy": 28.83,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2026-02-25",
+      "accuracy": 29.33,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2026-02-26",
+      "accuracy": 29.83,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-02-27",
+      "accuracy": 29.83,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-03-02",
+      "accuracy": 30.0,
+      "direction_accuracy": 51.33
+    },
+    {
+      "date": "2026-03-03",
+      "accuracy": 29.67,
+      "direction_accuracy": 51.67
+    },
+    {
+      "date": "2026-03-04",
+      "accuracy": 29.5,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-03-05",
+      "accuracy": 29.33,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-03-06",
+      "accuracy": 29.67,
+      "direction_accuracy": 50.83
+    },
+    {
+      "date": "2026-03-09",
+      "accuracy": 29.67,
+      "direction_accuracy": 51.0
+    },
+    {
+      "date": "2026-03-10",
+      "accuracy": 29.33,
+      "direction_accuracy": 50.67
+    },
+    {
+      "date": "2026-03-11",
+      "accuracy": 29.5,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2026-03-12",
+      "accuracy": 29.83,
+      "direction_accuracy": 50.5
+    },
+    {
+      "date": "2026-03-13",
+      "accuracy": 29.83,
+      "direction_accuracy": 51.33
+    },
+    {
+      "date": "2026-03-16",
+      "accuracy": 29.67,
+      "direction_accuracy": 51.17
+    },
+    {
       "date": "2026-03-17",
-      "accuracy": 28.0,
-      "direction_accuracy": 49.33
+      "accuracy": 29.5,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-03-18",
-      "accuracy": 27.83,
-      "direction_accuracy": 49.67
+      "accuracy": 29.33,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2026-03-19",
-      "accuracy": 27.67,
-      "direction_accuracy": 48.83
+      "accuracy": 29.0,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-03-20",
-      "accuracy": 27.33,
-      "direction_accuracy": 49.17
+      "accuracy": 28.67,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2026-03-23",
-      "accuracy": 26.83,
-      "direction_accuracy": 48.83
+      "accuracy": 28.0,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-03-24",
-      "accuracy": 27.17,
-      "direction_accuracy": 49.5
+      "accuracy": 28.0,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-03-25",
-      "accuracy": 27.0,
-      "direction_accuracy": 49.33
+      "accuracy": 27.83,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-03-26",
-      "accuracy": 26.83,
-      "direction_accuracy": 49.33
+      "accuracy": 28.0,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-03-27",
-      "accuracy": 26.33,
-      "direction_accuracy": 49.33
+      "accuracy": 27.5,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-03-30",
-      "accuracy": 26.5,
-      "direction_accuracy": 49.33
+      "accuracy": 28.0,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-03-31",
-      "accuracy": 26.33,
-      "direction_accuracy": 48.83
+      "accuracy": 28.0,
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-04-01",
-      "accuracy": 26.0,
-      "direction_accuracy": 48.83
+      "accuracy": 27.67,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2026-04-02",
-      "accuracy": 26.17,
-      "direction_accuracy": 48.5
+      "accuracy": 27.83,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2026-04-06",
-      "accuracy": 26.17,
-      "direction_accuracy": 48.67
+      "accuracy": 27.67,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2026-04-07",
-      "accuracy": 25.67,
-      "direction_accuracy": 48.33
+      "accuracy": 27.0,
+      "direction_accuracy": 49.0
     },
     {
       "date": "2026-04-08",
-      "accuracy": 26.0,
-      "direction_accuracy": 48.33
+      "accuracy": 27.5,
+      "direction_accuracy": 48.83
     },
     {
       "date": "2026-04-09",
-      "accuracy": 25.67,
-      "direction_accuracy": 47.83
-    },
-    {
-      "date": "2026-04-10",
-      "accuracy": 25.67,
-      "direction_accuracy": 47.33
-    },
-    {
-      "date": "2026-04-13",
-      "accuracy": 25.67,
-      "direction_accuracy": 46.83
-    },
-    {
-      "date": "2026-04-14",
-      "accuracy": 26.17,
-      "direction_accuracy": 47.17
-    },
-    {
-      "date": "2026-04-15",
-      "accuracy": 26.5,
-      "direction_accuracy": 47.33
-    },
-    {
-      "date": "2026-04-16",
-      "accuracy": 26.83,
-      "direction_accuracy": 47.67
-    },
-    {
-      "date": "2026-04-17",
-      "accuracy": 26.5,
+      "accuracy": 27.0,
       "direction_accuracy": 48.0
     },
     {
+      "date": "2026-04-10",
+      "accuracy": 27.17,
+      "direction_accuracy": 47.5
+    },
+    {
+      "date": "2026-04-13",
+      "accuracy": 27.17,
+      "direction_accuracy": 47.0
+    },
+    {
+      "date": "2026-04-14",
+      "accuracy": 27.17,
+      "direction_accuracy": 46.83
+    },
+    {
+      "date": "2026-04-15",
+      "accuracy": 27.5,
+      "direction_accuracy": 46.83
+    },
+    {
+      "date": "2026-04-16",
+      "accuracy": 27.5,
+      "direction_accuracy": 47.0
+    },
+    {
+      "date": "2026-04-17",
+      "accuracy": 27.33,
+      "direction_accuracy": 47.5
+    },
+    {
       "date": "2026-04-20",
-      "accuracy": 25.67,
-      "direction_accuracy": 47.33
+      "accuracy": 26.5,
+      "direction_accuracy": 47.0
     },
     {
       "date": "2026-04-21",
-      "accuracy": 25.5,
+      "accuracy": 26.83,
       "direction_accuracy": 47.0
     },
     {
       "date": "2026-04-22",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.17
+      "accuracy": 26.83,
+      "direction_accuracy": 47.0
     },
     {
       "date": "2026-04-23",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.0
+      "accuracy": 26.67,
+      "direction_accuracy": 46.67
     },
     {
       "date": "2026-04-24",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.0
+      "accuracy": 26.67,
+      "direction_accuracy": 46.83
     },
     {
       "date": "2026-04-27",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.0
+      "accuracy": 26.67,
+      "direction_accuracy": 47.17
     },
     {
       "date": "2026-04-28",
-      "accuracy": 25.0,
-      "direction_accuracy": 47.0
+      "accuracy": 26.17,
+      "direction_accuracy": 46.83
     },
     {
       "date": "2026-04-29",
-      "accuracy": 25.33,
-      "direction_accuracy": 47.5
+      "accuracy": 26.5,
+      "direction_accuracy": 47.17
     },
     {
       "date": "2026-04-30",
-      "accuracy": 25.33,
-      "direction_accuracy": 47.5
-    },
-    {
-      "date": "2026-05-01",
-      "accuracy": 25.17,
-      "direction_accuracy": 47.5
-    },
-    {
-      "date": "2026-05-04",
-      "accuracy": 24.5,
-      "direction_accuracy": 47.17
-    },
-    {
-      "date": "2026-05-05",
-      "accuracy": 24.5,
-      "direction_accuracy": 47.17
-    },
-    {
-      "date": "2026-05-06",
-      "accuracy": 24.83,
-      "direction_accuracy": 47.33
-    },
-    {
-      "date": "2026-05-07",
-      "accuracy": 24.83,
-      "direction_accuracy": 47.5
-    },
-    {
-      "date": "2026-05-08",
-      "accuracy": 25.0,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-05-11",
-      "accuracy": 25.83,
-      "direction_accuracy": 48.83
-    },
-    {
-      "date": "2026-05-12",
-      "accuracy": 25.33,
-      "direction_accuracy": 48.67
-    },
-    {
-      "date": "2026-05-13",
-      "accuracy": 25.33,
-      "direction_accuracy": 48.5
-    },
-    {
-      "date": "2026-05-14",
-      "accuracy": 25.17,
-      "direction_accuracy": 48.5
-    },
-    {
-      "date": "2026-05-15",
-      "accuracy": 25.33,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-05-18",
-      "accuracy": 25.17,
-      "direction_accuracy": 47.5
-    },
-    {
-      "date": "2026-05-19",
-      "accuracy": 25.67,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-05-20",
-      "accuracy": 25.67,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-05-21",
-      "accuracy": 25.67,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-05-22",
-      "accuracy": 25.83,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-05-26",
-      "accuracy": 25.17,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-05-27",
-      "accuracy": 24.83,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-05-28",
-      "accuracy": 25.33,
-      "direction_accuracy": 48.5
-    },
-    {
-      "date": "2026-05-29",
-      "accuracy": 25.33,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-06-01",
-      "accuracy": 25.67,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-06-02",
-      "accuracy": 25.33,
-      "direction_accuracy": 47.83
-    },
-    {
-      "date": "2026-06-03",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.83
-    },
-    {
-      "date": "2026-06-04",
-      "accuracy": 25.5,
-      "direction_accuracy": 47.67
-    },
-    {
-      "date": "2026-06-05",
-      "accuracy": 25.33,
-      "direction_accuracy": 47.33
-    },
-    {
-      "date": "2026-06-08",
-      "accuracy": 25.5,
+      "accuracy": 26.5,
       "direction_accuracy": 47.0
     },
     {
-      "date": "2026-06-09",
-      "accuracy": 25.33,
-      "direction_accuracy": 46.0
+      "date": "2026-05-01",
+      "accuracy": 26.5,
+      "direction_accuracy": 47.0
     },
     {
-      "date": "2026-06-10",
+      "date": "2026-05-04",
+      "accuracy": 25.83,
+      "direction_accuracy": 46.67
+    },
+    {
+      "date": "2026-05-05",
       "accuracy": 25.67,
       "direction_accuracy": 46.33
     },
     {
-      "date": "2026-06-11",
-      "accuracy": 26.33,
-      "direction_accuracy": 47.33
+      "date": "2026-05-06",
+      "accuracy": 26.0,
+      "direction_accuracy": 46.83
     },
     {
-      "date": "2026-06-12",
-      "accuracy": 27.33,
-      "direction_accuracy": 47.67
+      "date": "2026-05-07",
+      "accuracy": 25.67,
+      "direction_accuracy": 46.67
     },
     {
-      "date": "2026-06-15",
-      "accuracy": 27.5,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-06-16",
-      "accuracy": 27.83,
-      "direction_accuracy": 47.83
-    },
-    {
-      "date": "2026-06-17",
-      "accuracy": 28.0,
-      "direction_accuracy": 48.0
-    },
-    {
-      "date": "2026-06-18",
-      "accuracy": 27.5,
+      "date": "2026-05-08",
+      "accuracy": 25.83,
       "direction_accuracy": 47.17
     },
     {
-      "date": "2026-06-22",
-      "accuracy": 27.5,
+      "date": "2026-05-11",
+      "accuracy": 26.33,
+      "direction_accuracy": 47.67
+    },
+    {
+      "date": "2026-05-12",
+      "accuracy": 25.83,
       "direction_accuracy": 47.5
     },
     {
+      "date": "2026-05-13",
+      "accuracy": 26.0,
+      "direction_accuracy": 47.5
+    },
+    {
+      "date": "2026-05-14",
+      "accuracy": 26.0,
+      "direction_accuracy": 48.0
+    },
+    {
+      "date": "2026-05-15",
+      "accuracy": 26.0,
+      "direction_accuracy": 47.33
+    },
+    {
+      "date": "2026-05-18",
+      "accuracy": 25.67,
+      "direction_accuracy": 46.5
+    },
+    {
+      "date": "2026-05-19",
+      "accuracy": 26.17,
+      "direction_accuracy": 47.17
+    },
+    {
+      "date": "2026-05-20",
+      "accuracy": 26.17,
+      "direction_accuracy": 46.83
+    },
+    {
+      "date": "2026-05-21",
+      "accuracy": 25.83,
+      "direction_accuracy": 46.5
+    },
+    {
+      "date": "2026-05-22",
+      "accuracy": 25.83,
+      "direction_accuracy": 46.67
+    },
+    {
+      "date": "2026-05-26",
+      "accuracy": 25.33,
+      "direction_accuracy": 46.67
+    },
+    {
+      "date": "2026-05-27",
+      "accuracy": 24.5,
+      "direction_accuracy": 46.0
+    },
+    {
+      "date": "2026-05-28",
+      "accuracy": 25.17,
+      "direction_accuracy": 46.33
+    },
+    {
+      "date": "2026-05-29",
+      "accuracy": 25.67,
+      "direction_accuracy": 46.67
+    },
+    {
+      "date": "2026-06-01",
+      "accuracy": 25.83,
+      "direction_accuracy": 46.33
+    },
+    {
+      "date": "2026-06-02",
+      "accuracy": 25.83,
+      "direction_accuracy": 46.33
+    },
+    {
+      "date": "2026-06-03",
+      "accuracy": 26.0,
+      "direction_accuracy": 46.17
+    },
+    {
+      "date": "2026-06-04",
+      "accuracy": 26.0,
+      "direction_accuracy": 46.0
+    },
+    {
+      "date": "2026-06-05",
+      "accuracy": 25.67,
+      "direction_accuracy": 45.5
+    },
+    {
+      "date": "2026-06-08",
+      "accuracy": 25.67,
+      "direction_accuracy": 45.5
+    },
+    {
+      "date": "2026-06-09",
+      "accuracy": 25.5,
+      "direction_accuracy": 44.83
+    },
+    {
+      "date": "2026-06-10",
+      "accuracy": 25.67,
+      "direction_accuracy": 45.17
+    },
+    {
+      "date": "2026-06-11",
+      "accuracy": 26.17,
+      "direction_accuracy": 46.0
+    },
+    {
+      "date": "2026-06-12",
+      "accuracy": 26.83,
+      "direction_accuracy": 46.0
+    },
+    {
+      "date": "2026-06-15",
+      "accuracy": 27.0,
+      "direction_accuracy": 46.33
+    },
+    {
+      "date": "2026-06-16",
+      "accuracy": 27.33,
+      "direction_accuracy": 45.83
+    },
+    {
+      "date": "2026-06-17",
+      "accuracy": 27.33,
+      "direction_accuracy": 45.83
+    },
+    {
+      "date": "2026-06-18",
+      "accuracy": 26.83,
+      "direction_accuracy": 45.33
+    },
+    {
+      "date": "2026-06-22",
+      "accuracy": 27.17,
+      "direction_accuracy": 45.83
+    },
+    {
       "date": "2026-06-23",
+      "accuracy": 27.0,
+      "direction_accuracy": 46.17
+    },
+    {
+      "date": "2026-06-24",
+      "accuracy": 27.67,
+      "direction_accuracy": 46.67
+    },
+    {
+      "date": "2026-06-25",
+      "accuracy": 27.17,
+      "direction_accuracy": 46.17
+    },
+    {
+      "date": "2026-06-26",
+      "accuracy": 27.17,
+      "direction_accuracy": 46.33
+    },
+    {
+      "date": "2026-06-29",
+      "accuracy": 27.5,
+      "direction_accuracy": 47.0
+    },
+    {
+      "date": "2026-06-30",
+      "accuracy": 27.67,
+      "direction_accuracy": 47.0
+    },
+    {
+      "date": "2026-07-01",
+      "accuracy": 27.67,
+      "direction_accuracy": 47.0
+    },
+    {
+      "date": "2026-07-02",
+      "accuracy": 27.83,
+      "direction_accuracy": 47.33
+    },
+    {
+      "date": "2026-07-06",
+      "accuracy": 27.33,
+      "direction_accuracy": 47.33
+    },
+    {
+      "date": "2026-07-07",
+      "accuracy": 27.83,
+      "direction_accuracy": 47.83
+    },
+    {
+      "date": "2026-07-08",
+      "accuracy": 27.67,
+      "direction_accuracy": 47.67
+    },
+    {
+      "date": "2026-07-09",
+      "accuracy": 27.33,
+      "direction_accuracy": 47.83
+    },
+    {
+      "date": "2026-07-10",
       "accuracy": 27.5,
       "direction_accuracy": 48.0
     },
     {
-      "date": "2026-06-24",
-      "accuracy": 27.83,
-      "direction_accuracy": 48.17
-    },
-    {
-      "date": "2026-06-25",
-      "accuracy": 27.5,
-      "direction_accuracy": 47.67
-    },
-    {
-      "date": "2026-06-26",
-      "accuracy": 27.5,
-      "direction_accuracy": 47.83
-    },
-    {
-      "date": "2026-06-29",
-      "accuracy": 28.0,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-06-30",
-      "accuracy": 28.0,
-      "direction_accuracy": 48.33
-    },
-    {
-      "date": "2026-07-01",
-      "accuracy": 28.17,
-      "direction_accuracy": 48.5
-    },
-    {
-      "date": "2026-07-02",
-      "accuracy": 28.33,
-      "direction_accuracy": 49.0
-    },
-    {
-      "date": "2026-07-06",
-      "accuracy": 28.0,
-      "direction_accuracy": 49.0
-    },
-    {
-      "date": "2026-07-07",
-      "accuracy": 28.33,
-      "direction_accuracy": 49.17
-    },
-    {
-      "date": "2026-07-08",
-      "accuracy": 28.5,
-      "direction_accuracy": 49.17
-    },
-    {
-      "date": "2026-07-09",
-      "accuracy": 28.17,
-      "direction_accuracy": 49.33
-    },
-    {
-      "date": "2026-07-10",
-      "accuracy": 28.0,
-      "direction_accuracy": 49.67
-    },
-    {
       "date": "2026-07-13",
-      "accuracy": 27.67,
-      "direction_accuracy": 49.5
+      "accuracy": 27.17,
+      "direction_accuracy": 47.83
     },
     {
       "date": "2026-07-14",
       "accuracy": 26.83,
-      "direction_accuracy": 48.67
+      "direction_accuracy": 47.17
     },
     {
       "date": "2026-07-15",
-      "accuracy": 27.33,
-      "direction_accuracy": 48.0
+      "accuracy": 27.17,
+      "direction_accuracy": 46.33
     },
     {
       "date": "2026-07-16",
-      "accuracy": 27.83,
-      "direction_accuracy": 48.33
+      "accuracy": 27.5,
+      "direction_accuracy": 46.67
     },
     {
       "date": "2026-07-17",
-      "accuracy": 27.67,
-      "direction_accuracy": 48.33
+      "accuracy": 27.17,
+      "direction_accuracy": 46.33
     },
     {
       "date": "2026-07-20",
-      "accuracy": 27.67,
-      "direction_accuracy": 48.0
+      "accuracy": 27.0,
+      "direction_accuracy": 45.83
     },
     {
       "date": "2026-07-21",
-      "accuracy": 28.0,
-      "direction_accuracy": 48.5
+      "accuracy": 27.0,
+      "direction_accuracy": 46.0
     },
     {
       "date": "2026-07-22",
-      "accuracy": 28.33,
-      "direction_accuracy": 48.83
+      "accuracy": 27.33,
+      "direction_accuracy": 46.17
     },
     {
       "date": "2026-07-23",
-      "accuracy": 28.5,
-      "direction_accuracy": 48.67
+      "accuracy": 27.5,
+      "direction_accuracy": 46.0
     },
     {
       "date": "2026-07-24",
-      "accuracy": 29.17,
-      "direction_accuracy": 49.33
+      "accuracy": 28.0,
+      "direction_accuracy": 47.0
     },
     {
       "date": "2026-07-27",
-      "accuracy": 29.17,
-      "direction_accuracy": 49.17
+      "accuracy": 28.0,
+      "direction_accuracy": 46.83
     },
     {
       "date": "2026-07-28",
-      "accuracy": 28.83,
-      "direction_accuracy": 48.83
+      "accuracy": 27.67,
+      "direction_accuracy": 46.33
     },
     {
       "date": "2026-07-29",
-      "accuracy": 29.17,
-      "direction_accuracy": 49.0
+      "accuracy": 28.0,
+      "direction_accuracy": 46.5
     },
     {
       "date": "2026-07-30",
-      "accuracy": 29.17,
-      "direction_accuracy": 49.17
+      "accuracy": 28.0,
+      "direction_accuracy": 46.83
     },
     {
       "date": "2026-07-31",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.33
+      "accuracy": 28.17,
+      "direction_accuracy": 47.17
     },
     {
       "date": "2026-08-03",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.83
+      "accuracy": 27.83,
+      "direction_accuracy": 47.17
     },
     {
       "date": "2026-08-04",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.67
+      "accuracy": 28.33,
+      "direction_accuracy": 47.67
     },
     {
       "date": "2026-08-05",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.33
+      "accuracy": 28.17,
+      "direction_accuracy": 47.33
     },
     {
       "date": "2026-08-06",
-      "accuracy": 29.33,
-      "direction_accuracy": 49.17
+      "accuracy": 27.67,
+      "direction_accuracy": 46.67
     },
     {
       "date": "2026-08-07",
-      "accuracy": 29.5,
-      "direction_accuracy": 48.83
+      "accuracy": 27.83,
+      "direction_accuracy": 46.33
     },
     {
       "date": "2026-08-10",
-      "accuracy": 29.5,
-      "direction_accuracy": 48.83
+      "accuracy": 27.5,
+      "direction_accuracy": 46.17
     },
     {
       "date": "2026-08-11",
-      "accuracy": 29.67,
-      "direction_accuracy": 48.83
+      "accuracy": 28.0,
+      "direction_accuracy": 46.17
     },
     {
       "date": "2026-08-12",
-      "accuracy": 29.5,
-      "direction_accuracy": 49.33
+      "accuracy": 28.0,
+      "direction_accuracy": 46.83
     },
     {
       "date": "2026-08-13",
-      "accuracy": 29.5,
-      "direction_accuracy": 50.0
+      "accuracy": 28.33,
+      "direction_accuracy": 47.67
     },
     {
       "date": "2026-08-14",
-      "accuracy": 29.17,
-      "direction_accuracy": 49.67
+      "accuracy": 28.0,
+      "direction_accuracy": 47.5
     },
     {
       "date": "2026-08-17",
-      "accuracy": 29.0,
-      "direction_accuracy": 49.67
+      "accuracy": 27.5,
+      "direction_accuracy": 47.0
     },
     {
       "date": "2026-08-18",
-      "accuracy": 28.83,
-      "direction_accuracy": 50.33
+      "accuracy": 27.67,
+      "direction_accuracy": 47.83
     },
     {
       "date": "2026-08-19",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.33
+      "accuracy": 27.0,
+      "direction_accuracy": 47.83
     },
     {
       "date": "2026-08-20",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.33
+      "accuracy": 27.0,
+      "direction_accuracy": 47.67
     },
     {
       "date": "2026-08-21",
-      "accuracy": 28.17,
-      "direction_accuracy": 50.33
+      "accuracy": 27.17,
+      "direction_accuracy": 48.0
     },
     {
       "date": "2026-08-24",
-      "accuracy": 28.0,
-      "direction_accuracy": 49.83
+      "accuracy": 26.83,
+      "direction_accuracy": 47.5
     },
     {
       "date": "2026-08-25",
-      "accuracy": 27.83,
-      "direction_accuracy": 50.0
+      "accuracy": 26.83,
+      "direction_accuracy": 47.83
     },
     {
       "date": "2026-08-26",
-      "accuracy": 27.5,
-      "direction_accuracy": 50.17
+      "accuracy": 26.67,
+      "direction_accuracy": 48.17
     },
     {
       "date": "2026-08-27",
-      "accuracy": 27.67,
-      "direction_accuracy": 50.5
+      "accuracy": 26.5,
+      "direction_accuracy": 48.17
     },
     {
       "date": "2026-08-28",
-      "accuracy": 27.83,
-      "direction_accuracy": 50.67
+      "accuracy": 26.5,
+      "direction_accuracy": 48.33
     },
     {
       "date": "2026-08-31",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.67
+      "accuracy": 26.67,
+      "direction_accuracy": 48.5
     },
     {
       "date": "2026-09-01",
-      "accuracy": 27.5,
-      "direction_accuracy": 50.17
+      "accuracy": 26.33,
+      "direction_accuracy": 48.17
     },
     {
       "date": "2026-09-02",
-      "accuracy": 27.33,
-      "direction_accuracy": 50.17
+      "accuracy": 26.17,
+      "direction_accuracy": 48.0
     },
     {
       "date": "2026-09-03",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.83
+      "accuracy": 27.0,
+      "direction_accuracy": 48.67
     },
     {
       "date": "2026-09-04",
-      "accuracy": 27.67,
-      "direction_accuracy": 51.0
+      "accuracy": 27.0,
+      "direction_accuracy": 49.0
     },
     {
       "date": "2026-09-08",
-      "accuracy": 27.5,
-      "direction_accuracy": 50.67
+      "accuracy": 27.0,
+      "direction_accuracy": 48.67
     },
     {
       "date": "2026-09-09",
-      "accuracy": 26.5,
-      "direction_accuracy": 50.17
+      "accuracy": 26.33,
+      "direction_accuracy": 48.5
     },
     {
       "date": "2026-09-10",
-      "accuracy": 26.5,
-      "direction_accuracy": 50.33
+      "accuracy": 26.33,
+      "direction_accuracy": 48.67
     },
     {
       "date": "2026-09-11",
       "accuracy": 26.67,
-      "direction_accuracy": 50.5
+      "direction_accuracy": 49.33
     },
     {
       "date": "2026-09-14",
       "accuracy": 26.83,
-      "direction_accuracy": 51.0
+      "direction_accuracy": 49.83
     },
     {
       "date": "2026-09-15",
-      "accuracy": 27.17,
-      "direction_accuracy": 51.83
+      "accuracy": 27.33,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2026-09-16",
-      "accuracy": 27.67,
-      "direction_accuracy": 52.17
+      "accuracy": 27.5,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-09-17",
-      "accuracy": 28.0,
-      "direction_accuracy": 52.0
+      "accuracy": 27.67,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-09-18",
-      "accuracy": 27.67,
-      "direction_accuracy": 51.5
+      "accuracy": 27.0,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2026-09-21",
-      "accuracy": 27.33,
-      "direction_accuracy": 51.83
+      "accuracy": 26.67,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2026-09-22",
-      "accuracy": 27.0,
-      "direction_accuracy": 52.0
+      "accuracy": 26.33,
+      "direction_accuracy": 49.83
     },
     {
       "date": "2026-09-23",
-      "accuracy": 26.67,
-      "direction_accuracy": 51.33
+      "accuracy": 26.17,
+      "direction_accuracy": 49.17
     },
     {
       "date": "2026-09-24",
-      "accuracy": 27.0,
-      "direction_accuracy": 51.67
+      "accuracy": 26.5,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2026-09-25",
-      "accuracy": 27.17,
-      "direction_accuracy": 51.67
+      "accuracy": 26.67,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2026-09-28",
-      "accuracy": 26.67,
-      "direction_accuracy": 50.83
+      "accuracy": 26.33,
+      "direction_accuracy": 48.83
     },
     {
       "date": "2026-09-29",
-      "accuracy": 26.83,
-      "direction_accuracy": 50.83
+      "accuracy": 26.33,
+      "direction_accuracy": 48.67
     },
     {
       "date": "2026-09-30",
-      "accuracy": 26.67,
-      "direction_accuracy": 51.33
+      "accuracy": 26.17,
+      "direction_accuracy": 49.17
     },
     {
       "date": "2026-10-01",
-      "accuracy": 26.5,
-      "direction_accuracy": 51.5
+      "accuracy": 26.17,
+      "direction_accuracy": 49.5
     },
     {
       "date": "2026-10-02",
-      "accuracy": 27.0,
-      "direction_accuracy": 51.83
+      "accuracy": 26.5,
+      "direction_accuracy": 49.67
     },
     {
       "date": "2026-10-05",
-      "accuracy": 26.83,
-      "direction_accuracy": 51.83
+      "accuracy": 26.17,
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-10-06",
-      "accuracy": 27.17,
-      "direction_accuracy": 51.83
+      "accuracy": 26.5,
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-10-07",
-      "accuracy": 27.5,
-      "direction_accuracy": 52.33
+      "accuracy": 26.5,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-10-08",
-      "accuracy": 27.33,
-      "direction_accuracy": 52.33
+      "accuracy": 26.5,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-10-09",
-      "accuracy": 27.0,
-      "direction_accuracy": 52.33
+      "accuracy": 26.17,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-10-12",
-      "accuracy": 26.83,
-      "direction_accuracy": 52.17
+      "accuracy": 26.17,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-10-13",
-      "accuracy": 26.5,
-      "direction_accuracy": 52.0
+      "accuracy": 25.83,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-10-14",
-      "accuracy": 26.83,
-      "direction_accuracy": 52.17
+      "accuracy": 26.5,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-10-15",
-      "accuracy": 26.5,
-      "direction_accuracy": 52.0
+      "accuracy": 26.17,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-10-16",
-      "accuracy": 26.17,
-      "direction_accuracy": 51.83
+      "accuracy": 26.0,
+      "direction_accuracy": 50.33
     },
     {
       "date": "2026-10-19",
       "accuracy": 26.17,
-      "direction_accuracy": 51.67
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-10-20",
-      "accuracy": 25.83,
-      "direction_accuracy": 51.33
+      "accuracy": 26.0,
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-10-21",
-      "accuracy": 26.0,
-      "direction_accuracy": 51.33
+      "accuracy": 26.17,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-10-22",
-      "accuracy": 25.5,
-      "direction_accuracy": 51.17
+      "accuracy": 25.83,
+      "direction_accuracy": 50.67
     },
     {
       "date": "2026-10-23",
-      "accuracy": 25.83,
-      "direction_accuracy": 51.33
+      "accuracy": 26.17,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2026-10-26",
-      "accuracy": 25.83,
-      "direction_accuracy": 51.33
+      "accuracy": 26.5,
+      "direction_accuracy": 51.17
     },
     {
       "date": "2026-10-27",
-      "accuracy": 25.67,
+      "accuracy": 26.5,
       "direction_accuracy": 51.17
     },
     {
       "date": "2026-10-28",
-      "accuracy": 25.67,
-      "direction_accuracy": 51.17
+      "accuracy": 26.33,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-10-29",
-      "accuracy": 25.5,
-      "direction_accuracy": 51.17
+      "accuracy": 26.17,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-10-30",
-      "accuracy": 25.17,
-      "direction_accuracy": 50.5
+      "accuracy": 26.5,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-11-02",
-      "accuracy": 25.33,
-      "direction_accuracy": 51.17
+      "accuracy": 26.67,
+      "direction_accuracy": 51.5
     },
     {
       "date": "2026-11-03",
-      "accuracy": 26.0,
+      "accuracy": 27.17,
       "direction_accuracy": 51.67
     },
     {
       "date": "2026-11-04",
-      "accuracy": 26.33,
-      "direction_accuracy": 52.0
-    },
-    {
-      "date": "2026-11-05",
-      "accuracy": 26.5,
+      "accuracy": 27.33,
       "direction_accuracy": 51.83
     },
     {
+      "date": "2026-11-05",
+      "accuracy": 27.33,
+      "direction_accuracy": 51.67
+    },
+    {
       "date": "2026-11-06",
-      "accuracy": 27.17,
-      "direction_accuracy": 52.0
+      "accuracy": 27.83,
+      "direction_accuracy": 51.83
     },
     {
       "date": "2026-11-09",
-      "accuracy": 26.67,
-      "direction_accuracy": 51.17
+      "accuracy": 27.33,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-11-10",
-      "accuracy": 27.0,
+      "accuracy": 27.83,
       "direction_accuracy": 51.67
     },
     {
       "date": "2026-11-11",
-      "accuracy": 27.0,
+      "accuracy": 27.67,
       "direction_accuracy": 51.33
     },
     {
       "date": "2026-11-12",
-      "accuracy": 27.17,
+      "accuracy": 27.67,
       "direction_accuracy": 50.83
     },
     {
       "date": "2026-11-13",
-      "accuracy": 27.5,
-      "direction_accuracy": 50.67
+      "accuracy": 28.17,
+      "direction_accuracy": 51.0
     },
     {
       "date": "2026-11-16",
-      "accuracy": 27.67,
-      "direction_accuracy": 50.5
+      "accuracy": 28.67,
+      "direction_accuracy": 51.17
     },
     {
       "date": "2026-11-17",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.67
+      "accuracy": 28.5,
+      "direction_accuracy": 50.83
     },
     {
       "date": "2026-11-18",
-      "accuracy": 28.33,
-      "direction_accuracy": 50.67
+      "accuracy": 28.5,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-11-19",
-      "accuracy": 28.17,
-      "direction_accuracy": 50.17
-    },
-    {
-      "date": "2026-11-20",
-      "accuracy": 28.0,
+      "accuracy": 28.33,
       "direction_accuracy": 50.0
     },
     {
+      "date": "2026-11-20",
+      "accuracy": 28.17,
+      "direction_accuracy": 49.83
+    },
+    {
       "date": "2026-11-23",
-      "accuracy": 27.83,
+      "accuracy": 28.17,
       "direction_accuracy": 50.0
     },
     {
       "date": "2026-11-24",
-      "accuracy": 27.33,
-      "direction_accuracy": 49.83
+      "accuracy": 27.67,
+      "direction_accuracy": 49.67
     },
     {
       "date": "2026-11-25",
-      "accuracy": 27.5,
-      "direction_accuracy": 50.5
-    },
-    {
-      "date": "2026-11-27",
-      "accuracy": 28.0,
+      "accuracy": 27.83,
       "direction_accuracy": 50.67
     },
     {
+      "date": "2026-11-27",
+      "accuracy": 28.33,
+      "direction_accuracy": 50.83
+    },
+    {
       "date": "2026-11-30",
-      "accuracy": 27.67,
-      "direction_accuracy": 50.0
+      "accuracy": 27.83,
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-12-01",
       "accuracy": 27.33,
-      "direction_accuracy": 49.5
+      "direction_accuracy": 49.67
     },
     {
       "date": "2026-12-02",
       "accuracy": 27.5,
-      "direction_accuracy": 49.83
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-12-03",
-      "accuracy": 28.0,
-      "direction_accuracy": 50.0
+      "accuracy": 28.17,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-12-04",
-      "accuracy": 27.83,
-      "direction_accuracy": 50.0
+      "accuracy": 28.0,
+      "direction_accuracy": 50.5
     },
     {
       "date": "2026-12-07",
       "accuracy": 27.83,
-      "direction_accuracy": 50.0
+      "direction_accuracy": 50.17
     },
     {
       "date": "2026-12-08",
       "accuracy": 27.67,
-      "direction_accuracy": 49.83
+      "direction_accuracy": 50.0
     },
     {
       "date": "2026-12-09",
-      "accuracy": 27.33,
-      "direction_accuracy": 49.17
+      "accuracy": 27.5,
+      "direction_accuracy": 49.33
     },
     {
       "date": "2026-12-10",
-      "accuracy": 26.83,
-      "direction_accuracy": 48.5
+      "accuracy": 27.17,
+      "direction_accuracy": 48.83
     },
     {
       "date": "2026-12-11",
-      "accuracy": 26.17,
-      "direction_accuracy": 48.5
+      "accuracy": 26.67,
+      "direction_accuracy": 49.0
     },
     {
       "date": "2026-12-14",
-      "accuracy": 25.83,
-      "direction_accuracy": 47.83
+      "accuracy": 26.33,
+      "direction_accuracy": 48.33
     },
     {
       "date": "2026-12-15",
-      "accuracy": 25.67,
-      "direction_accuracy": 47.17
+      "accuracy": 26.5,
+      "direction_accuracy": 48.83
+    },
+    {
+      "date": "2026-12-16",
+      "accuracy": 27.33,
+      "direction_accuracy": 49.17
     }
   ],
   "feature_importance": [
     {
       "id": "atr_14_pct",
       "label": "ATR (14 days)",
-      "importance": 1.67
+      "importance": 1.718
     },
     {
-      "id": "volatility_21d",
-      "label": "21-day volatility",
-      "importance": 0.395
-    },
-    {
-      "id": "volume_vs_20d",
-      "label": "Volume vs. 20-day average",
-      "importance": 0.366
-    },
-    {
-      "id": "drawdown_21d",
-      "label": "21-day drawdown",
-      "importance": 0.203
+      "id": "relative_strength_21d",
+      "label": "1-month relative strength",
+      "importance": 0.35
     },
     {
       "id": "return_1d",
       "label": "1-day return",
-      "importance": 0.0
+      "importance": 0.306
+    },
+    {
+      "id": "return_63d",
+      "label": "3-month return",
+      "importance": 0.231
+    },
+    {
+      "id": "volatility_21d",
+      "label": "21-day volatility",
+      "importance": 0.15
+    },
+    {
+      "id": "volume_vs_20d",
+      "label": "Volume vs. 20-day average",
+      "importance": 0.133
+    },
+    {
+      "id": "market_return_5d",
+      "label": "S&P 500 1-week return",
+      "importance": 0.089
+    },
+    {
+      "id": "drawdown_21d",
+      "label": "21-day drawdown",
+      "importance": 0.076
+    },
+    {
+      "id": "return_21d",
+      "label": "1-month return",
+      "importance": 0.047
+    },
+    {
+      "id": "macd_gap",
+      "label": "MACD gap",
+      "importance": 0.013
     },
     {
       "id": "return_5d",
@@ -2055,23 +2085,8 @@
       "importance": 0.0
     },
     {
-      "id": "return_21d",
-      "label": "1-month return",
-      "importance": 0.0
-    },
-    {
-      "id": "return_63d",
-      "label": "3-month return",
-      "importance": 0.0
-    },
-    {
       "id": "rsi_14",
       "label": "RSI (14 days)",
-      "importance": 0.0
-    },
-    {
-      "id": "macd_gap",
-      "label": "MACD gap",
       "importance": 0.0
     },
     {
@@ -2082,16 +2097,6 @@
     {
       "id": "price_vs_sma50",
       "label": "Price vs. 50-day average",
-      "importance": 0.0
-    },
-    {
-      "id": "market_return_5d",
-      "label": "S&P 500 1-week return",
-      "importance": 0.0
-    },
-    {
-      "id": "relative_strength_21d",
-      "label": "1-month relative strength",
       "importance": 0.0
     }
   ]
