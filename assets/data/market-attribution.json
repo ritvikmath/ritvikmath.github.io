@@ -1,3715 +1,3715 @@
 {
   "snapshot": {
-    "prior_date": "2026-12-21",
-    "date": "2026-12-22",
-    "holdings_date": "2026-12-22",
-    "generated_at": "2026-12-24T07:31:36+00:00",
-    "spy_prior_close": 731.48,
-    "spy_close": 728.7,
-    "spy_return_pct": -0.38,
-    "basket_return_pct": -0.423,
-    "residual_bps": 4.299,
+    "prior_date": "2026-12-22",
+    "date": "2026-12-23",
+    "holdings_date": "2026-12-23",
+    "generated_at": "2026-12-24T11:58:17+00:00",
+    "spy_prior_close": 728.7,
+    "spy_close": 734.44,
+    "spy_return_pct": 0.7877,
+    "basket_return_pct": 0.8249,
+    "residual_bps": -3.722,
     "covered_holdings": 503,
-    "covered_end_weight_pct": 100.0118,
-    "advancers": 309,
-    "decliners": 191,
-    "unchanged": 3,
-    "positive_bps": 45.705,
-    "negative_bps": -88.009
+    "covered_end_weight_pct": 100.0077,
+    "advancers": 409,
+    "decliners": 94,
+    "unchanged": 0,
+    "positive_bps": 87.791,
+    "negative_bps": -5.298
   },
   "top_positive": [
     {
-      "name": "Amazon.Com Inc",
-      "ticker": "AMZN",
-      "weight_pct": 4.1899,
-      "return_pct": 1.1906,
-      "contribution_bps": 4.988
-    },
-    {
-      "name": "Meta Platforms Inc Class A",
-      "ticker": "META",
-      "weight_pct": 2.5268,
-      "return_pct": 1.3218,
-      "contribution_bps": 3.34
-    },
-    {
-      "name": "Berkshire Hathaway Inc Cl B",
-      "ticker": "BRK.B",
-      "weight_pct": 1.6865,
-      "return_pct": 1.113,
-      "contribution_bps": 1.877
-    },
-    {
-      "name": "Exxonmobil Holdings Corp",
-      "ticker": "XOM",
-      "weight_pct": 1.0043,
-      "return_pct": 1.7768,
-      "contribution_bps": 1.785
-    },
-    {
-      "name": "Visa Inc Class A Shares",
-      "ticker": "V",
-      "weight_pct": 1.1785,
-      "return_pct": 1.3913,
-      "contribution_bps": 1.64
-    },
-    {
-      "name": "Mastercard Inc   A",
-      "ticker": "MA",
-      "weight_pct": 0.8369,
-      "return_pct": 1.6525,
-      "contribution_bps": 1.383
-    },
-    {
-      "name": "Chevron Corp",
-      "ticker": "CVX",
-      "weight_pct": 0.6341,
-      "return_pct": 1.958,
-      "contribution_bps": 1.242
-    },
-    {
-      "name": "Costco Wholesale Corp",
-      "ticker": "COST",
-      "weight_pct": 0.7212,
-      "return_pct": 1.6632,
-      "contribution_bps": 1.199
-    },
-    {
-      "name": "Gilead Sciences Inc",
-      "ticker": "GILD",
-      "weight_pct": 0.3048,
-      "return_pct": 3.7582,
-      "contribution_bps": 1.145
-    },
-    {
-      "name": "Eli Lilly + Co",
-      "ticker": "LLY",
-      "weight_pct": 1.66,
-      "return_pct": 0.5516,
-      "contribution_bps": 0.916
-    },
-    {
-      "name": "Walmart Inc",
-      "ticker": "WMT",
-      "weight_pct": 0.8536,
-      "return_pct": 1.0521,
-      "contribution_bps": 0.898
-    },
-    {
-      "name": "Jpmorgan Chase + Co",
-      "ticker": "JPM",
-      "weight_pct": 1.2831,
-      "return_pct": 0.5132,
-      "contribution_bps": 0.658
-    }
-  ],
-  "top_negative": [
-    {
       "name": "Nvidia Corp",
       "ticker": "NVDA",
-      "weight_pct": 5.3833,
-      "return_pct": -4.6027,
-      "contribution_bps": -24.778
+      "weight_pct": 5.1575,
+      "return_pct": 4.3578,
+      "contribution_bps": 22.475
     },
     {
       "name": "Broadcom Inc",
       "ticker": "AVGO",
-      "weight_pct": 3.014,
-      "return_pct": -2.7139,
-      "contribution_bps": -8.18
+      "weight_pct": 2.9447,
+      "return_pct": 2.7536,
+      "contribution_bps": 8.109
     },
     {
       "name": "Advanced Micro Devices",
       "ticker": "AMD",
-      "weight_pct": 1.3079,
-      "return_pct": -5.8027,
-      "contribution_bps": -7.589
+      "weight_pct": 1.2373,
+      "return_pct": 2.5187,
+      "contribution_bps": 3.116
     },
     {
-      "name": "Micron Technology Inc",
-      "ticker": "MU",
-      "weight_pct": 1.4295,
-      "return_pct": -3.26,
-      "contribution_bps": -4.66
-    },
-    {
-      "name": "Applied Materials Inc",
-      "ticker": "AMAT",
-      "weight_pct": 0.3982,
-      "return_pct": -5.6019,
-      "contribution_bps": -2.231
-    },
-    {
-      "name": "Lam Research Corp",
-      "ticker": "LRCX",
-      "weight_pct": 0.3771,
-      "return_pct": -5.7814,
-      "contribution_bps": -2.18
-    },
-    {
-      "name": "Cadence Design Sys Inc",
-      "ticker": "CDNS",
-      "weight_pct": 0.1397,
-      "return_pct": -13.8643,
-      "contribution_bps": -1.937
-    },
-    {
-      "name": "Marvell Technology Inc",
-      "ticker": "MRVL",
-      "weight_pct": 0.2425,
-      "return_pct": -7.6444,
-      "contribution_bps": -1.854
-    },
-    {
-      "name": "Intel Corp",
-      "ticker": "INTC",
-      "weight_pct": 0.4671,
-      "return_pct": -3.9358,
-      "contribution_bps": -1.838
-    },
-    {
-      "name": "Kla Corp",
-      "ticker": "KLAC",
-      "weight_pct": 0.3026,
-      "return_pct": -5.876,
-      "contribution_bps": -1.778
-    },
-    {
-      "name": "Synopsys Inc",
-      "ticker": "SNPS",
-      "weight_pct": 0.1429,
-      "return_pct": -10.6799,
-      "contribution_bps": -1.527
-    },
-    {
-      "name": "Coherent Corp",
-      "ticker": "COHR",
-      "weight_pct": 0.0885,
-      "return_pct": -12.6204,
-      "contribution_bps": -1.117
-    }
-  ],
-  "constituents": [
-    {
-      "name": "Amazon.Com Inc",
-      "ticker": "AMZN",
-      "weight_pct": 4.1899,
-      "return_pct": 1.1906,
-      "contribution_bps": 4.988
-    },
-    {
-      "name": "Meta Platforms Inc Class A",
-      "ticker": "META",
-      "weight_pct": 2.5268,
-      "return_pct": 1.3218,
-      "contribution_bps": 3.34
-    },
-    {
-      "name": "Berkshire Hathaway Inc Cl B",
-      "ticker": "BRK.B",
-      "weight_pct": 1.6865,
-      "return_pct": 1.113,
-      "contribution_bps": 1.877
-    },
-    {
-      "name": "Exxonmobil Holdings Corp",
-      "ticker": "XOM",
-      "weight_pct": 1.0043,
-      "return_pct": 1.7768,
-      "contribution_bps": 1.785
-    },
-    {
-      "name": "Visa Inc Class A Shares",
-      "ticker": "V",
-      "weight_pct": 1.1785,
-      "return_pct": 1.3913,
-      "contribution_bps": 1.64
-    },
-    {
-      "name": "Mastercard Inc   A",
-      "ticker": "MA",
-      "weight_pct": 0.8369,
-      "return_pct": 1.6525,
-      "contribution_bps": 1.383
-    },
-    {
-      "name": "Chevron Corp",
-      "ticker": "CVX",
-      "weight_pct": 0.6341,
-      "return_pct": 1.958,
-      "contribution_bps": 1.242
-    },
-    {
-      "name": "Costco Wholesale Corp",
-      "ticker": "COST",
-      "weight_pct": 0.7212,
-      "return_pct": 1.6632,
-      "contribution_bps": 1.199
-    },
-    {
-      "name": "Gilead Sciences Inc",
-      "ticker": "GILD",
-      "weight_pct": 0.3048,
-      "return_pct": 3.7582,
-      "contribution_bps": 1.145
-    },
-    {
-      "name": "Eli Lilly + Co",
-      "ticker": "LLY",
-      "weight_pct": 1.66,
-      "return_pct": 0.5516,
-      "contribution_bps": 0.916
-    },
-    {
-      "name": "Walmart Inc",
-      "ticker": "WMT",
-      "weight_pct": 0.8536,
-      "return_pct": 1.0521,
-      "contribution_bps": 0.898
-    },
-    {
-      "name": "Jpmorgan Chase + Co",
-      "ticker": "JPM",
-      "weight_pct": 1.2831,
-      "return_pct": 0.5132,
-      "contribution_bps": 0.658
-    },
-    {
-      "name": "Conocophillips",
-      "ticker": "COP",
-      "weight_pct": 0.2472,
-      "return_pct": 2.1682,
-      "contribution_bps": 0.536
-    },
-    {
-      "name": "Pepsico Inc",
-      "ticker": "PEP",
-      "weight_pct": 0.2947,
-      "return_pct": 1.7394,
-      "contribution_bps": 0.513
-    },
-    {
-      "name": "Accenture Plc Cl A",
-      "ticker": "ACN",
-      "weight_pct": 0.204,
-      "return_pct": 2.3044,
-      "contribution_bps": 0.47
-    },
-    {
-      "name": "Home Depot Inc",
-      "ticker": "HD",
-      "weight_pct": 0.5161,
-      "return_pct": 0.8792,
-      "contribution_bps": 0.454
-    },
-    {
-      "name": "Philip Morris International",
-      "ticker": "PM",
-      "weight_pct": 0.4448,
-      "return_pct": 0.9852,
-      "contribution_bps": 0.438
-    },
-    {
-      "name": "At+T Inc",
-      "ticker": "T",
-      "weight_pct": 0.2508,
-      "return_pct": 1.6122,
-      "contribution_bps": 0.404
-    },
-    {
-      "name": "Comcast Corp Class A",
-      "ticker": "CMCSA",
-      "weight_pct": 0.1467,
-      "return_pct": 2.6687,
-      "contribution_bps": 0.392
-    },
-    {
-      "name": "Walt Disney Co/The",
-      "ticker": "DIS",
-      "weight_pct": 0.3565,
-      "return_pct": 1.0862,
-      "contribution_bps": 0.387
-    },
-    {
-      "name": "Mckesson Corp",
-      "ticker": "MCK",
-      "weight_pct": 0.1931,
-      "return_pct": 1.999,
-      "contribution_bps": 0.386
-    },
-    {
-      "name": "Welltower Inc",
-      "ticker": "WELL",
-      "weight_pct": 0.2961,
-      "return_pct": 1.2091,
-      "contribution_bps": 0.358
-    },
-    {
-      "name": "Procter + Gamble Co/The",
-      "ticker": "PG",
-      "weight_pct": 0.6335,
-      "return_pct": 0.5085,
-      "contribution_bps": 0.322
-    },
-    {
-      "name": "Coca Cola Co/The",
-      "ticker": "KO",
-      "weight_pct": 0.5674,
-      "return_pct": 0.5389,
-      "contribution_bps": 0.306
-    },
-    {
-      "name": "Rtx Corp",
-      "ticker": "RTX",
-      "weight_pct": 0.4378,
-      "return_pct": 0.6962,
-      "contribution_bps": 0.305
-    },
-    {
-      "name": "Hca Healthcare Inc",
-      "ticker": "HCA",
-      "weight_pct": 0.1105,
-      "return_pct": 2.7232,
-      "contribution_bps": 0.301
-    },
-    {
-      "name": "Automatic Data Processing",
-      "ticker": "ADP",
-      "weight_pct": 0.1919,
-      "return_pct": 1.4947,
-      "contribution_bps": 0.287
-    },
-    {
-      "name": "Cencora Inc",
-      "ticker": "COR",
-      "weight_pct": 0.1055,
-      "return_pct": 2.6618,
-      "contribution_bps": 0.281
-    },
-    {
-      "name": "Tesla Inc",
-      "ticker": "TSLA",
-      "weight_pct": 1.7444,
-      "return_pct": 0.1583,
-      "contribution_bps": 0.276
-    },
-    {
-      "name": "Nextera Energy Inc",
-      "ticker": "NEE",
-      "weight_pct": 0.2724,
-      "return_pct": 0.985,
-      "contribution_bps": 0.268
-    },
-    {
-      "name": "Progressive Corp",
-      "ticker": "PGR",
-      "weight_pct": 0.2054,
-      "return_pct": 1.2961,
-      "contribution_bps": 0.266
-    },
-    {
-      "name": "Mcdonald S Corp",
-      "ticker": "MCD",
-      "weight_pct": 0.3138,
-      "return_pct": 0.8418,
-      "contribution_bps": 0.264
-    },
-    {
-      "name": "Abbvie Inc",
-      "ticker": "ABBV",
-      "weight_pct": 0.8021,
-      "return_pct": 0.2924,
-      "contribution_bps": 0.234
-    },
-    {
-      "name": "Starbucks Corp",
-      "ticker": "SBUX",
-      "weight_pct": 0.1864,
-      "return_pct": 1.2374,
-      "contribution_bps": 0.231
-    },
-    {
-      "name": "Eog Resources Inc",
-      "ticker": "EOG",
-      "weight_pct": 0.1176,
-      "return_pct": 1.9572,
-      "contribution_bps": 0.23
-    },
-    {
-      "name": "Northrop Grumman Corp",
-      "ticker": "NOC",
-      "weight_pct": 0.1195,
-      "return_pct": 1.8648,
-      "contribution_bps": 0.223
-    },
-    {
-      "name": "Moderna Inc",
-      "ticker": "MRNA",
-      "weight_pct": 0.146,
-      "return_pct": 1.4858,
-      "contribution_bps": 0.217
-    },
-    {
-      "name": "Monster Beverage Corp",
-      "ticker": "MNST",
-      "weight_pct": 0.0985,
-      "return_pct": 2.1804,
-      "contribution_bps": 0.215
-    },
-    {
-      "name": "Valero Energy Corp",
-      "ticker": "VLO",
-      "weight_pct": 0.159,
-      "return_pct": 1.3048,
-      "contribution_bps": 0.207
-    },
-    {
-      "name": "Chubb Ltd",
-      "ticker": "CB",
-      "weight_pct": 0.1951,
-      "return_pct": 1.0552,
-      "contribution_bps": 0.206
-    },
-    {
-      "name": "Tjx Companies Inc",
-      "ticker": "TJX",
-      "weight_pct": 0.2368,
-      "return_pct": 0.8655,
-      "contribution_bps": 0.205
-    },
-    {
-      "name": "Marathon Petroleum Corp",
-      "ticker": "MPC",
-      "weight_pct": 0.1559,
-      "return_pct": 1.3076,
-      "contribution_bps": 0.204
-    },
-    {
-      "name": "Eqt Corp",
-      "ticker": "EQT",
-      "weight_pct": 0.0459,
-      "return_pct": 4.4229,
-      "contribution_bps": 0.203
-    },
-    {
-      "name": "Adobe Inc",
-      "ticker": "ADBE",
-      "weight_pct": 0.1245,
-      "return_pct": 1.6189,
-      "contribution_bps": 0.202
-    },
-    {
-      "name": "Union Pacific Corp",
-      "ticker": "UNP",
-      "weight_pct": 0.2653,
-      "return_pct": 0.7536,
-      "contribution_bps": 0.2
-    },
-    {
-      "name": "Cme Group Inc",
-      "ticker": "CME",
-      "weight_pct": 0.1774,
-      "return_pct": 1.0962,
-      "contribution_bps": 0.194
-    },
-    {
-      "name": "Cardinal Health Inc",
-      "ticker": "CAH",
-      "weight_pct": 0.0986,
-      "return_pct": 1.932,
-      "contribution_bps": 0.191
-    },
-    {
-      "name": "O Reilly Automotive Inc",
-      "ticker": "ORLY",
-      "weight_pct": 0.1097,
-      "return_pct": 1.7198,
-      "contribution_bps": 0.189
-    },
-    {
-      "name": "Booking Holdings Inc",
-      "ticker": "BKNG",
-      "weight_pct": 0.1776,
-      "return_pct": 1.0446,
-      "contribution_bps": 0.186
-    },
-    {
-      "name": "Schwab (Charles) Corp",
-      "ticker": "SCHW",
-      "weight_pct": 0.2412,
-      "return_pct": 0.755,
-      "contribution_bps": 0.182
+      "name": "Apple Inc",
+      "ticker": "AAPL",
+      "weight_pct": 7.872,
+      "return_pct": 0.2606,
+      "contribution_bps": 2.051
     },
     {
       "name": "Microsoft Corp",
       "ticker": "MSFT",
-      "weight_pct": 5.3804,
-      "return_pct": 0.0327,
-      "contribution_bps": 0.176
+      "weight_pct": 5.4052,
+      "return_pct": 0.2833,
+      "contribution_bps": 1.531
     },
     {
-      "name": "Phillips 66",
-      "ticker": "PSX",
-      "weight_pct": 0.1531,
-      "return_pct": 1.0901,
-      "contribution_bps": 0.167
-    },
-    {
-      "name": "Uber Technologies Inc",
-      "ticker": "UBER",
-      "weight_pct": 0.1949,
-      "return_pct": 0.8275,
-      "contribution_bps": 0.161
-    },
-    {
-      "name": "Motorola Solutions Inc",
-      "ticker": "MSI",
-      "weight_pct": 0.1462,
-      "return_pct": 1.0996,
-      "contribution_bps": 0.161
-    },
-    {
-      "name": "Occidental Petroleum Corp",
-      "ticker": "OXY",
-      "weight_pct": 0.0586,
-      "return_pct": 2.7266,
-      "contribution_bps": 0.16
-    },
-    {
-      "name": "Lockheed Martin Corp",
-      "ticker": "LMT",
-      "weight_pct": 0.1957,
-      "return_pct": 0.8084,
-      "contribution_bps": 0.158
-    },
-    {
-      "name": "Altria Group Inc",
-      "ticker": "MO",
-      "weight_pct": 0.1991,
-      "return_pct": 0.7916,
-      "contribution_bps": 0.158
-    },
-    {
-      "name": "Prologis Inc",
-      "ticker": "PLD",
-      "weight_pct": 0.1933,
-      "return_pct": 0.8155,
-      "contribution_bps": 0.158
-    },
-    {
-      "name": "Fortinet Inc",
-      "ticker": "FTNT",
-      "weight_pct": 0.19,
-      "return_pct": 0.82,
-      "contribution_bps": 0.156
-    },
-    {
-      "name": "Duke Energy Corp",
-      "ticker": "DUK",
-      "weight_pct": 0.1548,
-      "return_pct": 0.9869,
-      "contribution_bps": 0.153
-    },
-    {
-      "name": "Travelers Cos Inc/The",
-      "ticker": "TRV",
-      "weight_pct": 0.1227,
-      "return_pct": 1.2293,
-      "contribution_bps": 0.151
-    },
-    {
-      "name": "Verizon Communications Inc",
-      "ticker": "VZ",
-      "weight_pct": 0.3285,
-      "return_pct": 0.4583,
-      "contribution_bps": 0.151
-    },
-    {
-      "name": "Linde Plc",
-      "ticker": "LIN",
-      "weight_pct": 0.3629,
-      "return_pct": 0.4116,
-      "contribution_bps": 0.149
-    },
-    {
-      "name": "Deere + Co",
-      "ticker": "DE",
-      "weight_pct": 0.2484,
-      "return_pct": 0.5949,
-      "contribution_bps": 0.148
-    },
-    {
-      "name": "Expand Energy Corp",
-      "ticker": "EXE",
-      "weight_pct": 0.0297,
-      "return_pct": 4.9615,
-      "contribution_bps": 0.148
-    },
-    {
-      "name": "Chipotle Mexican Grill Inc",
-      "ticker": "CMG",
-      "weight_pct": 0.0719,
-      "return_pct": 2.0233,
-      "contribution_bps": 0.145
-    },
-    {
-      "name": "Pfizer Inc",
-      "ticker": "PFE",
-      "weight_pct": 0.2348,
-      "return_pct": 0.6128,
-      "contribution_bps": 0.144
-    },
-    {
-      "name": "General Dynamics Corp",
-      "ticker": "GD",
-      "weight_pct": 0.1501,
-      "return_pct": 0.915,
-      "contribution_bps": 0.137
-    },
-    {
-      "name": "Autodesk Inc",
-      "ticker": "ADSK",
-      "weight_pct": 0.0713,
-      "return_pct": 1.9216,
-      "contribution_bps": 0.137
-    },
-    {
-      "name": "Waste Management Inc",
-      "ticker": "WM",
-      "weight_pct": 0.1375,
-      "return_pct": 0.9897,
-      "contribution_bps": 0.136
-    },
-    {
-      "name": "Paccar Inc",
-      "ticker": "PCAR",
-      "weight_pct": 0.0861,
-      "return_pct": 1.5651,
-      "contribution_bps": 0.135
-    },
-    {
-      "name": "Nucor Corp",
-      "ticker": "NUE",
-      "weight_pct": 0.0944,
-      "return_pct": 1.4038,
-      "contribution_bps": 0.133
-    },
-    {
-      "name": "Ebay Inc",
-      "ticker": "EBAY",
-      "weight_pct": 0.0618,
-      "return_pct": 2.0999,
-      "contribution_bps": 0.13
-    },
-    {
-      "name": "Targa Resources Corp",
-      "ticker": "TRGP",
-      "weight_pct": 0.1045,
-      "return_pct": 1.2317,
-      "contribution_bps": 0.129
-    },
-    {
-      "name": "Southern Co/The",
-      "ticker": "SO",
-      "weight_pct": 0.1694,
-      "return_pct": 0.7272,
-      "contribution_bps": 0.123
-    },
-    {
-      "name": "Devon Energy Corp",
-      "ticker": "DVN",
-      "weight_pct": 0.0757,
-      "return_pct": 1.6167,
-      "contribution_bps": 0.122
-    },
-    {
-      "name": "Oneok Inc",
-      "ticker": "OKE",
-      "weight_pct": 0.0908,
-      "return_pct": 1.3161,
-      "contribution_bps": 0.119
-    },
-    {
-      "name": "Intercontinental Exchange In",
-      "ticker": "ICE",
-      "weight_pct": 0.1567,
-      "return_pct": 0.7606,
-      "contribution_bps": 0.119
-    },
-    {
-      "name": "Slb Ltd",
-      "ticker": "SLB",
-      "weight_pct": 0.1067,
-      "return_pct": 1.1145,
-      "contribution_bps": 0.119
-    },
-    {
-      "name": "Abbott Laboratories",
-      "ticker": "ABT",
-      "weight_pct": 0.2885,
-      "return_pct": 0.4074,
-      "contribution_bps": 0.118
-    },
-    {
-      "name": "American Tower Corp",
-      "ticker": "AMT",
-      "weight_pct": 0.1458,
-      "return_pct": 0.7987,
-      "contribution_bps": 0.116
-    },
-    {
-      "name": "Marsh + Mclennan Cos",
-      "ticker": "MRSH",
-      "weight_pct": 0.1559,
-      "return_pct": 0.742,
-      "contribution_bps": 0.116
-    },
-    {
-      "name": "Alphabet Inc Cl C",
-      "ticker": "GOOG",
-      "weight_pct": 2.1661,
-      "return_pct": 0.0525,
-      "contribution_bps": 0.114
-    },
-    {
-      "name": "Aon Plc Class A",
-      "ticker": "AON",
-      "weight_pct": 0.1069,
-      "return_pct": 1.0477,
-      "contribution_bps": 0.112
-    },
-    {
-      "name": "Simon Property Group Inc",
-      "ticker": "SPG",
-      "weight_pct": 0.1118,
-      "return_pct": 0.9384,
-      "contribution_bps": 0.105
-    },
-    {
-      "name": "Csx Corp",
-      "ticker": "CSX",
-      "weight_pct": 0.14,
-      "return_pct": 0.7484,
-      "contribution_bps": 0.105
-    },
-    {
-      "name": "Nasdaq Inc",
-      "ticker": "NDAQ",
-      "weight_pct": 0.0777,
-      "return_pct": 1.345,
-      "contribution_bps": 0.105
-    },
-    {
-      "name": "Target Corp",
-      "ticker": "TGT",
-      "weight_pct": 0.1143,
-      "return_pct": 0.9109,
-      "contribution_bps": 0.104
-    },
-    {
-      "name": "Microchip Technology Inc",
-      "ticker": "MCHP",
-      "weight_pct": 0.0557,
-      "return_pct": 1.8635,
-      "contribution_bps": 0.104
-    },
-    {
-      "name": "Paychex Inc",
-      "ticker": "PAYX",
-      "weight_pct": 0.0544,
-      "return_pct": 1.8984,
-      "contribution_bps": 0.103
-    },
-    {
-      "name": "Norfolk Southern Corp",
-      "ticker": "NSC",
-      "weight_pct": 0.1141,
-      "return_pct": 0.8931,
-      "contribution_bps": 0.102
-    },
-    {
-      "name": "United Parcel Service Cl  B",
-      "ticker": "UPS",
-      "weight_pct": 0.1334,
-      "return_pct": 0.7566,
-      "contribution_bps": 0.101
-    },
-    {
-      "name": "Realty Income Corp",
-      "ticker": "O",
-      "weight_pct": 0.0875,
-      "return_pct": 1.1506,
-      "contribution_bps": 0.101
-    },
-    {
-      "name": "Bristol Myers Squibb Co",
-      "ticker": "BMY",
-      "weight_pct": 0.18,
-      "return_pct": 0.5561,
-      "contribution_bps": 0.1
-    },
-    {
-      "name": "Intuitive Surgical Inc",
-      "ticker": "ISRG",
-      "weight_pct": 0.2353,
-      "return_pct": 0.4234,
-      "contribution_bps": 0.1
-    },
-    {
-      "name": "Hartford Insurance Group Inc",
-      "ticker": "HIG",
-      "weight_pct": 0.053,
-      "return_pct": 1.8632,
-      "contribution_bps": 0.099
-    },
-    {
-      "name": "Hp Inc",
-      "ticker": "HPQ",
-      "weight_pct": 0.0443,
-      "return_pct": 2.2194,
-      "contribution_bps": 0.098
-    },
-    {
-      "name": "Dominion Energy Inc",
-      "ticker": "D",
-      "weight_pct": 0.091,
-      "return_pct": 1.069,
-      "contribution_bps": 0.097
-    },
-    {
-      "name": "Veeva Systems Inc Class A",
-      "ticker": "VEEV",
-      "weight_pct": 0.0635,
-      "return_pct": 1.5246,
-      "contribution_bps": 0.097
-    },
-    {
-      "name": "Yum  Brands Inc",
-      "ticker": "YUM",
-      "weight_pct": 0.0687,
-      "return_pct": 1.3823,
-      "contribution_bps": 0.095
-    },
-    {
-      "name": "Cummins Inc",
-      "ticker": "CMI",
-      "weight_pct": 0.0953,
-      "return_pct": 0.9452,
-      "contribution_bps": 0.09
-    },
-    {
-      "name": "Autozone Inc",
-      "ticker": "AZO",
-      "weight_pct": 0.0745,
-      "return_pct": 1.2048,
-      "contribution_bps": 0.09
-    },
-    {
-      "name": "Live Nation Entertainment In",
-      "ticker": "LYV",
-      "weight_pct": 0.0478,
-      "return_pct": 1.8549,
-      "contribution_bps": 0.089
-    },
-    {
-      "name": "Fedex Corp",
-      "ticker": "FDX",
-      "weight_pct": 0.1043,
-      "return_pct": 0.8348,
-      "contribution_bps": 0.087
-    },
-    {
-      "name": "Lowe S Cos Inc",
-      "ticker": "LOW",
-      "weight_pct": 0.1909,
-      "return_pct": 0.4451,
-      "contribution_bps": 0.085
+      "name": "General Electric",
+      "ticker": "GE",
+      "weight_pct": 0.5702,
+      "return_pct": 2.3454,
+      "contribution_bps": 1.337
     },
     {
       "name": "Netflix Inc",
       "ticker": "NFLX",
-      "weight_pct": 0.409,
-      "return_pct": 0.2061,
-      "contribution_bps": 0.084
+      "weight_pct": 0.4116,
+      "return_pct": 2.4525,
+      "contribution_bps": 1.009
     },
     {
-      "name": "Aflac Inc",
-      "ticker": "AFL",
-      "weight_pct": 0.0792,
-      "return_pct": 1.0183,
-      "contribution_bps": 0.081
+      "name": "Eli Lilly + Co",
+      "ticker": "LLY",
+      "weight_pct": 1.6763,
+      "return_pct": 0.5682,
+      "contribution_bps": 0.952
     },
     {
-      "name": "Air Products + Chemicals Inc",
-      "ticker": "APD",
-      "weight_pct": 0.1022,
-      "return_pct": 0.7867,
-      "contribution_bps": 0.08
+      "name": "Arista Networks Inc",
+      "ticker": "ANET",
+      "weight_pct": 0.3764,
+      "return_pct": 2.4437,
+      "contribution_bps": 0.92
     },
     {
-      "name": "Verisk Analytics Inc",
-      "ticker": "VRSK",
-      "weight_pct": 0.0419,
-      "return_pct": 1.9159,
-      "contribution_bps": 0.08
+      "name": "Intel Corp",
+      "ticker": "INTC",
+      "weight_pct": 0.4506,
+      "return_pct": 1.987,
+      "contribution_bps": 0.895
     },
     {
-      "name": "Broadridge Financial Solutio",
-      "ticker": "BR",
-      "weight_pct": 0.0343,
-      "return_pct": 2.3198,
-      "contribution_bps": 0.08
+      "name": "Caterpillar Inc",
+      "ticker": "CAT",
+      "weight_pct": 0.4168,
+      "return_pct": 2.1034,
+      "contribution_bps": 0.877
     },
     {
-      "name": "Medtronic Plc",
-      "ticker": "MDT",
-      "weight_pct": 0.1777,
-      "return_pct": 0.4315,
-      "contribution_bps": 0.077
+      "name": "Tesla Inc",
+      "ticker": "TSLA",
+      "weight_pct": 1.7546,
+      "return_pct": 0.4743,
+      "contribution_bps": 0.832
+    }
+  ],
+  "top_negative": [
+    {
+      "name": "Meta Platforms Inc Class A",
+      "ticker": "META",
+      "weight_pct": 2.5711,
+      "return_pct": -0.2486,
+      "contribution_bps": -0.639
     },
     {
-      "name": "Fox Corp   Class A",
-      "ticker": "FOXA",
-      "weight_pct": 0.0394,
-      "return_pct": 1.8813,
-      "contribution_bps": 0.074
+      "name": "Micron Technology Inc",
+      "ticker": "MU",
+      "weight_pct": 1.3888,
+      "return_pct": -0.3734,
+      "contribution_bps": -0.519
     },
     {
-      "name": "L3Harris Technologies Inc",
-      "ticker": "LHX",
-      "weight_pct": 0.0799,
-      "return_pct": 0.9144,
-      "contribution_bps": 0.073
+      "name": "Alphabet Inc Cl A",
+      "ticker": "GOOGL",
+      "weight_pct": 2.7074,
+      "return_pct": -0.1725,
+      "contribution_bps": -0.467
     },
     {
-      "name": "Kroger Co",
-      "ticker": "KR",
-      "weight_pct": 0.0585,
-      "return_pct": 1.2465,
-      "contribution_bps": 0.073
+      "name": "Alphabet Inc Cl C",
+      "ticker": "GOOG",
+      "weight_pct": 2.1765,
+      "return_pct": -0.1818,
+      "contribution_bps": -0.396
     },
     {
-      "name": "Colgate Palmolive Co",
-      "ticker": "CL",
-      "weight_pct": 0.1187,
-      "return_pct": 0.6136,
-      "contribution_bps": 0.073
+      "name": "Booking Holdings Inc",
+      "ticker": "BKNG",
+      "weight_pct": 0.1803,
+      "return_pct": -1.0535,
+      "contribution_bps": -0.19
     },
     {
-      "name": "Xcel Energy Inc",
-      "ticker": "XEL",
-      "weight_pct": 0.0793,
-      "return_pct": 0.9077,
-      "contribution_bps": 0.072
+      "name": "Ebay Inc",
+      "ticker": "EBAY",
+      "weight_pct": 0.0634,
+      "return_pct": -2.7984,
+      "contribution_bps": -0.177
     },
     {
-      "name": "Republic Services Inc",
-      "ticker": "RSG",
-      "weight_pct": 0.0749,
-      "return_pct": 0.9604,
-      "contribution_bps": 0.072
-    },
-    {
-      "name": "Elevance Health Inc",
-      "ticker": "ELV",
-      "weight_pct": 0.1293,
-      "return_pct": 0.549,
-      "contribution_bps": 0.071
-    },
-    {
-      "name": "Boston Scientific Corp",
-      "ticker": "BSX",
-      "weight_pct": 0.104,
-      "return_pct": 0.6807,
-      "contribution_bps": 0.071
-    },
-    {
-      "name": "Steel Dynamics Inc",
-      "ticker": "STLD",
-      "weight_pct": 0.0455,
-      "return_pct": 1.5545,
-      "contribution_bps": 0.071
-    },
-    {
-      "name": "Godaddy Inc   Class A",
-      "ticker": "GDDY",
-      "weight_pct": 0.0194,
-      "return_pct": 3.6437,
-      "contribution_bps": 0.071
-    },
-    {
-      "name": "Idexx Laboratories Inc",
-      "ticker": "IDXX",
-      "weight_pct": 0.0893,
-      "return_pct": 0.7883,
-      "contribution_bps": 0.07
-    },
-    {
-      "name": "Sempra",
-      "ticker": "SRE",
-      "weight_pct": 0.0806,
-      "return_pct": 0.8712,
-      "contribution_bps": 0.07
-    },
-    {
-      "name": "Public Storage",
-      "ticker": "PSA",
-      "weight_pct": 0.0852,
-      "return_pct": 0.8235,
-      "contribution_bps": 0.07
-    },
-    {
-      "name": "Zoetis Inc",
-      "ticker": "ZTS",
-      "weight_pct": 0.0524,
-      "return_pct": 1.3222,
-      "contribution_bps": 0.069
-    },
-    {
-      "name": "Dr Horton Inc",
-      "ticker": "DHI",
-      "weight_pct": 0.05,
-      "return_pct": 1.3647,
-      "contribution_bps": 0.068
-    },
-    {
-      "name": "Omnicom Group",
-      "ticker": "OMC",
-      "weight_pct": 0.0379,
-      "return_pct": 1.7829,
-      "contribution_bps": 0.068
-    },
-    {
-      "name": "Cintas Corp",
-      "ticker": "CTAS",
-      "weight_pct": 0.1203,
-      "return_pct": 0.5559,
-      "contribution_bps": 0.067
-    },
-    {
-      "name": "Verisign Inc",
-      "ticker": "VRSN",
-      "weight_pct": 0.0424,
-      "return_pct": 1.572,
-      "contribution_bps": 0.067
-    },
-    {
-      "name": "Intuit Inc",
-      "ticker": "INTU",
-      "weight_pct": 0.1167,
-      "return_pct": 0.5606,
-      "contribution_bps": 0.065
-    },
-    {
-      "name": "American Electric Power",
-      "ticker": "AEP",
-      "weight_pct": 0.1067,
-      "return_pct": 0.6127,
-      "contribution_bps": 0.065
-    },
-    {
-      "name": "Block Inc",
-      "ticker": "XYZ",
-      "weight_pct": 0.0632,
-      "return_pct": 1.0201,
-      "contribution_bps": 0.065
-    },
-    {
-      "name": "Allstate Corp",
-      "ticker": "ALL",
-      "weight_pct": 0.1007,
-      "return_pct": 0.6362,
-      "contribution_bps": 0.064
-    },
-    {
-      "name": "Cboe Global Markets Inc",
-      "ticker": "CBOE",
-      "weight_pct": 0.0605,
-      "return_pct": 1.0458,
-      "contribution_bps": 0.063
-    },
-    {
-      "name": "American Express Co",
-      "ticker": "AXP",
-      "weight_pct": 0.2474,
-      "return_pct": 0.2537,
-      "contribution_bps": 0.063
-    },
-    {
-      "name": "Casey S General Stores Inc",
-      "ticker": "CASY",
-      "weight_pct": 0.0444,
-      "return_pct": 1.4103,
-      "contribution_bps": 0.063
-    },
-    {
-      "name": "Arch Capital Group Ltd",
-      "ticker": "ACGL",
-      "weight_pct": 0.0516,
-      "return_pct": 1.2106,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Consolidated Edison Inc",
-      "ticker": "ED",
-      "weight_pct": 0.0673,
-      "return_pct": 0.9237,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Moody S Corp",
-      "ticker": "MCO",
-      "weight_pct": 0.1122,
-      "return_pct": 0.5531,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Diamondback Energy Inc",
-      "ticker": "FANG",
-      "weight_pct": 0.0553,
-      "return_pct": 1.122,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Msci Inc",
-      "ticker": "MSCI",
-      "weight_pct": 0.0719,
-      "return_pct": 0.8587,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Take Two Interactive Softwre",
-      "ticker": "TTWO",
-      "weight_pct": 0.0583,
-      "return_pct": 1.0573,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "Bank Of New York Mellon Corp",
-      "ticker": "BNY",
-      "weight_pct": 0.1488,
-      "return_pct": 0.4141,
-      "contribution_bps": 0.062
-    },
-    {
-      "name": "S+P Global Inc",
-      "ticker": "SPGI",
-      "weight_pct": 0.2184,
-      "return_pct": 0.2793,
-      "contribution_bps": 0.061
-    },
-    {
-      "name": "Applovin Corp Class A",
-      "ticker": "APP",
-      "weight_pct": 0.2101,
-      "return_pct": 0.2902,
-      "contribution_bps": 0.061
-    },
-    {
-      "name": "Truist Financial Corp",
-      "ticker": "TFC",
-      "weight_pct": 0.0793,
-      "return_pct": 0.7643,
-      "contribution_bps": 0.061
-    },
-    {
-      "name": "Otis Worldwide Corp",
-      "ticker": "OTIS",
-      "weight_pct": 0.0419,
-      "return_pct": 1.4345,
-      "contribution_bps": 0.06
-    },
-    {
-      "name": "Vivmark Residential",
-      "ticker": "VMRK",
-      "weight_pct": 0.0753,
-      "return_pct": 0.7856,
-      "contribution_bps": 0.059
-    },
-    {
-      "name": "Netapp Inc",
-      "ticker": "NTAP",
-      "weight_pct": 0.0615,
-      "return_pct": 0.9375,
-      "contribution_bps": 0.058
-    },
-    {
-      "name": "Corpay Inc",
-      "ticker": "CPAY",
-      "weight_pct": 0.0463,
-      "return_pct": 1.1927,
-      "contribution_bps": 0.055
-    },
-    {
-      "name": "Hasbro Inc",
-      "ticker": "HAS",
-      "weight_pct": 0.0234,
-      "return_pct": 2.3603,
-      "contribution_bps": 0.055
-    },
-    {
-      "name": "American Water Works Co Inc",
-      "ticker": "AWK",
-      "weight_pct": 0.0476,
-      "return_pct": 1.1485,
-      "contribution_bps": 0.055
-    },
-    {
-      "name": "Becton Dickinson And Co",
-      "ticker": "BDX",
-      "weight_pct": 0.0889,
-      "return_pct": 0.6128,
-      "contribution_bps": 0.055
-    },
-    {
-      "name": "Entergy Corp",
-      "ticker": "ETR",
-      "weight_pct": 0.0782,
-      "return_pct": 0.6946,
-      "contribution_bps": 0.054
-    },
-    {
-      "name": "Dte Energy Company",
-      "ticker": "DTE",
-      "weight_pct": 0.0439,
-      "return_pct": 1.217,
-      "contribution_bps": 0.053
-    },
-    {
-      "name": "Dollar General Corp",
-      "ticker": "DG",
-      "weight_pct": 0.0485,
-      "return_pct": 1.072,
-      "contribution_bps": 0.052
-    },
-    {
-      "name": "Carrier Global Corp",
-      "ticker": "CARR",
-      "weight_pct": 0.0639,
-      "return_pct": 0.8086,
-      "contribution_bps": 0.052
-    },
-    {
-      "name": "Sherwin Williams Co/The",
-      "ticker": "SHW",
-      "weight_pct": 0.1218,
-      "return_pct": 0.4239,
-      "contribution_bps": 0.052
-    },
-    {
-      "name": "Ge Healthcare Technology",
-      "ticker": "GEHC",
-      "weight_pct": 0.0555,
-      "return_pct": 0.9252,
-      "contribution_bps": 0.051
-    },
-    {
-      "name": "Ameriprise Financial Inc",
-      "ticker": "AMP",
-      "weight_pct": 0.0647,
-      "return_pct": 0.7897,
-      "contribution_bps": 0.051
+      "name": "Autodesk Inc",
+      "ticker": "ADSK",
+      "weight_pct": 0.073,
+      "return_pct": -1.9626,
+      "contribution_bps": -0.143
     },
     {
       "name": "Servicenow Inc",
       "ticker": "NOW",
-      "weight_pct": 0.1288,
-      "return_pct": 0.3945,
-      "contribution_bps": 0.051
-    },
-    {
-      "name": "Kinder Morgan Inc",
-      "ticker": "KMI",
-      "weight_pct": 0.1026,
-      "return_pct": 0.4834,
-      "contribution_bps": 0.05
-    },
-    {
-      "name": "Iron Mountain Inc",
-      "ticker": "IRM",
-      "weight_pct": 0.0529,
-      "return_pct": 0.9182,
-      "contribution_bps": 0.049
-    },
-    {
-      "name": "American International Group",
-      "ticker": "AIG",
-      "weight_pct": 0.0616,
-      "return_pct": 0.7837,
-      "contribution_bps": 0.048
-    },
-    {
-      "name": "Cbre Group Inc   A",
-      "ticker": "CBRE",
-      "weight_pct": 0.0607,
-      "return_pct": 0.783,
-      "contribution_bps": 0.048
-    },
-    {
-      "name": "Wec Energy Group Inc",
-      "ticker": "WEC",
-      "weight_pct": 0.0597,
-      "return_pct": 0.783,
-      "contribution_bps": 0.047
-    },
-    {
-      "name": "Hershey Co/The",
-      "ticker": "HSY",
-      "weight_pct": 0.0386,
-      "return_pct": 1.2088,
-      "contribution_bps": 0.047
-    },
-    {
-      "name": "Okta Inc",
-      "ticker": "OKTA",
-      "weight_pct": 0.0592,
-      "return_pct": 0.7671,
-      "contribution_bps": 0.045
-    },
-    {
-      "name": "Dollar Tree Inc",
-      "ticker": "DLTR",
-      "weight_pct": 0.0431,
-      "return_pct": 1.0447,
-      "contribution_bps": 0.045
-    },
-    {
-      "name": "Nike Inc  Cl B",
-      "ticker": "NKE",
-      "weight_pct": 0.0615,
-      "return_pct": 0.7101,
-      "contribution_bps": 0.044
-    },
-    {
-      "name": "Fair Isaac Corp",
-      "ticker": "FICO",
-      "weight_pct": 0.0209,
-      "return_pct": 2.0764,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Illinois Tool Works",
-      "ticker": "ITW",
-      "weight_pct": 0.1122,
-      "return_pct": 0.3822,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Merck + Co. Inc.",
-      "ticker": "MRK",
-      "weight_pct": 0.5298,
-      "return_pct": 0.0808,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Mccormick + Co Non Vtg Shrs",
-      "ticker": "MKC",
-      "weight_pct": 0.0184,
-      "return_pct": 2.3266,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Baxter International Inc",
-      "ticker": "BAX",
-      "weight_pct": 0.0212,
-      "return_pct": 2.0186,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Expedia Group Inc",
-      "ticker": "EXPE",
-      "weight_pct": 0.0423,
-      "return_pct": 1.0094,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Keurig Dr Pepper Inc",
-      "ticker": "KDP",
-      "weight_pct": 0.073,
-      "return_pct": 0.5825,
-      "contribution_bps": 0.043
-    },
-    {
-      "name": "Wr Berkley Corp",
-      "ticker": "WRB",
-      "weight_pct": 0.026,
-      "return_pct": 1.6233,
-      "contribution_bps": 0.042
-    },
-    {
-      "name": "Fiserv Inc",
-      "ticker": "FISV",
-      "weight_pct": 0.0408,
-      "return_pct": 1.0057,
-      "contribution_bps": 0.041
-    },
-    {
-      "name": "Public Service Enterprise Gp",
-      "ticker": "PEG",
-      "weight_pct": 0.0582,
-      "return_pct": 0.6913,
-      "contribution_bps": 0.04
-    },
-    {
-      "name": "Vici Properties Inc",
-      "ticker": "VICI",
-      "weight_pct": 0.0409,
-      "return_pct": 0.9779,
-      "contribution_bps": 0.04
-    },
-    {
-      "name": "The Cigna Group",
-      "ticker": "CI",
-      "weight_pct": 0.1085,
-      "return_pct": 0.3683,
-      "contribution_bps": 0.04
-    },
-    {
-      "name": "Exelon Corp",
-      "ticker": "EXC",
-      "weight_pct": 0.0707,
-      "return_pct": 0.5532,
-      "contribution_bps": 0.039
-    },
-    {
-      "name": "Global Payments Inc",
-      "ticker": "GPN",
-      "weight_pct": 0.0308,
-      "return_pct": 1.2521,
-      "contribution_bps": 0.039
-    },
-    {
-      "name": "T Mobile Us Inc",
-      "ticker": "TMUS",
-      "weight_pct": 0.1269,
-      "return_pct": 0.2966,
-      "contribution_bps": 0.038
-    },
-    {
-      "name": "Extra Space Storage Inc",
-      "ticker": "EXR",
-      "weight_pct": 0.0512,
-      "return_pct": 0.7088,
-      "contribution_bps": 0.036
-    },
-    {
-      "name": "Regeneron Pharmaceuticals",
-      "ticker": "REGN",
-      "weight_pct": 0.1603,
-      "return_pct": 0.2262,
-      "contribution_bps": 0.036
-    },
-    {
-      "name": "Halliburton Co",
-      "ticker": "HAL",
-      "weight_pct": 0.0394,
-      "return_pct": 0.8982,
-      "contribution_bps": 0.035
-    },
-    {
-      "name": "Essex Property Trust Inc",
-      "ticker": "ESS",
-      "weight_pct": 0.0276,
-      "return_pct": 1.2671,
-      "contribution_bps": 0.035
-    },
-    {
-      "name": "Tko Group Holdings Inc",
-      "ticker": "TKO",
-      "weight_pct": 0.0206,
-      "return_pct": 1.6924,
-      "contribution_bps": 0.035
-    },
-    {
-      "name": "Atmos Energy Corp",
-      "ticker": "ATO",
-      "weight_pct": 0.0436,
-      "return_pct": 0.783,
-      "contribution_bps": 0.034
-    },
-    {
-      "name": "Roper Technologies Inc",
-      "ticker": "ROP",
-      "weight_pct": 0.0704,
-      "return_pct": 0.4748,
-      "contribution_bps": 0.033
-    },
-    {
-      "name": "Archer Daniels Midland Co",
-      "ticker": "ADM",
-      "weight_pct": 0.046,
-      "return_pct": 0.7191,
-      "contribution_bps": 0.033
-    },
-    {
-      "name": "Robinhood Markets Inc   A",
-      "ticker": "HOOD",
-      "weight_pct": 0.0938,
-      "return_pct": 0.3464,
-      "contribution_bps": 0.033
-    },
-    {
-      "name": "Jack Henry + Associates Inc",
-      "ticker": "JKHY",
-      "weight_pct": 0.0166,
-      "return_pct": 1.9424,
-      "contribution_bps": 0.032
-    },
-    {
-      "name": "Alliant Energy Corp",
-      "ticker": "LNT",
-      "weight_pct": 0.0283,
-      "return_pct": 1.1209,
-      "contribution_bps": 0.032
-    },
-    {
-      "name": "Equifax Inc",
-      "ticker": "EFX",
-      "weight_pct": 0.0313,
-      "return_pct": 1.0023,
-      "contribution_bps": 0.031
-    },
-    {
-      "name": "Cooper Cos Inc/The",
-      "ticker": "COO",
-      "weight_pct": 0.0174,
-      "return_pct": 1.7762,
-      "contribution_bps": 0.031
-    },
-    {
-      "name": "Ventas Inc",
-      "ticker": "VTR",
-      "weight_pct": 0.0754,
-      "return_pct": 0.4097,
-      "contribution_bps": 0.031
-    },
-    {
-      "name": "Loews Corp",
-      "ticker": "L",
-      "weight_pct": 0.027,
-      "return_pct": 1.1355,
-      "contribution_bps": 0.031
-    },
-    {
-      "name": "Darden Restaurants Inc",
-      "ticker": "DRI",
-      "weight_pct": 0.0434,
-      "return_pct": 0.6989,
-      "contribution_bps": 0.03
-    },
-    {
-      "name": "Stryker Corp",
-      "ticker": "SYK",
-      "weight_pct": 0.1595,
-      "return_pct": 0.1818,
-      "contribution_bps": 0.029
-    },
-    {
-      "name": "Apa Corp",
-      "ticker": "APA",
-      "weight_pct": 0.0216,
-      "return_pct": 1.3229,
-      "contribution_bps": 0.029
-    },
-    {
-      "name": "Lululemon Athletica Inc",
-      "ticker": "LULU",
-      "weight_pct": 0.0145,
-      "return_pct": 1.968,
-      "contribution_bps": 0.028
-    },
-    {
-      "name": "Ameren Corporation",
-      "ticker": "AEE",
-      "weight_pct": 0.047,
-      "return_pct": 0.5971,
-      "contribution_bps": 0.028
-    },
-    {
-      "name": "Cms Energy Corp",
-      "ticker": "CMS",
-      "weight_pct": 0.0342,
-      "return_pct": 0.8104,
-      "contribution_bps": 0.028
-    },
-    {
-      "name": "Crown Castle Inc",
-      "ticker": "CCI",
-      "weight_pct": 0.0605,
-      "return_pct": 0.4558,
-      "contribution_bps": 0.028
-    },
-    {
-      "name": "Cincinnati Financial Corp",
-      "ticker": "CINF",
-      "weight_pct": 0.0427,
-      "return_pct": 0.6436,
-      "contribution_bps": 0.027
-    },
-    {
-      "name": "Expeditors Intl Wash Inc",
-      "ticker": "EXPD",
-      "weight_pct": 0.0407,
-      "return_pct": 0.6725,
-      "contribution_bps": 0.027
-    },
-    {
-      "name": "Host Hotels + Resorts Inc",
-      "ticker": "HST",
-      "weight_pct": 0.0258,
-      "return_pct": 1.0482,
-      "contribution_bps": 0.027
-    },
-    {
-      "name": "Principal Financial Group",
-      "ticker": "PFG",
-      "weight_pct": 0.0297,
-      "return_pct": 0.9008,
-      "contribution_bps": 0.027
-    },
-    {
-      "name": "Evergy Inc",
-      "ticker": "EVRG",
-      "weight_pct": 0.0305,
-      "return_pct": 0.8732,
-      "contribution_bps": 0.027
-    },
-    {
-      "name": "Invitation Homes Inc",
-      "ticker": "INVH",
-      "weight_pct": 0.0225,
-      "return_pct": 1.1799,
-      "contribution_bps": 0.026
-    },
-    {
-      "name": "Fox Corp   Class B",
-      "ticker": "FOX",
-      "weight_pct": 0.0136,
-      "return_pct": 1.9336,
-      "contribution_bps": 0.026
-    },
-    {
-      "name": "Centerpoint Energy Inc",
-      "ticker": "CNP",
-      "weight_pct": 0.0417,
-      "return_pct": 0.6269,
-      "contribution_bps": 0.026
-    },
-    {
-      "name": "M + T Bank Corp",
-      "ticker": "MTB",
-      "weight_pct": 0.0427,
-      "return_pct": 0.6115,
-      "contribution_bps": 0.026
-    },
-    {
-      "name": "Paypal Holdings Inc",
-      "ticker": "PYPL",
-      "weight_pct": 0.0727,
-      "return_pct": 0.3519,
-      "contribution_bps": 0.026
-    },
-    {
-      "name": "Ball Corp",
-      "ticker": "BALL",
-      "weight_pct": 0.026,
-      "return_pct": 0.9727,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Mid America Apartment Comm",
-      "ticker": "MAA",
-      "weight_pct": 0.0218,
-      "return_pct": 1.1492,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Edison International",
-      "ticker": "EIX",
-      "weight_pct": 0.0388,
-      "return_pct": 0.6441,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Wabtec Corp",
-      "ticker": "WAB",
-      "weight_pct": 0.0753,
-      "return_pct": 0.3308,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Roivant Sciences Ltd",
-      "ticker": "ROIV",
-      "weight_pct": 0.036,
-      "return_pct": 0.6905,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Zimmer Biomet Holdings Inc",
-      "ticker": "ZBH",
-      "weight_pct": 0.0307,
-      "return_pct": 0.8068,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Us Bancorp",
-      "ticker": "USB",
-      "weight_pct": 0.1295,
-      "return_pct": 0.19,
-      "contribution_bps": 0.025
-    },
-    {
-      "name": "Jm Smucker Co/The",
-      "ticker": "SJM",
-      "weight_pct": 0.021,
-      "return_pct": 1.1568,
-      "contribution_bps": 0.024
-    },
-    {
-      "name": "Tyler Technologies Inc",
-      "ticker": "TYL",
-      "weight_pct": 0.0236,
-      "return_pct": 1.0241,
-      "contribution_bps": 0.024
-    },
-    {
-      "name": "Snap On Inc",
-      "ticker": "SNA",
-      "weight_pct": 0.0282,
-      "return_pct": 0.8488,
-      "contribution_bps": 0.024
-    },
-    {
-      "name": "Ppl Corp",
-      "ticker": "PPL",
-      "weight_pct": 0.0391,
-      "return_pct": 0.6092,
-      "contribution_bps": 0.024
-    },
-    {
-      "name": "Wells Fargo + Co",
-      "ticker": "WFC",
-      "weight_pct": 0.371,
-      "return_pct": 0.0639,
-      "contribution_bps": 0.024
-    },
-    {
-      "name": "Pinnacle West Capital",
-      "ticker": "PNW",
-      "weight_pct": 0.019,
-      "return_pct": 1.214,
-      "contribution_bps": 0.023
-    },
-    {
-      "name": "Textron Inc",
-      "ticker": "TXT",
-      "weight_pct": 0.0216,
-      "return_pct": 1.0589,
-      "contribution_bps": 0.023
-    },
-    {
-      "name": "Xylem Inc",
-      "ticker": "XYL",
-      "weight_pct": 0.0348,
-      "return_pct": 0.6555,
-      "contribution_bps": 0.023
-    },
-    {
-      "name": "C.H. Robinson Worldwide Inc",
-      "ticker": "CHRW",
-      "weight_pct": 0.0264,
-      "return_pct": 0.8533,
-      "contribution_bps": 0.023
-    },
-    {
-      "name": "Pultegroup Inc",
-      "ticker": "PHM",
-      "weight_pct": 0.0326,
-      "return_pct": 0.6875,
-      "contribution_bps": 0.022
-    },
-    {
-      "name": "Northern Trust Corp",
-      "ticker": "NTRS",
-      "weight_pct": 0.044,
-      "return_pct": 0.4936,
-      "contribution_bps": 0.022
-    },
-    {
-      "name": "State Street Corp",
-      "ticker": "STT",
-      "weight_pct": 0.067,
-      "return_pct": 0.3209,
-      "contribution_bps": 0.021
-    },
-    {
-      "name": "Universal Health Services B",
-      "ticker": "UHS",
-      "weight_pct": 0.0151,
-      "return_pct": 1.415,
-      "contribution_bps": 0.021
-    },
-    {
-      "name": "General Mills Inc",
-      "ticker": "GIS",
-      "weight_pct": 0.0254,
-      "return_pct": 0.8314,
-      "contribution_bps": 0.021
-    },
-    {
-      "name": "Martin Marietta Materials",
-      "ticker": "MLM",
-      "weight_pct": 0.0521,
-      "return_pct": 0.4057,
-      "contribution_bps": 0.021
-    },
-    {
-      "name": "Best Buy Co Inc",
-      "ticker": "BBY",
-      "weight_pct": 0.0286,
-      "return_pct": 0.7074,
-      "contribution_bps": 0.02
-    },
-    {
-      "name": "Copart Inc",
-      "ticker": "CPRT",
-      "weight_pct": 0.0445,
-      "return_pct": 0.4487,
-      "contribution_bps": 0.02
-    },
-    {
-      "name": "Quest Diagnostics Inc",
-      "ticker": "DGX",
-      "weight_pct": 0.0466,
-      "return_pct": 0.4211,
-      "contribution_bps": 0.02
-    },
-    {
-      "name": "Gen Digital Inc",
-      "ticker": "GEN",
-      "weight_pct": 0.0274,
-      "return_pct": 0.713,
-      "contribution_bps": 0.02
-    },
-    {
-      "name": "Camden Property Trust",
-      "ticker": "CPT",
-      "weight_pct": 0.0156,
-      "return_pct": 1.2483,
-      "contribution_bps": 0.019
-    },
-    {
-      "name": "Biogen Inc",
-      "ticker": "BIIB",
-      "weight_pct": 0.0694,
-      "return_pct": 0.2724,
-      "contribution_bps": 0.019
-    },
-    {
-      "name": "Factset Research Systems Inc",
-      "ticker": "FDS",
-      "weight_pct": 0.017,
-      "return_pct": 1.0931,
-      "contribution_bps": 0.019
-    },
-    {
-      "name": "Reddit Inc Cl A",
-      "ticker": "RDDT",
-      "weight_pct": 0.0262,
-      "return_pct": 0.6964,
-      "contribution_bps": 0.018
-    },
-    {
-      "name": "Blackrock Inc",
-      "ticker": "BLK",
-      "weight_pct": 0.2535,
-      "return_pct": 0.0689,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "P G + E Corp",
-      "ticker": "PCG",
-      "weight_pct": 0.0512,
-      "return_pct": 0.3404,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Skydance Corp",
-      "ticker": "SKYD",
-      "weight_pct": 0.0073,
-      "return_pct": 2.3697,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Weyerhaeuser Co",
-      "ticker": "WY",
-      "weight_pct": 0.0212,
-      "return_pct": 0.8013,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Everest Group Ltd",
-      "ticker": "EG",
-      "weight_pct": 0.0213,
-      "return_pct": 0.7976,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Willis Towers Watson Plc",
-      "ticker": "WTW",
-      "weight_pct": 0.0508,
-      "return_pct": 0.3328,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Gartner Inc",
-      "ticker": "IT",
-      "weight_pct": 0.0168,
-      "return_pct": 0.9849,
-      "contribution_bps": 0.017
-    },
-    {
-      "name": "Viatris Inc",
-      "ticker": "VTRS",
-      "weight_pct": 0.0355,
-      "return_pct": 0.4594,
-      "contribution_bps": 0.016
-    },
-    {
-      "name": "Prudential Financial Inc",
-      "ticker": "PRU",
-      "weight_pct": 0.0592,
-      "return_pct": 0.2753,
-      "contribution_bps": 0.016
-    },
-    {
-      "name": "Firstenergy Corp",
-      "ticker": "FE",
-      "weight_pct": 0.037,
-      "return_pct": 0.4232,
-      "contribution_bps": 0.016
-    },
-    {
-      "name": "Lennox International Inc",
-      "ticker": "LII",
-      "weight_pct": 0.0171,
-      "return_pct": 0.9023,
-      "contribution_bps": 0.015
-    },
-    {
-      "name": "Healthpeak Properties Inc",
-      "ticker": "DOC",
-      "weight_pct": 0.0223,
-      "return_pct": 0.6883,
-      "contribution_bps": 0.015
-    },
-    {
-      "name": "Hunt (Jb) Transprt Svcs Inc",
-      "ticker": "JBHT",
-      "weight_pct": 0.0257,
-      "return_pct": 0.5752,
-      "contribution_bps": 0.015
-    },
-    {
-      "name": "Hewlett Packard Enterprise",
-      "ticker": "HPE",
-      "weight_pct": 0.1016,
-      "return_pct": 0.1444,
-      "contribution_bps": 0.015
-    },
-    {
-      "name": "Stanley Black + Decker Inc",
-      "ticker": "SWK",
-      "weight_pct": 0.0236,
-      "return_pct": 0.5914,
-      "contribution_bps": 0.014
-    },
-    {
-      "name": "Charter Communications Inc A",
-      "ticker": "CHTR",
-      "weight_pct": 0.0316,
-      "return_pct": 0.4402,
-      "contribution_bps": 0.014
-    },
-    {
-      "name": "Trimble Inc",
-      "ticker": "TRMB",
-      "weight_pct": 0.0204,
-      "return_pct": 0.6751,
-      "contribution_bps": 0.014
-    },
-    {
-      "name": "Kraft Heinz Co/The",
-      "ticker": "KHC",
-      "weight_pct": 0.0322,
-      "return_pct": 0.4248,
-      "contribution_bps": 0.014
-    },
-    {
-      "name": "Sysco Holdings Corp",
-      "ticker": "SYY",
-      "weight_pct": 0.0599,
-      "return_pct": 0.2206,
-      "contribution_bps": 0.013
-    },
-    {
-      "name": "Tractor Supply Company",
-      "ticker": "TSCO",
-      "weight_pct": 0.0283,
-      "return_pct": 0.4616,
-      "contribution_bps": 0.013
-    },
-    {
-      "name": "Arthur J Gallagher + Co",
-      "ticker": "AJG",
-      "weight_pct": 0.1135,
-      "return_pct": 0.1141,
-      "contribution_bps": 0.013
-    },
-    {
-      "name": "Ppg Industries Inc",
-      "ticker": "PPG",
-      "weight_pct": 0.0403,
-      "return_pct": 0.321,
-      "contribution_bps": 0.013
-    },
-    {
-      "name": "Ford Motor Co",
-      "ticker": "F",
-      "weight_pct": 0.0775,
-      "return_pct": 0.16,
-      "contribution_bps": 0.012
-    },
-    {
-      "name": "Sba Communications Corp",
-      "ticker": "SBAC",
-      "weight_pct": 0.0311,
-      "return_pct": 0.398,
-      "contribution_bps": 0.012
-    },
-    {
-      "name": "Solventum Corp",
-      "ticker": "SOLV",
-      "weight_pct": 0.0201,
-      "return_pct": 0.6152,
-      "contribution_bps": 0.012
-    },
-    {
-      "name": "Cvs Health Corp",
-      "ticker": "CVS",
-      "weight_pct": 0.1598,
-      "return_pct": 0.0758,
-      "contribution_bps": 0.012
-    },
-    {
-      "name": "Kimco Realty Corp",
-      "ticker": "KIM",
-      "weight_pct": 0.0257,
-      "return_pct": 0.4497,
-      "contribution_bps": 0.012
-    },
-    {
-      "name": "Udr Inc",
-      "ticker": "UDR",
-      "weight_pct": 0.017,
-      "return_pct": 0.6722,
-      "contribution_bps": 0.011
-    },
-    {
-      "name": "Franklin Templeton Inc",
-      "ticker": "BEN",
-      "weight_pct": 0.0145,
-      "return_pct": 0.7762,
-      "contribution_bps": 0.011
-    },
-    {
-      "name": "Raymond James Financial Inc",
-      "ticker": "RJF",
-      "weight_pct": 0.0416,
-      "return_pct": 0.2683,
-      "contribution_bps": 0.011
-    },
-    {
-      "name": "Regions Financial Corp",
-      "ticker": "RF",
-      "weight_pct": 0.0323,
-      "return_pct": 0.3321,
-      "contribution_bps": 0.011
-    },
-    {
-      "name": "Federal Realty Invs Trust",
-      "ticker": "FRT",
-      "weight_pct": 0.0135,
-      "return_pct": 0.7771,
-      "contribution_bps": 0.01
-    },
-    {
-      "name": "Smith (A.O.) Corp",
-      "ticker": "AOS",
-      "weight_pct": 0.0103,
-      "return_pct": 1.0091,
-      "contribution_bps": 0.01
-    },
-    {
-      "name": "Veralto Corp",
-      "ticker": "VLTO",
-      "weight_pct": 0.0445,
-      "return_pct": 0.2161,
-      "contribution_bps": 0.01
-    },
-    {
-      "name": "West Pharmaceutical Services",
-      "ticker": "WST",
-      "weight_pct": 0.0418,
-      "return_pct": 0.2197,
-      "contribution_bps": 0.009
-    },
-    {
-      "name": "Bunge Global Sa",
-      "ticker": "BG",
-      "weight_pct": 0.0218,
-      "return_pct": 0.4114,
-      "contribution_bps": 0.009
-    },
-    {
-      "name": "Coinbase Global Inc  Class A",
-      "ticker": "COIN",
-      "weight_pct": 0.0341,
-      "return_pct": 0.2582,
-      "contribution_bps": 0.009
-    },
-    {
-      "name": "International Paper Co",
-      "ticker": "IP",
-      "weight_pct": 0.0241,
-      "return_pct": 0.347,
-      "contribution_bps": 0.008
-    },
-    {
-      "name": "Assurant Inc",
-      "ticker": "AIZ",
-      "weight_pct": 0.0233,
-      "return_pct": 0.3328,
-      "contribution_bps": 0.008
-    },
-    {
-      "name": "Delta Air Lines Inc",
-      "ticker": "DAL",
-      "weight_pct": 0.0773,
-      "return_pct": 0.0973,
-      "contribution_bps": 0.008
-    },
-    {
-      "name": "Masco Corp",
-      "ticker": "MAS",
-      "weight_pct": 0.0235,
-      "return_pct": 0.3107,
-      "contribution_bps": 0.007
-    },
-    {
-      "name": "Leidos Holdings Inc",
-      "ticker": "LDOS",
-      "weight_pct": 0.0268,
-      "return_pct": 0.2512,
-      "contribution_bps": 0.007
-    },
-    {
-      "name": "Regency Centers Corp",
-      "ticker": "REG",
-      "weight_pct": 0.0189,
-      "return_pct": 0.3445,
-      "contribution_bps": 0.007
-    },
-    {
-      "name": "News Corp   Class A",
-      "ticker": "NWSA",
-      "weight_pct": 0.0149,
-      "return_pct": 0.4164,
-      "contribution_bps": 0.006
-    },
-    {
-      "name": "Rollins Inc",
-      "ticker": "ROL",
-      "weight_pct": 0.0176,
-      "return_pct": 0.3439,
-      "contribution_bps": 0.006
-    },
-    {
-      "name": "Old Dominion Freight Line",
-      "ticker": "ODFL",
-      "weight_pct": 0.0496,
-      "return_pct": 0.1062,
-      "contribution_bps": 0.005
-    },
-    {
-      "name": "Clorox Company",
-      "ticker": "CLX",
-      "weight_pct": 0.0201,
-      "return_pct": 0.2106,
-      "contribution_bps": 0.004
-    },
-    {
-      "name": "Texas Pacific Land Corp",
-      "ticker": "TPL",
-      "weight_pct": 0.0256,
-      "return_pct": 0.1304,
-      "contribution_bps": 0.003
-    },
-    {
-      "name": "Nisource Inc",
-      "ticker": "NI",
-      "weight_pct": 0.0325,
-      "return_pct": 0.0932,
-      "contribution_bps": 0.003
-    },
-    {
-      "name": "Dexcom Inc",
-      "ticker": "DXCM",
-      "weight_pct": 0.0473,
-      "return_pct": 0.0623,
-      "contribution_bps": 0.003
-    },
-    {
-      "name": "Globe Life Inc",
-      "ticker": "GL",
-      "weight_pct": 0.0169,
-      "return_pct": 0.1496,
-      "contribution_bps": 0.003
-    },
-    {
-      "name": "Allegion Plc",
-      "ticker": "ALLE",
-      "weight_pct": 0.024,
-      "return_pct": 0.0998,
-      "contribution_bps": 0.002
-    },
-    {
-      "name": "Invesco Ltd",
-      "ticker": "IVZ",
-      "weight_pct": 0.0194,
-      "return_pct": 0.0717,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Steris Plc",
-      "ticker": "STE",
-      "weight_pct": 0.0381,
-      "return_pct": 0.0362,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Tyson Foods Inc Cl A",
-      "ticker": "TSN",
-      "weight_pct": 0.0278,
-      "return_pct": 0.0482,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Synchrony Financial",
-      "ticker": "SYF",
-      "weight_pct": 0.0308,
-      "return_pct": 0.0319,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Smurfit Westrock Plc",
-      "ticker": "SW",
-      "weight_pct": 0.0317,
-      "return_pct": 0.0262,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Fedex Freight Holding Co",
-      "ticker": "FDXF",
-      "weight_pct": 0.0227,
-      "return_pct": 0.0332,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Amcor Plc",
-      "ticker": "AMCR",
-      "weight_pct": 0.0295,
-      "return_pct": 0.0246,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Teledyne Technologies Inc",
-      "ticker": "TDY",
-      "weight_pct": 0.0492,
-      "return_pct": 0.0133,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "News Corp   Class B",
-      "ticker": "NWS",
-      "weight_pct": 0.0058,
-      "return_pct": 0.1004,
-      "contribution_bps": 0.001
-    },
-    {
-      "name": "Pentair Plc",
-      "ticker": "PNR",
-      "weight_pct": 0.0164,
-      "return_pct": 0.0305,
-      "contribution_bps": 0.0
-    },
-    {
-      "name": "Packaging Corp Of America",
-      "ticker": "PKG",
-      "weight_pct": 0.0319,
-      "return_pct": 0.0,
-      "contribution_bps": 0.0
-    },
-    {
-      "name": "Fortive Corp",
-      "ticker": "FTV",
-      "weight_pct": 0.0303,
-      "return_pct": 0.0,
-      "contribution_bps": 0.0
-    },
-    {
-      "name": "Fidelity National Info Serv",
-      "ticker": "FIS",
-      "weight_pct": 0.0201,
-      "return_pct": 0.0,
-      "contribution_bps": 0.0
-    },
-    {
-      "name": "Lyondellbasell Indu Cl A",
-      "ticker": "LYB",
-      "weight_pct": 0.0194,
-      "return_pct": -0.0211,
-      "contribution_bps": -0.0
-    },
-    {
-      "name": "Constellation Brands Inc A",
-      "ticker": "STZ",
-      "weight_pct": 0.0313,
-      "return_pct": -0.0226,
-      "contribution_bps": -0.001
-    },
-    {
-      "name": "T Rowe Price Group Inc",
-      "ticker": "TROW",
-      "weight_pct": 0.0315,
-      "return_pct": -0.0319,
-      "contribution_bps": -0.001
-    },
-    {
-      "name": "Align Technology Inc",
-      "ticker": "ALGN",
-      "weight_pct": 0.0152,
-      "return_pct": -0.0962,
-      "contribution_bps": -0.001
-    },
-    {
-      "name": "Davita Inc",
-      "ticker": "DVA",
-      "weight_pct": 0.0086,
-      "return_pct": -0.2475,
-      "contribution_bps": -0.002
-    },
-    {
-      "name": "Avery Dennison Corp",
-      "ticker": "AVY",
-      "weight_pct": 0.0205,
-      "return_pct": -0.1276,
-      "contribution_bps": -0.003
-    },
-    {
-      "name": "Huntington Ingalls Industrie",
-      "ticker": "HII",
-      "weight_pct": 0.0198,
-      "return_pct": -0.1541,
-      "contribution_bps": -0.003
-    },
-    {
-      "name": "Genuine Parts Co",
-      "ticker": "GPC",
-      "weight_pct": 0.0255,
-      "return_pct": -0.1199,
-      "contribution_bps": -0.003
-    },
-    {
-      "name": "Brown Forman Corp Class B",
-      "ticker": "BF.B",
-      "weight_pct": 0.0076,
-      "return_pct": -0.4032,
-      "contribution_bps": -0.003
-    },
-    {
-      "name": "Carvana Co",
-      "ticker": "CVNA",
-      "weight_pct": 0.0925,
-      "return_pct": -0.037,
-      "contribution_bps": -0.003
-    },
-    {
-      "name": "Domino S Pizza Inc",
-      "ticker": "DPZ",
-      "weight_pct": 0.0191,
-      "return_pct": -0.1832,
-      "contribution_bps": -0.004
-    },
-    {
-      "name": "Lennar Corp A",
-      "ticker": "LEN",
-      "weight_pct": 0.0191,
-      "return_pct": -0.1908,
-      "contribution_bps": -0.004
-    },
-    {
-      "name": "Johnson + Johnson",
-      "ticker": "JNJ",
-      "weight_pct": 0.9673,
-      "return_pct": -0.0039,
-      "contribution_bps": -0.004
-    },
-    {
-      "name": "Ulta Beauty Inc",
-      "ticker": "ULTA",
-      "weight_pct": 0.0413,
-      "return_pct": -0.0965,
-      "contribution_bps": -0.004
-    },
-    {
-      "name": "Workday Inc Class A",
-      "ticker": "WDAY",
-      "weight_pct": 0.0512,
-      "return_pct": -0.0786,
-      "contribution_bps": -0.004
-    },
-    {
-      "name": "Iqvia Holdings Inc",
-      "ticker": "IQV",
-      "weight_pct": 0.0708,
-      "return_pct": -0.0662,
-      "contribution_bps": -0.005
-    },
-    {
-      "name": "Dupont De Nemours Inc",
-      "ticker": "DD",
-      "weight_pct": 0.0315,
-      "return_pct": -0.1527,
-      "contribution_bps": -0.005
-    },
-    {
-      "name": "Ptc Inc",
-      "ticker": "PTC",
-      "weight_pct": 0.0337,
-      "return_pct": -0.1577,
-      "contribution_bps": -0.005
-    },
-    {
-      "name": "Edwards Lifesciences Corp",
-      "ticker": "EW",
-      "weight_pct": 0.0961,
-      "return_pct": -0.0567,
-      "contribution_bps": -0.005
-    },
-    {
-      "name": "Pnc Financial Services Group",
-      "ticker": "PNC",
-      "weight_pct": 0.1254,
-      "return_pct": -0.045,
-      "contribution_bps": -0.006
-    },
-    {
-      "name": "Henry Schein Inc",
-      "ticker": "HSIC",
-      "weight_pct": 0.0129,
-      "return_pct": -0.453,
-      "contribution_bps": -0.006
-    },
-    {
-      "name": "Jacobs Solutions Inc",
-      "ticker": "J",
-      "weight_pct": 0.0267,
-      "return_pct": -0.2335,
-      "contribution_bps": -0.006
-    },
-    {
-      "name": "Bxp Inc",
-      "ticker": "BXP",
-      "weight_pct": 0.0159,
-      "return_pct": -0.4286,
-      "contribution_bps": -0.007
-    },
-    {
-      "name": "Garmin Ltd",
-      "ticker": "GRMN",
-      "weight_pct": 0.0729,
-      "return_pct": -0.0935,
-      "contribution_bps": -0.007
-    },
-    {
-      "name": "Hormel Foods Corp",
-      "ticker": "HRL",
-      "weight_pct": 0.0085,
-      "return_pct": -0.8148,
-      "contribution_bps": -0.007
-    },
-    {
-      "name": "Eversource Energy",
-      "ticker": "ES",
-      "weight_pct": 0.041,
-      "return_pct": -0.2033,
-      "contribution_bps": -0.008
-    },
-    {
-      "name": "Metlife Inc",
-      "ticker": "MET",
-      "weight_pct": 0.0754,
-      "return_pct": -0.1216,
-      "contribution_bps": -0.009
-    },
-    {
-      "name": "Deckers Outdoor Corp",
-      "ticker": "DECK",
-      "weight_pct": 0.0161,
-      "return_pct": -0.5814,
-      "contribution_bps": -0.009
-    },
-    {
-      "name": "Equinix Inc",
-      "ticker": "EQIX",
-      "weight_pct": 0.1649,
-      "return_pct": -0.0569,
-      "contribution_bps": -0.009
-    },
-    {
-      "name": "Mondelez International Inc A",
-      "ticker": "MDLZ",
-      "weight_pct": 0.1254,
-      "return_pct": -0.0797,
-      "contribution_bps": -0.01
-    },
-    {
-      "name": "Keycorp",
-      "ticker": "KEY",
-      "weight_pct": 0.0255,
-      "return_pct": -0.4449,
-      "contribution_bps": -0.011
-    },
-    {
-      "name": "Rockwell Automation Inc",
-      "ticker": "ROK",
-      "weight_pct": 0.069,
-      "return_pct": -0.1658,
-      "contribution_bps": -0.011
-    },
-    {
-      "name": "Nvr Inc",
-      "ticker": "NVR",
-      "weight_pct": 0.019,
-      "return_pct": -0.6172,
-      "contribution_bps": -0.012
-    },
-    {
-      "name": "Charles River Laboratories",
-      "ticker": "CRL",
-      "weight_pct": 0.0265,
-      "return_pct": -0.4828,
-      "contribution_bps": -0.013
-    },
-    {
-      "name": "Citizens Financial Group",
-      "ticker": "CFG",
-      "weight_pct": 0.0364,
-      "return_pct": -0.364,
-      "contribution_bps": -0.013
-    },
-    {
-      "name": "Vulcan Materials Co",
-      "ticker": "VMC",
-      "weight_pct": 0.0566,
-      "return_pct": -0.2365,
-      "contribution_bps": -0.013
-    },
-    {
-      "name": "Cognizant Tech Solutions A",
-      "ticker": "CTSH",
-      "weight_pct": 0.0425,
-      "return_pct": -0.3154,
-      "contribution_bps": -0.013
-    },
-    {
-      "name": "First Solar Inc",
-      "ticker": "FSLR",
-      "weight_pct": 0.026,
-      "return_pct": -0.5224,
-      "contribution_bps": -0.014
-    },
-    {
-      "name": "Brown + Brown Inc",
-      "ticker": "BRO",
-      "weight_pct": 0.0328,
-      "return_pct": -0.4258,
-      "contribution_bps": -0.014
-    },
-    {
-      "name": "Cf Industries Holdings Inc",
-      "ticker": "CF",
-      "weight_pct": 0.0256,
-      "return_pct": -0.5681,
-      "contribution_bps": -0.015
-    },
-    {
-      "name": "Cdw Corp/De",
-      "ticker": "CDW",
-      "weight_pct": 0.0361,
-      "return_pct": -0.4078,
-      "contribution_bps": -0.015
-    },
-    {
-      "name": "Dow Inc",
-      "ticker": "DOW",
-      "weight_pct": 0.0297,
-      "return_pct": -0.4979,
-      "contribution_bps": -0.015
-    },
-    {
-      "name": "Nordson Corp",
-      "ticker": "NDSN",
-      "weight_pct": 0.0276,
-      "return_pct": -0.5486,
-      "contribution_bps": -0.015
-    },
-    {
-      "name": "Fifth Third Bancorp",
-      "ticker": "FITB",
-      "weight_pct": 0.0669,
-      "return_pct": -0.2356,
-      "contribution_bps": -0.016
-    },
-    {
-      "name": "Skyworks Solutions Inc",
-      "ticker": "SWKS",
-      "weight_pct": 0.0286,
-      "return_pct": -0.5927,
-      "contribution_bps": -0.017
-    },
-    {
-      "name": "Rocket Cos Inc Class A",
-      "ticker": "RKT",
-      "weight_pct": 0.0244,
-      "return_pct": -0.6966,
-      "contribution_bps": -0.017
-    },
-    {
-      "name": "Idex Corp",
-      "ticker": "IEX",
-      "weight_pct": 0.0269,
-      "return_pct": -0.6418,
-      "contribution_bps": -0.017
-    },
-    {
-      "name": "Akamai Technologies Inc",
-      "ticker": "AKAM",
-      "weight_pct": 0.0272,
-      "return_pct": -0.6368,
-      "contribution_bps": -0.017
-    },
-    {
-      "name": "Mgm Resorts International",
-      "ticker": "MGM",
-      "weight_pct": 0.0092,
-      "return_pct": -1.9318,
-      "contribution_bps": -0.018
-    },
-    {
-      "name": "Ralph Lauren Corp",
-      "ticker": "RL",
-      "weight_pct": 0.0223,
-      "return_pct": -0.8018,
-      "contribution_bps": -0.018
-    },
-    {
-      "name": "Wynn Resorts Ltd",
-      "ticker": "WYNN",
-      "weight_pct": 0.0092,
-      "return_pct": -2.0654,
-      "contribution_bps": -0.019
-    },
-    {
-      "name": "Huntington Bancshares Inc",
-      "ticker": "HBAN",
-      "weight_pct": 0.0424,
-      "return_pct": -0.4498,
-      "contribution_bps": -0.019
-    },
-    {
-      "name": "Labcorp Holdings Inc",
-      "ticker": "LH",
-      "weight_pct": 0.0488,
-      "return_pct": -0.4047,
-      "contribution_bps": -0.02
-    },
-    {
-      "name": "Boeing Co/The",
-      "ticker": "BA",
-      "weight_pct": 0.2017,
-      "return_pct": -0.0993,
-      "contribution_bps": -0.02
-    },
-    {
-      "name": "Tapestry Inc",
-      "ticker": "TPR",
-      "weight_pct": 0.0382,
-      "return_pct": -0.5522,
-      "contribution_bps": -0.021
-    },
-    {
-      "name": "Williams Cos Inc",
-      "ticker": "WMB",
-      "weight_pct": 0.1455,
-      "return_pct": -0.1493,
-      "contribution_bps": -0.022
-    },
-    {
-      "name": "Hilton Worldwide Holdings In",
-      "ticker": "HLT",
-      "weight_pct": 0.1236,
-      "return_pct": -0.1763,
-      "contribution_bps": -0.022
-    },
-    {
-      "name": "Marriott International  Cl A",
-      "ticker": "MAR",
-      "weight_pct": 0.1338,
-      "return_pct": -0.1745,
-      "contribution_bps": -0.023
-    },
-    {
-      "name": "Las Vegas Sands Corp",
-      "ticker": "LVS",
-      "weight_pct": 0.0141,
-      "return_pct": -1.6582,
-      "contribution_bps": -0.023
-    },
-    {
-      "name": "Revvity Inc",
-      "ticker": "RVTY",
-      "weight_pct": 0.028,
-      "return_pct": -0.8586,
-      "contribution_bps": -0.024
-    },
-    {
-      "name": "Honeywell International Inc",
-      "ticker": "HON",
-      "weight_pct": 0.1151,
-      "return_pct": -0.2134,
-      "contribution_bps": -0.025
-    },
-    {
-      "name": "Ecolab Inc",
-      "ticker": "ECL",
-      "weight_pct": 0.121,
-      "return_pct": -0.2044,
-      "contribution_bps": -0.025
-    },
-    {
-      "name": "Albemarle Corp",
-      "ticker": "ALB",
-      "weight_pct": 0.0157,
-      "return_pct": -1.5788,
-      "contribution_bps": -0.025
-    },
-    {
-      "name": "Aptiv Plc",
-      "ticker": "APTV",
-      "weight_pct": 0.0121,
-      "return_pct": -2.075,
-      "contribution_bps": -0.025
-    },
-    {
-      "name": "Church + Dwight Co Inc",
-      "ticker": "CHD",
-      "weight_pct": 0.0413,
-      "return_pct": -0.6253,
-      "contribution_bps": -0.026
-    },
-    {
-      "name": "Centene Corp",
-      "ticker": "CNC",
-      "weight_pct": 0.0501,
-      "return_pct": -0.5456,
-      "contribution_bps": -0.027
-    },
-    {
-      "name": "Erie Indemnity Company Cl A",
-      "ticker": "ERIE",
-      "weight_pct": 0.0103,
-      "return_pct": -2.7051,
-      "contribution_bps": -0.028
-    },
-    {
-      "name": "Transdigm Group Inc",
-      "ticker": "TDG",
-      "weight_pct": 0.1103,
-      "return_pct": -0.2541,
-      "contribution_bps": -0.028
-    },
-    {
-      "name": "Intl Flavors + Fragrances",
-      "ticker": "IFF",
-      "weight_pct": 0.0313,
-      "return_pct": -0.9231,
-      "contribution_bps": -0.029
-    },
-    {
-      "name": "United Rentals Inc",
-      "ticker": "URI",
-      "weight_pct": 0.1083,
-      "return_pct": -0.2682,
-      "contribution_bps": -0.029
-    },
-    {
-      "name": "Newmont Corp",
-      "ticker": "NEM",
-      "weight_pct": 0.1751,
-      "return_pct": -0.1687,
-      "contribution_bps": -0.03
-    },
-    {
-      "name": "3M Co",
-      "ticker": "MMM",
-      "weight_pct": 0.1512,
-      "return_pct": -0.2051,
-      "contribution_bps": -0.031
-    },
-    {
-      "name": "Everpure Inc A",
-      "ticker": "P",
-      "weight_pct": 0.072,
-      "return_pct": -0.4374,
-      "contribution_bps": -0.032
-    },
-    {
-      "name": "Estee Lauder Companies Cl A",
-      "ticker": "EL",
-      "weight_pct": 0.0407,
-      "return_pct": -0.786,
-      "contribution_bps": -0.032
-    },
-    {
-      "name": "Vistra Corp",
-      "ticker": "VST",
-      "weight_pct": 0.075,
-      "return_pct": -0.4567,
-      "contribution_bps": -0.034
-    },
-    {
-      "name": "Dover Corp",
-      "ticker": "DOV",
-      "weight_pct": 0.0415,
-      "return_pct": -0.836,
-      "contribution_bps": -0.035
-    },
-    {
-      "name": "Mettler Toledo International",
-      "ticker": "MTD",
-      "weight_pct": 0.0529,
-      "return_pct": -0.6708,
-      "contribution_bps": -0.036
-    },
-    {
-      "name": "Echostar Corp A",
-      "ticker": "ECHO",
-      "weight_pct": 0.0223,
-      "return_pct": -1.606,
-      "contribution_bps": -0.036
-    },
-    {
-      "name": "Zebra Technologies Corp Cl A",
-      "ticker": "ZBRA",
-      "weight_pct": 0.0243,
-      "return_pct": -1.5693,
-      "contribution_bps": -0.038
-    },
-    {
-      "name": "Ferguson Enterprises Inc",
-      "ticker": "FERG",
-      "weight_pct": 0.073,
-      "return_pct": -0.5233,
-      "contribution_bps": -0.038
-    },
-    {
-      "name": "Airbnb Inc Class A",
-      "ticker": "ABNB",
-      "weight_pct": 0.1242,
-      "return_pct": -0.3078,
-      "contribution_bps": -0.038
-    },
-    {
-      "name": "Insulet Corp",
-      "ticker": "PODD",
-      "weight_pct": 0.0156,
-      "return_pct": -2.5567,
-      "contribution_bps": -0.04
-    },
-    {
-      "name": "Doordash Inc   A",
-      "ticker": "DASH",
-      "weight_pct": 0.1051,
-      "return_pct": -0.3816,
-      "contribution_bps": -0.04
-    },
-    {
-      "name": "Fastenal Co",
-      "ticker": "FAST",
-      "weight_pct": 0.093,
-      "return_pct": -0.447,
-      "contribution_bps": -0.042
-    },
-    {
-      "name": "Nrg Energy Inc",
-      "ticker": "NRG",
-      "weight_pct": 0.0362,
-      "return_pct": -1.1551,
-      "contribution_bps": -0.042
-    },
-    {
-      "name": "Super Micro Computer Inc",
-      "ticker": "SMCI",
-      "weight_pct": 0.024,
-      "return_pct": -1.7769,
-      "contribution_bps": -0.043
-    },
-    {
-      "name": "Capital One Financial Corp",
-      "ticker": "COF",
-      "weight_pct": 0.1619,
-      "return_pct": -0.2876,
-      "contribution_bps": -0.047
-    },
-    {
-      "name": "Constellation Energy",
-      "ticker": "CEG",
-      "weight_pct": 0.145,
-      "return_pct": -0.3277,
-      "contribution_bps": -0.048
-    },
-    {
-      "name": "Palo Alto Networks Inc",
-      "ticker": "PANW",
-      "weight_pct": 0.6378,
-      "return_pct": -0.077,
-      "contribution_bps": -0.049
-    },
-    {
-      "name": "Ingersoll Rand Inc",
-      "ticker": "IR",
-      "weight_pct": 0.0461,
-      "return_pct": -1.0818,
-      "contribution_bps": -0.05
-    },
-    {
-      "name": "Baker Hughes Co",
-      "ticker": "BKR",
-      "weight_pct": 0.0756,
-      "return_pct": -0.6864,
-      "contribution_bps": -0.052
-    },
-    {
-      "name": "Resmed Inc",
-      "ticker": "RMD",
-      "weight_pct": 0.0536,
-      "return_pct": -1.0197,
-      "contribution_bps": -0.055
-    },
-    {
-      "name": "Ares Management Corp   A",
-      "ticker": "ARES",
-      "weight_pct": 0.0466,
-      "return_pct": -1.1764,
-      "contribution_bps": -0.055
-    },
-    {
-      "name": "Citigroup Inc",
-      "ticker": "C",
-      "weight_pct": 0.2892,
-      "return_pct": -0.1988,
-      "contribution_bps": -0.058
-    },
-    {
-      "name": "Southwest Airlines Co",
-      "ticker": "LUV",
-      "weight_pct": 0.0327,
-      "return_pct": -1.7773,
-      "contribution_bps": -0.058
-    },
-    {
-      "name": "Incyte Corp",
-      "ticker": "INCY",
-      "weight_pct": 0.0313,
-      "return_pct": -1.8923,
-      "contribution_bps": -0.059
-    },
-    {
-      "name": "Norwegian Cruise Line Holdin",
-      "ticker": "NCLH",
-      "weight_pct": 0.0141,
-      "return_pct": -4.3659,
-      "contribution_bps": -0.062
-    },
-    {
-      "name": "Emerson Electric Co",
-      "ticker": "EMR",
-      "weight_pct": 0.1409,
-      "return_pct": -0.4367,
-      "contribution_bps": -0.062
-    },
-    {
-      "name": "Costar Group Inc",
-      "ticker": "CSGP",
-      "weight_pct": 0.021,
-      "return_pct": -2.958,
-      "contribution_bps": -0.062
-    },
-    {
-      "name": "Apollo Global Management Inc",
-      "ticker": "APO",
-      "weight_pct": 0.0866,
-      "return_pct": -0.724,
-      "contribution_bps": -0.063
-    },
-    {
-      "name": "Generac Holdings Inc",
-      "ticker": "GNRC",
-      "weight_pct": 0.0211,
-      "return_pct": -3.0206,
-      "contribution_bps": -0.064
-    },
-    {
-      "name": "Hubbell Inc",
-      "ticker": "HUBB",
-      "weight_pct": 0.0369,
-      "return_pct": -1.7723,
-      "contribution_bps": -0.065
-    },
-    {
-      "name": "Te Connectivity Plc",
-      "ticker": "TEL",
-      "weight_pct": 0.0987,
-      "return_pct": -0.6837,
-      "contribution_bps": -0.067
-    },
-    {
-      "name": "Ww Grainger Inc",
-      "ticker": "GWW",
-      "weight_pct": 0.0967,
-      "return_pct": -0.7001,
-      "contribution_bps": -0.068
-    },
-    {
-      "name": "Johnson Controls Internation",
-      "ticker": "JCI",
-      "weight_pct": 0.1342,
-      "return_pct": -0.5086,
-      "contribution_bps": -0.068
-    },
-    {
-      "name": "Interactive Brokers Gro Cl A",
-      "ticker": "IBKR",
-      "weight_pct": 0.0594,
-      "return_pct": -1.2405,
-      "contribution_bps": -0.074
-    },
-    {
-      "name": "Digital Realty Trust Inc",
-      "ticker": "DLR",
-      "weight_pct": 0.0979,
-      "return_pct": -0.7598,
-      "contribution_bps": -0.074
-    },
-    {
-      "name": "United Airlines Holdings Inc",
-      "ticker": "UAL",
-      "weight_pct": 0.0548,
-      "return_pct": -1.4083,
-      "contribution_bps": -0.077
-    },
-    {
-      "name": "F5 Inc",
-      "ticker": "FFIV",
-      "weight_pct": 0.0405,
-      "return_pct": -1.9072,
-      "contribution_bps": -0.077
-    },
-    {
-      "name": "Twilio Inc   A",
-      "ticker": "TWLO",
-      "weight_pct": 0.0436,
-      "return_pct": -1.7944,
-      "contribution_bps": -0.078
-    },
-    {
-      "name": "Parker Hannifin Corp",
-      "ticker": "PH",
-      "weight_pct": 0.1886,
-      "return_pct": -0.4186,
-      "contribution_bps": -0.079
-    },
-    {
-      "name": "Crh Plc",
-      "ticker": "CRH",
-      "weight_pct": 0.0913,
-      "return_pct": -0.8724,
-      "contribution_bps": -0.08
-    },
-    {
-      "name": "Waters Corp",
-      "ticker": "WAT",
-      "weight_pct": 0.0756,
-      "return_pct": -1.1088,
-      "contribution_bps": -0.084
+      "weight_pct": 0.1299,
+      "return_pct": -1.0393,
+      "contribution_bps": -0.135
     },
     {
       "name": "Salesforce Inc",
       "ticker": "CRM",
       "weight_pct": 0.2019,
-      "return_pct": -0.4248,
-      "contribution_bps": -0.086
+      "return_pct": -0.5753,
+      "contribution_bps": -0.116
     },
     {
-      "name": "Ross Stores Inc",
-      "ticker": "ROST",
-      "weight_pct": 0.099,
-      "return_pct": -0.8762,
-      "contribution_bps": -0.087
-    },
-    {
-      "name": "Emcor Group Inc",
-      "ticker": "EME",
-      "weight_pct": 0.0477,
-      "return_pct": -1.8572,
-      "contribution_bps": -0.089
-    },
-    {
-      "name": "Honeywell Aerospace Inc",
-      "ticker": "HONA",
-      "weight_pct": 0.0859,
-      "return_pct": -1.061,
-      "contribution_bps": -0.091
-    },
-    {
-      "name": "Intl Business Machines Corp",
-      "ticker": "IBM",
-      "weight_pct": 0.4201,
-      "return_pct": -0.2416,
-      "contribution_bps": -0.101
-    },
-    {
-      "name": "Danaher Corp",
-      "ticker": "DHR",
-      "weight_pct": 0.2353,
-      "return_pct": -0.4486,
-      "contribution_bps": -0.106
-    },
-    {
-      "name": "Carnival Corp Ltd",
-      "ticker": "CCL",
-      "weight_pct": 0.0614,
-      "return_pct": -1.7691,
+      "name": "Expedia Group Inc",
+      "ticker": "EXPE",
+      "weight_pct": 0.0429,
+      "return_pct": -2.5463,
       "contribution_bps": -0.109
     },
     {
-      "name": "Agilent Technologies Inc",
-      "ticker": "A",
-      "weight_pct": 0.0831,
-      "return_pct": -1.3807,
-      "contribution_bps": -0.115
-    },
-    {
-      "name": "Williams Sonoma Inc",
-      "ticker": "WSM",
-      "weight_pct": 0.0339,
-      "return_pct": -3.4245,
-      "contribution_bps": -0.116
-    },
-    {
-      "name": "Trane Technologies Plc",
-      "ticker": "TT",
-      "weight_pct": 0.1368,
-      "return_pct": -0.849,
-      "contribution_bps": -0.116
-    },
-    {
-      "name": "Cheniere Energy Inc",
-      "ticker": "LNG",
-      "weight_pct": 0.1017,
-      "return_pct": -1.218,
-      "contribution_bps": -0.124
-    },
-    {
-      "name": "Illumina Inc",
-      "ticker": "ILMN",
-      "weight_pct": 0.0567,
-      "return_pct": -2.2496,
-      "contribution_bps": -0.128
-    },
-    {
-      "name": "Kkr + Co Inc",
-      "ticker": "KKR",
-      "weight_pct": 0.1017,
-      "return_pct": -1.2583,
-      "contribution_bps": -0.128
-    },
-    {
-      "name": "Quanta Services Inc",
-      "ticker": "PWR",
-      "weight_pct": 0.1577,
-      "return_pct": -0.8134,
-      "contribution_bps": -0.128
-    },
-    {
-      "name": "Vylor Inc",
-      "ticker": "VYLR",
-      "weight_pct": 0.0717,
-      "return_pct": -1.8041,
-      "contribution_bps": -0.129
-    },
-    {
-      "name": "Kimberly Clark Corp",
-      "ticker": "KMB",
-      "weight_pct": 0.0993,
-      "return_pct": -1.3549,
-      "contribution_bps": -0.135
-    },
-    {
-      "name": "Ametek Inc",
-      "ticker": "AME",
-      "weight_pct": 0.0875,
-      "return_pct": -1.7226,
-      "contribution_bps": -0.151
-    },
-    {
-      "name": "Blackstone Inc",
-      "ticker": "BX",
-      "weight_pct": 0.1371,
-      "return_pct": -1.1677,
-      "contribution_bps": -0.16
-    },
-    {
-      "name": "Howmet Aerospace Inc",
-      "ticker": "HWM",
-      "weight_pct": 0.1551,
-      "return_pct": -1.0628,
-      "contribution_bps": -0.165
-    },
-    {
-      "name": "Freeport Mcmoran Inc",
-      "ticker": "FCX",
-      "weight_pct": 0.1167,
-      "return_pct": -1.4166,
-      "contribution_bps": -0.165
-    },
-    {
-      "name": "Qnity Electronics Inc",
-      "ticker": "Q",
-      "weight_pct": 0.0379,
-      "return_pct": -4.4978,
-      "contribution_bps": -0.171
-    },
-    {
-      "name": "Bloom Energy Corp  A",
-      "ticker": "BE",
-      "weight_pct": 0.0984,
-      "return_pct": -1.7606,
-      "contribution_bps": -0.173
-    },
-    {
-      "name": "Flex Ltd",
-      "ticker": "FLEX",
-      "weight_pct": 0.051,
-      "return_pct": -3.4053,
-      "contribution_bps": -0.174
+      "name": "Marathon Petroleum Corp",
+      "ticker": "MPC",
+      "weight_pct": 0.1586,
+      "return_pct": -0.6835,
+      "contribution_bps": -0.108
     },
     {
       "name": "Axon Enterprise Inc",
       "ticker": "AXON",
-      "weight_pct": 0.0572,
-      "return_pct": -3.0891,
-      "contribution_bps": -0.177
-    },
+      "weight_pct": 0.0557,
+      "return_pct": -1.8658,
+      "contribution_bps": -0.104
+    }
+  ],
+  "constituents": [
     {
-      "name": "On Semiconductor",
-      "ticker": "ON",
-      "weight_pct": 0.0437,
-      "return_pct": -4.2353,
-      "contribution_bps": -0.185
-    },
-    {
-      "name": "Thermo Fisher Scientific Inc",
-      "ticker": "TMO",
-      "weight_pct": 0.4222,
-      "return_pct": -0.4878,
-      "contribution_bps": -0.206
-    },
-    {
-      "name": "Morgan Stanley",
-      "ticker": "MS",
-      "weight_pct": 0.3159,
-      "return_pct": -0.6591,
-      "contribution_bps": -0.208
-    },
-    {
-      "name": "Jabil Inc",
-      "ticker": "JBL",
-      "weight_pct": 0.0507,
-      "return_pct": -4.1482,
-      "contribution_bps": -0.21
-    },
-    {
-      "name": "General Electric",
-      "ticker": "GE",
-      "weight_pct": 0.5699,
-      "return_pct": -0.3751,
-      "contribution_bps": -0.214
-    },
-    {
-      "name": "Alphabet Inc Cl A",
-      "ticker": "GOOGL",
-      "weight_pct": 2.6981,
-      "return_pct": -0.0827,
-      "contribution_bps": -0.223
-    },
-    {
-      "name": "Sharkninja Inc",
-      "ticker": "SN",
-      "weight_pct": 0.0333,
-      "return_pct": -6.9466,
-      "contribution_bps": -0.231
-    },
-    {
-      "name": "Comfort Systems Usa Inc",
-      "ticker": "FIX",
-      "weight_pct": 0.0671,
-      "return_pct": -3.6389,
-      "contribution_bps": -0.244
-    },
-    {
-      "name": "Vertex Pharmaceuticals Inc",
-      "ticker": "VRTX",
-      "weight_pct": 0.2099,
-      "return_pct": -1.2783,
-      "contribution_bps": -0.268
-    },
-    {
-      "name": "Amgen Inc",
-      "ticker": "AMGN",
-      "weight_pct": 0.4016,
-      "return_pct": -0.6743,
-      "contribution_bps": -0.271
-    },
-    {
-      "name": "General Motors Co",
-      "ticker": "GM",
-      "weight_pct": 0.1218,
-      "return_pct": -2.3296,
-      "contribution_bps": -0.284
-    },
-    {
-      "name": "Nxp Semiconductors Nv",
-      "ticker": "NXPI",
-      "weight_pct": 0.1085,
-      "return_pct": -2.684,
-      "contribution_bps": -0.291
-    },
-    {
-      "name": "Dell Technologies  C",
-      "ticker": "DELL",
-      "weight_pct": 0.1648,
-      "return_pct": -1.9568,
-      "contribution_bps": -0.322
-    },
-    {
-      "name": "Humana Inc",
-      "ticker": "HUM",
-      "weight_pct": 0.0834,
-      "return_pct": -3.8667,
-      "contribution_bps": -0.323
-    },
-    {
-      "name": "Royal Caribbean Cruises Ltd",
-      "ticker": "RCL",
-      "weight_pct": 0.125,
-      "return_pct": -2.9235,
-      "contribution_bps": -0.365
-    },
-    {
-      "name": "Bank Of America Corp",
-      "ticker": "BAC",
-      "weight_pct": 0.4753,
-      "return_pct": -0.7889,
-      "contribution_bps": -0.375
-    },
-    {
-      "name": "Keysight Technologies In",
-      "ticker": "KEYS",
-      "weight_pct": 0.0886,
-      "return_pct": -4.2688,
-      "contribution_bps": -0.378
-    },
-    {
-      "name": "Datadog Inc   Class A",
-      "ticker": "DDOG",
-      "weight_pct": 0.1087,
-      "return_pct": -3.767,
-      "contribution_bps": -0.41
-    },
-    {
-      "name": "Goldman Sachs Group Inc",
-      "ticker": "GS",
-      "weight_pct": 0.3739,
-      "return_pct": -1.1234,
-      "contribution_bps": -0.42
-    },
-    {
-      "name": "Crowdstrike Holdings Inc   A",
-      "ticker": "CRWD",
-      "weight_pct": 0.4151,
-      "return_pct": -1.0386,
-      "contribution_bps": -0.431
-    },
-    {
-      "name": "Eaton Corp Plc",
-      "ticker": "ETN",
-      "weight_pct": 0.2068,
-      "return_pct": -2.2549,
-      "contribution_bps": -0.466
-    },
-    {
-      "name": "Corning Inc",
-      "ticker": "GLW",
-      "weight_pct": 0.1386,
-      "return_pct": -3.3776,
-      "contribution_bps": -0.468
-    },
-    {
-      "name": "Palantir Technologies Inc A",
-      "ticker": "PLTR",
-      "weight_pct": 0.7542,
-      "return_pct": -0.6231,
-      "contribution_bps": -0.47
-    },
-    {
-      "name": "Ciena Corp",
-      "ticker": "CIEN",
-      "weight_pct": 0.0656,
-      "return_pct": -7.358,
-      "contribution_bps": -0.483
-    },
-    {
-      "name": "Teradyne Inc",
-      "ticker": "TER",
-      "weight_pct": 0.0602,
-      "return_pct": -8.346,
-      "contribution_bps": -0.503
-    },
-    {
-      "name": "Caterpillar Inc",
-      "ticker": "CAT",
-      "weight_pct": 0.4202,
-      "return_pct": -1.2245,
-      "contribution_bps": -0.515
-    },
-    {
-      "name": "Cisco Systems Inc",
-      "ticker": "CSCO",
-      "weight_pct": 0.8176,
-      "return_pct": -0.6692,
-      "contribution_bps": -0.547
-    },
-    {
-      "name": "Qualcomm Inc",
-      "ticker": "QCOM",
-      "weight_pct": 0.2791,
-      "return_pct": -2.0345,
-      "contribution_bps": -0.568
-    },
-    {
-      "name": "Unitedhealth Group Inc",
-      "ticker": "UNH",
-      "weight_pct": 0.4935,
-      "return_pct": -1.3248,
-      "contribution_bps": -0.654
-    },
-    {
-      "name": "Amphenol Corp Cl A",
-      "ticker": "APH",
-      "weight_pct": 0.3089,
-      "return_pct": -2.1588,
-      "contribution_bps": -0.667
-    },
-    {
-      "name": "Arista Networks Inc",
-      "ticker": "ANET",
-      "weight_pct": 0.382,
-      "return_pct": -1.8945,
-      "contribution_bps": -0.724
-    },
-    {
-      "name": "Lumentum Holdings Inc",
-      "ticker": "LITE",
-      "weight_pct": 0.0986,
-      "return_pct": -8.1173,
-      "contribution_bps": -0.801
-    },
-    {
-      "name": "Vertiv Holdings Co A",
-      "ticker": "VRT",
-      "weight_pct": 0.1186,
-      "return_pct": -6.8536,
-      "contribution_bps": -0.813
-    },
-    {
-      "name": "Seagate Technology Holdings",
-      "ticker": "STX",
-      "weight_pct": 0.2215,
-      "return_pct": -3.716,
-      "contribution_bps": -0.823
-    },
-    {
-      "name": "Monolithic Power Systems Inc",
-      "ticker": "MPWR",
-      "weight_pct": 0.118,
-      "return_pct": -7.4569,
-      "contribution_bps": -0.88
-    },
-    {
-      "name": "Western Digital Corp",
-      "ticker": "WDC",
-      "weight_pct": 0.2166,
-      "return_pct": -4.0797,
-      "contribution_bps": -0.884
-    },
-    {
-      "name": "Analog Devices Inc",
-      "ticker": "ADI",
-      "weight_pct": 0.2818,
-      "return_pct": -3.1584,
-      "contribution_bps": -0.89
-    },
-    {
-      "name": "Oracle Corp",
-      "ticker": "ORCL",
-      "weight_pct": 0.3753,
-      "return_pct": -2.4136,
-      "contribution_bps": -0.906
-    },
-    {
-      "name": "Ge Vernova Inc",
-      "ticker": "GEV",
-      "weight_pct": 0.3437,
-      "return_pct": -2.7938,
-      "contribution_bps": -0.96
-    },
-    {
-      "name": "Sandisk Corp",
-      "ticker": "SNDK",
-      "weight_pct": 0.1651,
-      "return_pct": -5.9989,
-      "contribution_bps": -0.991
-    },
-    {
-      "name": "Texas Instruments Inc",
-      "ticker": "TXN",
-      "weight_pct": 0.4314,
-      "return_pct": -2.3978,
-      "contribution_bps": -1.034
-    },
-    {
-      "name": "Apple Inc",
-      "ticker": "AAPL",
-      "weight_pct": 7.8493,
-      "return_pct": -0.1374,
-      "contribution_bps": -1.079
-    },
-    {
-      "name": "Coherent Corp",
-      "ticker": "COHR",
-      "weight_pct": 0.0885,
-      "return_pct": -12.6204,
-      "contribution_bps": -1.117
-    },
-    {
-      "name": "Synopsys Inc",
-      "ticker": "SNPS",
-      "weight_pct": 0.1429,
-      "return_pct": -10.6799,
-      "contribution_bps": -1.527
-    },
-    {
-      "name": "Kla Corp",
-      "ticker": "KLAC",
-      "weight_pct": 0.3026,
-      "return_pct": -5.876,
-      "contribution_bps": -1.778
-    },
-    {
-      "name": "Intel Corp",
-      "ticker": "INTC",
-      "weight_pct": 0.4671,
-      "return_pct": -3.9358,
-      "contribution_bps": -1.838
-    },
-    {
-      "name": "Marvell Technology Inc",
-      "ticker": "MRVL",
-      "weight_pct": 0.2425,
-      "return_pct": -7.6444,
-      "contribution_bps": -1.854
-    },
-    {
-      "name": "Cadence Design Sys Inc",
-      "ticker": "CDNS",
-      "weight_pct": 0.1397,
-      "return_pct": -13.8643,
-      "contribution_bps": -1.937
-    },
-    {
-      "name": "Lam Research Corp",
-      "ticker": "LRCX",
-      "weight_pct": 0.3771,
-      "return_pct": -5.7814,
-      "contribution_bps": -2.18
-    },
-    {
-      "name": "Applied Materials Inc",
-      "ticker": "AMAT",
-      "weight_pct": 0.3982,
-      "return_pct": -5.6019,
-      "contribution_bps": -2.231
-    },
-    {
-      "name": "Micron Technology Inc",
-      "ticker": "MU",
-      "weight_pct": 1.4295,
-      "return_pct": -3.26,
-      "contribution_bps": -4.66
-    },
-    {
-      "name": "Advanced Micro Devices",
-      "ticker": "AMD",
-      "weight_pct": 1.3079,
-      "return_pct": -5.8027,
-      "contribution_bps": -7.589
+      "name": "Nvidia Corp",
+      "ticker": "NVDA",
+      "weight_pct": 5.1575,
+      "return_pct": 4.3578,
+      "contribution_bps": 22.475
     },
     {
       "name": "Broadcom Inc",
       "ticker": "AVGO",
-      "weight_pct": 3.014,
-      "return_pct": -2.7139,
-      "contribution_bps": -8.18
+      "weight_pct": 2.9447,
+      "return_pct": 2.7536,
+      "contribution_bps": 8.109
     },
     {
-      "name": "Nvidia Corp",
-      "ticker": "NVDA",
-      "weight_pct": 5.3833,
-      "return_pct": -4.6027,
-      "contribution_bps": -24.778
+      "name": "Advanced Micro Devices",
+      "ticker": "AMD",
+      "weight_pct": 1.2373,
+      "return_pct": 2.5187,
+      "contribution_bps": 3.116
+    },
+    {
+      "name": "Apple Inc",
+      "ticker": "AAPL",
+      "weight_pct": 7.872,
+      "return_pct": 0.2606,
+      "contribution_bps": 2.051
+    },
+    {
+      "name": "Microsoft Corp",
+      "ticker": "MSFT",
+      "weight_pct": 5.4052,
+      "return_pct": 0.2833,
+      "contribution_bps": 1.531
+    },
+    {
+      "name": "General Electric",
+      "ticker": "GE",
+      "weight_pct": 0.5702,
+      "return_pct": 2.3454,
+      "contribution_bps": 1.337
+    },
+    {
+      "name": "Netflix Inc",
+      "ticker": "NFLX",
+      "weight_pct": 0.4116,
+      "return_pct": 2.4525,
+      "contribution_bps": 1.009
+    },
+    {
+      "name": "Eli Lilly + Co",
+      "ticker": "LLY",
+      "weight_pct": 1.6763,
+      "return_pct": 0.5682,
+      "contribution_bps": 0.952
+    },
+    {
+      "name": "Arista Networks Inc",
+      "ticker": "ANET",
+      "weight_pct": 0.3764,
+      "return_pct": 2.4437,
+      "contribution_bps": 0.92
+    },
+    {
+      "name": "Intel Corp",
+      "ticker": "INTC",
+      "weight_pct": 0.4506,
+      "return_pct": 1.987,
+      "contribution_bps": 0.895
+    },
+    {
+      "name": "Caterpillar Inc",
+      "ticker": "CAT",
+      "weight_pct": 0.4168,
+      "return_pct": 2.1034,
+      "contribution_bps": 0.877
+    },
+    {
+      "name": "Tesla Inc",
+      "ticker": "TSLA",
+      "weight_pct": 1.7546,
+      "return_pct": 0.4743,
+      "contribution_bps": 0.832
+    },
+    {
+      "name": "Walt Disney Co/The",
+      "ticker": "DIS",
+      "weight_pct": 0.3619,
+      "return_pct": 2.1112,
+      "contribution_bps": 0.764
+    },
+    {
+      "name": "Palantir Technologies Inc A",
+      "ticker": "PLTR",
+      "weight_pct": 0.7527,
+      "return_pct": 1.0109,
+      "contribution_bps": 0.761
+    },
+    {
+      "name": "Abbvie Inc",
+      "ticker": "ABBV",
+      "weight_pct": 0.8079,
+      "return_pct": 0.8918,
+      "contribution_bps": 0.72
+    },
+    {
+      "name": "Johnson + Johnson",
+      "ticker": "JNJ",
+      "weight_pct": 0.9714,
+      "return_pct": 0.6878,
+      "contribution_bps": 0.668
+    },
+    {
+      "name": "Merck + Co. Inc.",
+      "ticker": "MRK",
+      "weight_pct": 0.5325,
+      "return_pct": 1.2409,
+      "contribution_bps": 0.661
+    },
+    {
+      "name": "Western Digital Corp",
+      "ticker": "WDC",
+      "weight_pct": 0.2087,
+      "return_pct": 3.1636,
+      "contribution_bps": 0.66
+    },
+    {
+      "name": "Ge Vernova Inc",
+      "ticker": "GEV",
+      "weight_pct": 0.3355,
+      "return_pct": 1.9482,
+      "contribution_bps": 0.654
+    },
+    {
+      "name": "Amazon.Com Inc",
+      "ticker": "AMZN",
+      "weight_pct": 4.2579,
+      "return_pct": 0.1503,
+      "contribution_bps": 0.64
+    },
+    {
+      "name": "Jpmorgan Chase + Co",
+      "ticker": "JPM",
+      "weight_pct": 1.2952,
+      "return_pct": 0.4845,
+      "contribution_bps": 0.628
+    },
+    {
+      "name": "Seagate Technology Holdings",
+      "ticker": "STX",
+      "weight_pct": 0.2144,
+      "return_pct": 2.9137,
+      "contribution_bps": 0.625
+    },
+    {
+      "name": "Amgen Inc",
+      "ticker": "AMGN",
+      "weight_pct": 0.4006,
+      "return_pct": 1.4819,
+      "contribution_bps": 0.594
+    },
+    {
+      "name": "Crowdstrike Holdings Inc   A",
+      "ticker": "CRWD",
+      "weight_pct": 0.4125,
+      "return_pct": 1.4243,
+      "contribution_bps": 0.588
+    },
+    {
+      "name": "Dell Technologies  C",
+      "ticker": "DELL",
+      "weight_pct": 0.1623,
+      "return_pct": 3.4555,
+      "contribution_bps": 0.561
+    },
+    {
+      "name": "Visa Inc Class A Shares",
+      "ticker": "V",
+      "weight_pct": 1.2,
+      "return_pct": 0.465,
+      "contribution_bps": 0.558
+    },
+    {
+      "name": "Rtx Corp",
+      "ticker": "RTX",
+      "weight_pct": 0.4427,
+      "return_pct": 1.2328,
+      "contribution_bps": 0.546
+    },
+    {
+      "name": "Wells Fargo + Co",
+      "ticker": "WFC",
+      "weight_pct": 0.3728,
+      "return_pct": 1.4176,
+      "contribution_bps": 0.528
+    },
+    {
+      "name": "Bloom Energy Corp  A",
+      "ticker": "BE",
+      "weight_pct": 0.0971,
+      "return_pct": 5.0722,
+      "contribution_bps": 0.492
+    },
+    {
+      "name": "Welltower Inc",
+      "ticker": "WELL",
+      "weight_pct": 0.3009,
+      "return_pct": 1.6084,
+      "contribution_bps": 0.484
+    },
+    {
+      "name": "Palo Alto Networks Inc",
+      "ticker": "PANW",
+      "weight_pct": 0.6401,
+      "return_pct": 0.7547,
+      "contribution_bps": 0.483
+    },
+    {
+      "name": "Analog Devices Inc",
+      "ticker": "ADI",
+      "weight_pct": 0.2741,
+      "return_pct": 1.691,
+      "contribution_bps": 0.463
+    },
+    {
+      "name": "Kla Corp",
+      "ticker": "KLAC",
+      "weight_pct": 0.286,
+      "return_pct": 1.5679,
+      "contribution_bps": 0.448
+    },
+    {
+      "name": "Mastercard Inc   A",
+      "ticker": "MA",
+      "weight_pct": 0.8544,
+      "return_pct": 0.521,
+      "contribution_bps": 0.445
+    },
+    {
+      "name": "Procter + Gamble Co/The",
+      "ticker": "PG",
+      "weight_pct": 0.6394,
+      "return_pct": 0.6841,
+      "contribution_bps": 0.437
+    },
+    {
+      "name": "Marvell Technology Inc",
+      "ticker": "MRVL",
+      "weight_pct": 0.2249,
+      "return_pct": 1.8882,
+      "contribution_bps": 0.425
+    },
+    {
+      "name": "Coherent Corp",
+      "ticker": "COHR",
+      "weight_pct": 0.0777,
+      "return_pct": 5.2689,
+      "contribution_bps": 0.409
+    },
+    {
+      "name": "Qualcomm Inc",
+      "ticker": "QCOM",
+      "weight_pct": 0.2746,
+      "return_pct": 1.4834,
+      "contribution_bps": 0.407
+    },
+    {
+      "name": "Eaton Corp Plc",
+      "ticker": "ETN",
+      "weight_pct": 0.203,
+      "return_pct": 1.9579,
+      "contribution_bps": 0.397
+    },
+    {
+      "name": "Union Pacific Corp",
+      "ticker": "UNP",
+      "weight_pct": 0.2684,
+      "return_pct": 1.4467,
+      "contribution_bps": 0.388
+    },
+    {
+      "name": "Berkshire Hathaway Inc Cl B",
+      "ticker": "BRK.B",
+      "weight_pct": 1.7125,
+      "return_pct": 0.214,
+      "contribution_bps": 0.366
+    },
+    {
+      "name": "Bank Of America Corp",
+      "ticker": "BAC",
+      "weight_pct": 0.4736,
+      "return_pct": 0.7737,
+      "contribution_bps": 0.366
+    },
+    {
+      "name": "Philip Morris International",
+      "ticker": "PM",
+      "weight_pct": 0.4471,
+      "return_pct": 0.7728,
+      "contribution_bps": 0.346
+    },
+    {
+      "name": "Exxonmobil Holdings Corp",
+      "ticker": "XOM",
+      "weight_pct": 1.0266,
+      "return_pct": 0.3214,
+      "contribution_bps": 0.33
+    },
+    {
+      "name": "Vertiv Holdings Co A",
+      "ticker": "VRT",
+      "weight_pct": 0.111,
+      "return_pct": 2.8947,
+      "contribution_bps": 0.321
+    },
+    {
+      "name": "Amphenol Corp Cl A",
+      "ticker": "APH",
+      "weight_pct": 0.3035,
+      "return_pct": 1.0452,
+      "contribution_bps": 0.317
+    },
+    {
+      "name": "Unitedhealth Group Inc",
+      "ticker": "UNH",
+      "weight_pct": 0.489,
+      "return_pct": 0.6393,
+      "contribution_bps": 0.313
+    },
+    {
+      "name": "Hewlett Packard Enterprise",
+      "ticker": "HPE",
+      "weight_pct": 0.1022,
+      "return_pct": 2.926,
+      "contribution_bps": 0.299
+    },
+    {
+      "name": "Verizon Communications Inc",
+      "ticker": "VZ",
+      "weight_pct": 0.3314,
+      "return_pct": 0.8927,
+      "contribution_bps": 0.296
+    },
+    {
+      "name": "Cisco Systems Inc",
+      "ticker": "CSCO",
+      "weight_pct": 0.8156,
+      "return_pct": 0.3598,
+      "contribution_bps": 0.293
+    },
+    {
+      "name": "Deere + Co",
+      "ticker": "DE",
+      "weight_pct": 0.2509,
+      "return_pct": 1.1589,
+      "contribution_bps": 0.291
+    },
+    {
+      "name": "Walmart Inc",
+      "ticker": "WMT",
+      "weight_pct": 0.8663,
+      "return_pct": 0.3335,
+      "contribution_bps": 0.289
+    },
+    {
+      "name": "Prologis Inc",
+      "ticker": "PLD",
+      "weight_pct": 0.1957,
+      "return_pct": 1.456,
+      "contribution_bps": 0.285
+    },
+    {
+      "name": "Citigroup Inc",
+      "ticker": "C",
+      "weight_pct": 0.2899,
+      "return_pct": 0.9508,
+      "contribution_bps": 0.276
+    },
+    {
+      "name": "Applied Materials Inc",
+      "ticker": "AMAT",
+      "weight_pct": 0.3775,
+      "return_pct": 0.7234,
+      "contribution_bps": 0.273
+    },
+    {
+      "name": "United Rentals Inc",
+      "ticker": "URI",
+      "weight_pct": 0.1085,
+      "return_pct": 2.4586,
+      "contribution_bps": 0.267
+    },
+    {
+      "name": "Texas Instruments Inc",
+      "ticker": "TXN",
+      "weight_pct": 0.4228,
+      "return_pct": 0.6304,
+      "contribution_bps": 0.267
+    },
+    {
+      "name": "Corning Inc",
+      "ticker": "GLW",
+      "weight_pct": 0.1345,
+      "return_pct": 1.9721,
+      "contribution_bps": 0.265
+    },
+    {
+      "name": "Fortinet Inc",
+      "ticker": "FTNT",
+      "weight_pct": 0.1923,
+      "return_pct": 1.3623,
+      "contribution_bps": 0.262
+    },
+    {
+      "name": "Blackrock Inc",
+      "ticker": "BLK",
+      "weight_pct": 0.2548,
+      "return_pct": 0.9968,
+      "contribution_bps": 0.254
+    },
+    {
+      "name": "Tjx Companies Inc",
+      "ticker": "TJX",
+      "weight_pct": 0.2399,
+      "return_pct": 1.0399,
+      "contribution_bps": 0.249
+    },
+    {
+      "name": "At+T Inc",
+      "ticker": "T",
+      "weight_pct": 0.2559,
+      "return_pct": 0.9603,
+      "contribution_bps": 0.246
+    },
+    {
+      "name": "Parker Hannifin Corp",
+      "ticker": "PH",
+      "weight_pct": 0.1886,
+      "return_pct": 1.2908,
+      "contribution_bps": 0.243
+    },
+    {
+      "name": "Monolithic Power Systems Inc",
+      "ticker": "MPWR",
+      "weight_pct": 0.1097,
+      "return_pct": 2.2112,
+      "contribution_bps": 0.243
+    },
+    {
+      "name": "Lam Research Corp",
+      "ticker": "LRCX",
+      "weight_pct": 0.3568,
+      "return_pct": 0.6664,
+      "contribution_bps": 0.238
+    },
+    {
+      "name": "Intuitive Surgical Inc",
+      "ticker": "ISRG",
+      "weight_pct": 0.2373,
+      "return_pct": 0.9914,
+      "contribution_bps": 0.235
+    },
+    {
+      "name": "Howmet Aerospace Inc",
+      "ticker": "HWM",
+      "weight_pct": 0.1541,
+      "return_pct": 1.5253,
+      "contribution_bps": 0.235
+    },
+    {
+      "name": "Humana Inc",
+      "ticker": "HUM",
+      "weight_pct": 0.0804,
+      "return_pct": 2.8044,
+      "contribution_bps": 0.225
+    },
+    {
+      "name": "Emerson Electric Co",
+      "ticker": "EMR",
+      "weight_pct": 0.1409,
+      "return_pct": 1.5504,
+      "contribution_bps": 0.218
+    },
+    {
+      "name": "Abbott Laboratories",
+      "ticker": "ABT",
+      "weight_pct": 0.2909,
+      "return_pct": 0.7454,
+      "contribution_bps": 0.217
+    },
+    {
+      "name": "Newmont Corp",
+      "ticker": "NEM",
+      "weight_pct": 0.1756,
+      "return_pct": 1.2112,
+      "contribution_bps": 0.213
+    },
+    {
+      "name": "Marsh + Mclennan Cos",
+      "ticker": "MRSH",
+      "weight_pct": 0.1577,
+      "return_pct": 1.2626,
+      "contribution_bps": 0.199
+    },
+    {
+      "name": "Norfolk Southern Corp",
+      "ticker": "NSC",
+      "weight_pct": 0.1156,
+      "return_pct": 1.7086,
+      "contribution_bps": 0.197
+    },
+    {
+      "name": "Vertex Pharmaceuticals Inc",
+      "ticker": "VRTX",
+      "weight_pct": 0.2081,
+      "return_pct": 0.9412,
+      "contribution_bps": 0.196
+    },
+    {
+      "name": "Comfort Systems Usa Inc",
+      "ticker": "FIX",
+      "weight_pct": 0.065,
+      "return_pct": 2.9639,
+      "contribution_bps": 0.193
+    },
+    {
+      "name": "Coca Cola Co/The",
+      "ticker": "KO",
+      "weight_pct": 0.5729,
+      "return_pct": 0.3323,
+      "contribution_bps": 0.19
+    },
+    {
+      "name": "Stryker Corp",
+      "ticker": "SYK",
+      "weight_pct": 0.1604,
+      "return_pct": 1.1816,
+      "contribution_bps": 0.19
+    },
+    {
+      "name": "Goldman Sachs Group Inc",
+      "ticker": "GS",
+      "weight_pct": 0.3712,
+      "return_pct": 0.5089,
+      "contribution_bps": 0.189
+    },
+    {
+      "name": "Nxp Semiconductors Nv",
+      "ticker": "NXPI",
+      "weight_pct": 0.106,
+      "return_pct": 1.7733,
+      "contribution_bps": 0.188
+    },
+    {
+      "name": "Lockheed Martin Corp",
+      "ticker": "LMT",
+      "weight_pct": 0.1981,
+      "return_pct": 0.9467,
+      "contribution_bps": 0.188
+    },
+    {
+      "name": "American Express Co",
+      "ticker": "AXP",
+      "weight_pct": 0.2491,
+      "return_pct": 0.7493,
+      "contribution_bps": 0.187
+    },
+    {
+      "name": "Csx Corp",
+      "ticker": "CSX",
+      "weight_pct": 0.1417,
+      "return_pct": 1.3,
+      "contribution_bps": 0.184
+    },
+    {
+      "name": "Quanta Services Inc",
+      "ticker": "PWR",
+      "weight_pct": 0.1571,
+      "return_pct": 1.1563,
+      "contribution_bps": 0.182
+    },
+    {
+      "name": "Honeywell Aerospace Inc",
+      "ticker": "HONA",
+      "weight_pct": 0.0853,
+      "return_pct": 2.1095,
+      "contribution_bps": 0.18
+    },
+    {
+      "name": "Sandisk Corp",
+      "ticker": "SNDK",
+      "weight_pct": 0.1559,
+      "return_pct": 1.1293,
+      "contribution_bps": 0.176
+    },
+    {
+      "name": "Trane Technologies Plc",
+      "ticker": "TT",
+      "weight_pct": 0.1362,
+      "return_pct": 1.2895,
+      "contribution_bps": 0.176
+    },
+    {
+      "name": "General Motors Co",
+      "ticker": "GM",
+      "weight_pct": 0.1195,
+      "return_pct": 1.467,
+      "contribution_bps": 0.175
+    },
+    {
+      "name": "Cummins Inc",
+      "ticker": "CMI",
+      "weight_pct": 0.0966,
+      "return_pct": 1.8052,
+      "contribution_bps": 0.174
+    },
+    {
+      "name": "Regeneron Pharmaceuticals",
+      "ticker": "REGN",
+      "weight_pct": 0.1613,
+      "return_pct": 1.0802,
+      "contribution_bps": 0.174
+    },
+    {
+      "name": "Johnson Controls Internation",
+      "ticker": "JCI",
+      "weight_pct": 0.1341,
+      "return_pct": 1.2851,
+      "contribution_bps": 0.172
+    },
+    {
+      "name": "Moderna Inc",
+      "ticker": "MRNA",
+      "weight_pct": 0.1488,
+      "return_pct": 1.1271,
+      "contribution_bps": 0.168
+    },
+    {
+      "name": "Freeport Mcmoran Inc",
+      "ticker": "FCX",
+      "weight_pct": 0.1156,
+      "return_pct": 1.437,
+      "contribution_bps": 0.166
+    },
+    {
+      "name": "Nucor Corp",
+      "ticker": "NUE",
+      "weight_pct": 0.0961,
+      "return_pct": 1.7259,
+      "contribution_bps": 0.166
+    },
+    {
+      "name": "Nextera Energy Inc",
+      "ticker": "NEE",
+      "weight_pct": 0.2762,
+      "return_pct": 0.5901,
+      "contribution_bps": 0.163
+    },
+    {
+      "name": "Pfizer Inc",
+      "ticker": "PFE",
+      "weight_pct": 0.2373,
+      "return_pct": 0.6852,
+      "contribution_bps": 0.163
+    },
+    {
+      "name": "Lumentum Holdings Inc",
+      "ticker": "LITE",
+      "weight_pct": 0.091,
+      "return_pct": 1.7571,
+      "contribution_bps": 0.16
+    },
+    {
+      "name": "Boston Scientific Corp",
+      "ticker": "BSX",
+      "weight_pct": 0.1052,
+      "return_pct": 1.4831,
+      "contribution_bps": 0.156
+    },
+    {
+      "name": "Linde Plc",
+      "ticker": "LIN",
+      "weight_pct": 0.3659,
+      "return_pct": 0.4258,
+      "contribution_bps": 0.156
+    },
+    {
+      "name": "Home Depot Inc",
+      "ticker": "HD",
+      "weight_pct": 0.5229,
+      "return_pct": 0.2935,
+      "contribution_bps": 0.153
+    },
+    {
+      "name": "Fastenal Co",
+      "ticker": "FAST",
+      "weight_pct": 0.093,
+      "return_pct": 1.64,
+      "contribution_bps": 0.153
+    },
+    {
+      "name": "Digital Realty Trust Inc",
+      "ticker": "DLR",
+      "weight_pct": 0.0975,
+      "return_pct": 1.5487,
+      "contribution_bps": 0.151
+    },
+    {
+      "name": "Schwab (Charles) Corp",
+      "ticker": "SCHW",
+      "weight_pct": 0.244,
+      "return_pct": 0.6121,
+      "contribution_bps": 0.149
+    },
+    {
+      "name": "Transdigm Group Inc",
+      "ticker": "TDG",
+      "weight_pct": 0.1105,
+      "return_pct": 1.287,
+      "contribution_bps": 0.142
+    },
+    {
+      "name": "Crh Plc",
+      "ticker": "CRH",
+      "weight_pct": 0.0909,
+      "return_pct": 1.5516,
+      "contribution_bps": 0.141
+    },
+    {
+      "name": "Casey S General Stores Inc",
+      "ticker": "CASY",
+      "weight_pct": 0.0452,
+      "return_pct": 3.0846,
+      "contribution_bps": 0.14
+    },
+    {
+      "name": "Everpure Inc A",
+      "ticker": "P",
+      "weight_pct": 0.072,
+      "return_pct": 1.9184,
+      "contribution_bps": 0.138
+    },
+    {
+      "name": "Martin Marietta Materials",
+      "ticker": "MLM",
+      "weight_pct": 0.0525,
+      "return_pct": 2.6045,
+      "contribution_bps": 0.137
+    },
+    {
+      "name": "Honeywell International Inc",
+      "ticker": "HON",
+      "weight_pct": 0.1153,
+      "return_pct": 1.1828,
+      "contribution_bps": 0.136
+    },
+    {
+      "name": "Cme Group Inc",
+      "ticker": "CME",
+      "weight_pct": 0.1801,
+      "return_pct": 0.7565,
+      "contribution_bps": 0.136
+    },
+    {
+      "name": "Okta Inc",
+      "ticker": "OKTA",
+      "weight_pct": 0.0599,
+      "return_pct": 2.266,
+      "contribution_bps": 0.136
+    },
+    {
+      "name": "Ametek Inc",
+      "ticker": "AME",
+      "weight_pct": 0.0863,
+      "return_pct": 1.5716,
+      "contribution_bps": 0.136
+    },
+    {
+      "name": "Lowe S Cos Inc",
+      "ticker": "LOW",
+      "weight_pct": 0.1926,
+      "return_pct": 0.6924,
+      "contribution_bps": 0.133
+    },
+    {
+      "name": "Fedex Corp",
+      "ticker": "FDX",
+      "weight_pct": 0.1056,
+      "return_pct": 1.2565,
+      "contribution_bps": 0.133
+    },
+    {
+      "name": "Super Micro Computer Inc",
+      "ticker": "SMCI",
+      "weight_pct": 0.0236,
+      "return_pct": 5.4657,
+      "contribution_bps": 0.129
+    },
+    {
+      "name": "Intercontinental Exchange In",
+      "ticker": "ICE",
+      "weight_pct": 0.1585,
+      "return_pct": 0.7884,
+      "contribution_bps": 0.125
+    },
+    {
+      "name": "Delta Air Lines Inc",
+      "ticker": "DAL",
+      "weight_pct": 0.0777,
+      "return_pct": 1.5919,
+      "contribution_bps": 0.124
+    },
+    {
+      "name": "Illinois Tool Works",
+      "ticker": "ITW",
+      "weight_pct": 0.1131,
+      "return_pct": 1.0915,
+      "contribution_bps": 0.123
+    },
+    {
+      "name": "Starbucks Corp",
+      "ticker": "SBUX",
+      "weight_pct": 0.1895,
+      "return_pct": 0.6494,
+      "contribution_bps": 0.123
+    },
+    {
+      "name": "Mondelez International Inc A",
+      "ticker": "MDLZ",
+      "weight_pct": 0.1258,
+      "return_pct": 0.9735,
+      "contribution_bps": 0.122
+    },
+    {
+      "name": "Southwest Airlines Co",
+      "ticker": "LUV",
+      "weight_pct": 0.0322,
+      "return_pct": 3.7636,
+      "contribution_bps": 0.121
+    },
+    {
+      "name": "United Airlines Holdings Inc",
+      "ticker": "UAL",
+      "weight_pct": 0.0542,
+      "return_pct": 2.1807,
+      "contribution_bps": 0.118
+    },
+    {
+      "name": "Equinix Inc",
+      "ticker": "EQIX",
+      "weight_pct": 0.1655,
+      "return_pct": 0.7122,
+      "contribution_bps": 0.118
+    },
+    {
+      "name": "Wabtec Corp",
+      "ticker": "WAB",
+      "weight_pct": 0.0759,
+      "return_pct": 1.5504,
+      "contribution_bps": 0.118
+    },
+    {
+      "name": "Sharkninja Inc",
+      "ticker": "SN",
+      "weight_pct": 0.0311,
+      "return_pct": 3.775,
+      "contribution_bps": 0.117
+    },
+    {
+      "name": "Fiserv Inc",
+      "ticker": "FISV",
+      "weight_pct": 0.0413,
+      "return_pct": 2.784,
+      "contribution_bps": 0.115
+    },
+    {
+      "name": "Mckesson Corp",
+      "ticker": "MCK",
+      "weight_pct": 0.1978,
+      "return_pct": 0.5804,
+      "contribution_bps": 0.115
+    },
+    {
+      "name": "Ferguson Enterprises Inc",
+      "ticker": "FERG",
+      "weight_pct": 0.0729,
+      "return_pct": 1.574,
+      "contribution_bps": 0.115
+    },
+    {
+      "name": "Southern Co/The",
+      "ticker": "SO",
+      "weight_pct": 0.1714,
+      "return_pct": 0.668,
+      "contribution_bps": 0.114
+    },
+    {
+      "name": "Sherwin Williams Co/The",
+      "ticker": "SHW",
+      "weight_pct": 0.1229,
+      "return_pct": 0.9293,
+      "contribution_bps": 0.114
+    },
+    {
+      "name": "Altria Group Inc",
+      "ticker": "MO",
+      "weight_pct": 0.2016,
+      "return_pct": 0.5628,
+      "contribution_bps": 0.113
+    },
+    {
+      "name": "Paypal Holdings Inc",
+      "ticker": "PYPL",
+      "weight_pct": 0.0733,
+      "return_pct": 1.4474,
+      "contribution_bps": 0.106
+    },
+    {
+      "name": "Pepsico Inc",
+      "ticker": "PEP",
+      "weight_pct": 0.3011,
+      "return_pct": 0.352,
+      "contribution_bps": 0.106
+    },
+    {
+      "name": "Mcdonald S Corp",
+      "ticker": "MCD",
+      "weight_pct": 0.3178,
+      "return_pct": 0.3276,
+      "contribution_bps": 0.104
+    },
+    {
+      "name": "Ww Grainger Inc",
+      "ticker": "GWW",
+      "weight_pct": 0.0964,
+      "return_pct": 1.0621,
+      "contribution_bps": 0.102
+    },
+    {
+      "name": "Vulcan Materials Co",
+      "ticker": "VMC",
+      "weight_pct": 0.0567,
+      "return_pct": 1.7993,
+      "contribution_bps": 0.102
+    },
+    {
+      "name": "Thermo Fisher Scientific Inc",
+      "ticker": "TMO",
+      "weight_pct": 0.422,
+      "return_pct": 0.2409,
+      "contribution_bps": 0.102
+    },
+    {
+      "name": "Emcor Group Inc",
+      "ticker": "EME",
+      "weight_pct": 0.047,
+      "return_pct": 2.1344,
+      "contribution_bps": 0.1
+    },
+    {
+      "name": "Kinder Morgan Inc",
+      "ticker": "KMI",
+      "weight_pct": 0.1036,
+      "return_pct": 0.9621,
+      "contribution_bps": 0.1
+    },
+    {
+      "name": "Cardinal Health Inc",
+      "ticker": "CAH",
+      "weight_pct": 0.101,
+      "return_pct": 0.984,
+      "contribution_bps": 0.099
+    },
+    {
+      "name": "Uber Technologies Inc",
+      "ticker": "UBER",
+      "weight_pct": 0.1974,
+      "return_pct": 0.4925,
+      "contribution_bps": 0.097
+    },
+    {
+      "name": "Vivmark Residential",
+      "ticker": "VMRK",
+      "weight_pct": 0.0762,
+      "return_pct": 1.2742,
+      "contribution_bps": 0.097
+    },
+    {
+      "name": "Rockwell Automation Inc",
+      "ticker": "ROK",
+      "weight_pct": 0.0692,
+      "return_pct": 1.3892,
+      "contribution_bps": 0.096
+    },
+    {
+      "name": "Paccar Inc",
+      "ticker": "PCAR",
+      "weight_pct": 0.0878,
+      "return_pct": 1.0939,
+      "contribution_bps": 0.096
+    },
+    {
+      "name": "Constellation Energy",
+      "ticker": "CEG",
+      "weight_pct": 0.1451,
+      "return_pct": 0.6612,
+      "contribution_bps": 0.096
+    },
+    {
+      "name": "S+P Global Inc",
+      "ticker": "SPGI",
+      "weight_pct": 0.2199,
+      "return_pct": 0.4349,
+      "contribution_bps": 0.096
+    },
+    {
+      "name": "Comcast Corp Class A",
+      "ticker": "CMCSA",
+      "weight_pct": 0.1513,
+      "return_pct": 0.6313,
+      "contribution_bps": 0.095
+    },
+    {
+      "name": "United Parcel Service Cl  B",
+      "ticker": "UPS",
+      "weight_pct": 0.1349,
+      "return_pct": 0.6979,
+      "contribution_bps": 0.094
+    },
+    {
+      "name": "Garmin Ltd",
+      "ticker": "GRMN",
+      "weight_pct": 0.0728,
+      "return_pct": 1.2704,
+      "contribution_bps": 0.093
+    },
+    {
+      "name": "Becton Dickinson And Co",
+      "ticker": "BDX",
+      "weight_pct": 0.0899,
+      "return_pct": 1.0119,
+      "contribution_bps": 0.091
+    },
+    {
+      "name": "Capital One Financial Corp",
+      "ticker": "COF",
+      "weight_pct": 0.1621,
+      "return_pct": 0.5592,
+      "contribution_bps": 0.091
+    },
+    {
+      "name": "Gilead Sciences Inc",
+      "ticker": "GILD",
+      "weight_pct": 0.3176,
+      "return_pct": 0.2848,
+      "contribution_bps": 0.09
+    },
+    {
+      "name": "Hubbell Inc",
+      "ticker": "HUBB",
+      "weight_pct": 0.0364,
+      "return_pct": 2.4797,
+      "contribution_bps": 0.09
+    },
+    {
+      "name": "Ventas Inc",
+      "ticker": "VTR",
+      "weight_pct": 0.0761,
+      "return_pct": 1.18,
+      "contribution_bps": 0.09
+    },
+    {
+      "name": "Carrier Global Corp",
+      "ticker": "CARR",
+      "weight_pct": 0.0647,
+      "return_pct": 1.3836,
+      "contribution_bps": 0.09
+    },
+    {
+      "name": "Colgate Palmolive Co",
+      "ticker": "CL",
+      "weight_pct": 0.1199,
+      "return_pct": 0.736,
+      "contribution_bps": 0.088
+    },
+    {
+      "name": "Iron Mountain Inc",
+      "ticker": "IRM",
+      "weight_pct": 0.0536,
+      "return_pct": 1.6431,
+      "contribution_bps": 0.088
+    },
+    {
+      "name": "Duke Energy Corp",
+      "ticker": "DUK",
+      "weight_pct": 0.157,
+      "return_pct": 0.5596,
+      "contribution_bps": 0.088
+    },
+    {
+      "name": "Pnc Financial Services Group",
+      "ticker": "PNC",
+      "weight_pct": 0.1259,
+      "return_pct": 0.6947,
+      "contribution_bps": 0.087
+    },
+    {
+      "name": "Oneok Inc",
+      "ticker": "OKE",
+      "weight_pct": 0.0924,
+      "return_pct": 0.9309,
+      "contribution_bps": 0.086
+    },
+    {
+      "name": "Elevance Health Inc",
+      "ticker": "ELV",
+      "weight_pct": 0.1305,
+      "return_pct": 0.6431,
+      "contribution_bps": 0.084
+    },
+    {
+      "name": "Baker Hughes Co",
+      "ticker": "BKR",
+      "weight_pct": 0.0754,
+      "return_pct": 1.1099,
+      "contribution_bps": 0.084
+    },
+    {
+      "name": "Sysco Holdings Corp",
+      "ticker": "SYY",
+      "weight_pct": 0.0603,
+      "return_pct": 1.3594,
+      "contribution_bps": 0.082
+    },
+    {
+      "name": "Roivant Sciences Ltd",
+      "ticker": "ROIV",
+      "weight_pct": 0.0364,
+      "return_pct": 2.2464,
+      "contribution_bps": 0.082
+    },
+    {
+      "name": "Morgan Stanley",
+      "ticker": "MS",
+      "weight_pct": 0.3152,
+      "return_pct": 0.257,
+      "contribution_bps": 0.081
+    },
+    {
+      "name": "Hca Healthcare Inc",
+      "ticker": "HCA",
+      "weight_pct": 0.114,
+      "return_pct": 0.7058,
+      "contribution_bps": 0.08
+    },
+    {
+      "name": "Ross Stores Inc",
+      "ticker": "ROST",
+      "weight_pct": 0.0986,
+      "return_pct": 0.812,
+      "contribution_bps": 0.08
+    },
+    {
+      "name": "Netapp Inc",
+      "ticker": "NTAP",
+      "weight_pct": 0.0623,
+      "return_pct": 1.2833,
+      "contribution_bps": 0.08
+    },
+    {
+      "name": "Arthur J Gallagher + Co",
+      "ticker": "AJG",
+      "weight_pct": 0.1141,
+      "return_pct": 0.6982,
+      "contribution_bps": 0.08
+    },
+    {
+      "name": "Entergy Corp",
+      "ticker": "ETR",
+      "weight_pct": 0.0791,
+      "return_pct": 1.006,
+      "contribution_bps": 0.08
+    },
+    {
+      "name": "Keurig Dr Pepper Inc",
+      "ticker": "KDP",
+      "weight_pct": 0.0738,
+      "return_pct": 1.0667,
+      "contribution_bps": 0.079
+    },
+    {
+      "name": "On Semiconductor",
+      "ticker": "ON",
+      "weight_pct": 0.042,
+      "return_pct": 1.8513,
+      "contribution_bps": 0.078
+    },
+    {
+      "name": "Metlife Inc",
+      "ticker": "MET",
+      "weight_pct": 0.0757,
+      "return_pct": 1.018,
+      "contribution_bps": 0.077
+    },
+    {
+      "name": "Te Connectivity Plc",
+      "ticker": "TEL",
+      "weight_pct": 0.0984,
+      "return_pct": 0.7762,
+      "contribution_bps": 0.076
+    },
+    {
+      "name": "Ecolab Inc",
+      "ticker": "ECL",
+      "weight_pct": 0.1212,
+      "return_pct": 0.6209,
+      "contribution_bps": 0.075
+    },
+    {
+      "name": "Steel Dynamics Inc",
+      "ticker": "STLD",
+      "weight_pct": 0.0464,
+      "return_pct": 1.6175,
+      "contribution_bps": 0.075
+    },
+    {
+      "name": "Chubb Ltd",
+      "ticker": "CB",
+      "weight_pct": 0.198,
+      "return_pct": 0.3759,
+      "contribution_bps": 0.074
+    },
+    {
+      "name": "Nike Inc  Cl B",
+      "ticker": "NKE",
+      "weight_pct": 0.0623,
+      "return_pct": 1.1956,
+      "contribution_bps": 0.074
+    },
+    {
+      "name": "Fedex Freight Holding Co",
+      "ticker": "FDXF",
+      "weight_pct": 0.0228,
+      "return_pct": 3.1473,
+      "contribution_bps": 0.072
+    },
+    {
+      "name": "Valero Energy Corp",
+      "ticker": "VLO",
+      "weight_pct": 0.1617,
+      "return_pct": 0.4375,
+      "contribution_bps": 0.071
+    },
+    {
+      "name": "Old Dominion Freight Line",
+      "ticker": "ODFL",
+      "weight_pct": 0.0499,
+      "return_pct": 1.403,
+      "contribution_bps": 0.07
+    },
+    {
+      "name": "Zimmer Biomet Holdings Inc",
+      "ticker": "ZBH",
+      "weight_pct": 0.0311,
+      "return_pct": 2.237,
+      "contribution_bps": 0.07
+    },
+    {
+      "name": "Bank Of New York Mellon Corp",
+      "ticker": "BNY",
+      "weight_pct": 0.1501,
+      "return_pct": 0.4622,
+      "contribution_bps": 0.069
+    },
+    {
+      "name": "Waste Management Inc",
+      "ticker": "WM",
+      "weight_pct": 0.1395,
+      "return_pct": 0.4837,
+      "contribution_bps": 0.067
+    },
+    {
+      "name": "Resmed Inc",
+      "ticker": "RMD",
+      "weight_pct": 0.0533,
+      "return_pct": 1.2647,
+      "contribution_bps": 0.067
+    },
+    {
+      "name": "Jabil Inc",
+      "ticker": "JBL",
+      "weight_pct": 0.0488,
+      "return_pct": 1.3767,
+      "contribution_bps": 0.067
+    },
+    {
+      "name": "Us Bancorp",
+      "ticker": "USB",
+      "weight_pct": 0.1303,
+      "return_pct": 0.5121,
+      "contribution_bps": 0.067
+    },
+    {
+      "name": "O Reilly Automotive Inc",
+      "ticker": "ORLY",
+      "weight_pct": 0.1121,
+      "return_pct": 0.59,
+      "contribution_bps": 0.066
+    },
+    {
+      "name": "Paychex Inc",
+      "ticker": "PAYX",
+      "weight_pct": 0.0556,
+      "return_pct": 1.1872,
+      "contribution_bps": 0.066
+    },
+    {
+      "name": "Public Storage",
+      "ticker": "PSA",
+      "weight_pct": 0.0862,
+      "return_pct": 0.7642,
+      "contribution_bps": 0.066
+    },
+    {
+      "name": "Chevron Corp",
+      "ticker": "CVX",
+      "weight_pct": 0.6493,
+      "return_pct": 0.1008,
+      "contribution_bps": 0.065
+    },
+    {
+      "name": "Dominion Energy Inc",
+      "ticker": "D",
+      "weight_pct": 0.0923,
+      "return_pct": 0.6951,
+      "contribution_bps": 0.064
+    },
+    {
+      "name": "Charter Communications Inc A",
+      "ticker": "CHTR",
+      "weight_pct": 0.0319,
+      "return_pct": 1.9864,
+      "contribution_bps": 0.063
+    },
+    {
+      "name": "Yum  Brands Inc",
+      "ticker": "YUM",
+      "weight_pct": 0.0699,
+      "return_pct": 0.8765,
+      "contribution_bps": 0.061
+    },
+    {
+      "name": "Teradyne Inc",
+      "ticker": "TER",
+      "weight_pct": 0.0554,
+      "return_pct": 1.1031,
+      "contribution_bps": 0.061
+    },
+    {
+      "name": "Microchip Technology Inc",
+      "ticker": "MCHP",
+      "weight_pct": 0.0569,
+      "return_pct": 1.0735,
+      "contribution_bps": 0.061
+    },
+    {
+      "name": "Lululemon Athletica Inc",
+      "ticker": "LULU",
+      "weight_pct": 0.0148,
+      "return_pct": 4.0999,
+      "contribution_bps": 0.061
+    },
+    {
+      "name": "Ingersoll Rand Inc",
+      "ticker": "IR",
+      "weight_pct": 0.0458,
+      "return_pct": 1.3077,
+      "contribution_bps": 0.06
+    },
+    {
+      "name": "Cbre Group Inc   A",
+      "ticker": "CBRE",
+      "weight_pct": 0.0615,
+      "return_pct": 0.9675,
+      "contribution_bps": 0.059
+    },
+    {
+      "name": "Public Service Enterprise Gp",
+      "ticker": "PEG",
+      "weight_pct": 0.0589,
+      "return_pct": 0.9962,
+      "contribution_bps": 0.059
+    },
+    {
+      "name": "Allstate Corp",
+      "ticker": "ALL",
+      "weight_pct": 0.1018,
+      "return_pct": 0.5666,
+      "contribution_bps": 0.058
+    },
+    {
+      "name": "Biogen Inc",
+      "ticker": "BIIB",
+      "weight_pct": 0.0699,
+      "return_pct": 0.8183,
+      "contribution_bps": 0.057
+    },
+    {
+      "name": "Estee Lauder Companies Cl A",
+      "ticker": "EL",
+      "weight_pct": 0.0406,
+      "return_pct": 1.4008,
+      "contribution_bps": 0.057
+    },
+    {
+      "name": "Robinhood Markets Inc   A",
+      "ticker": "HOOD",
+      "weight_pct": 0.0946,
+      "return_pct": 0.5975,
+      "contribution_bps": 0.057
+    },
+    {
+      "name": "Echostar Corp A",
+      "ticker": "ECHO",
+      "weight_pct": 0.0221,
+      "return_pct": 2.5577,
+      "contribution_bps": 0.056
+    },
+    {
+      "name": "American Electric Power",
+      "ticker": "AEP",
+      "weight_pct": 0.1078,
+      "return_pct": 0.5208,
+      "contribution_bps": 0.056
+    },
+    {
+      "name": "Ciena Corp",
+      "ticker": "CIEN",
+      "weight_pct": 0.061,
+      "return_pct": 0.8898,
+      "contribution_bps": 0.054
+    },
+    {
+      "name": "Carvana Co",
+      "ticker": "CVNA",
+      "weight_pct": 0.0929,
+      "return_pct": 0.5801,
+      "contribution_bps": 0.054
+    },
+    {
+      "name": "International Paper Co",
+      "ticker": "IP",
+      "weight_pct": 0.0243,
+      "return_pct": 2.1784,
+      "contribution_bps": 0.053
+    },
+    {
+      "name": "3M Co",
+      "ticker": "MMM",
+      "weight_pct": 0.1515,
+      "return_pct": 0.3408,
+      "contribution_bps": 0.052
+    },
+    {
+      "name": "Williams Cos Inc",
+      "ticker": "WMB",
+      "weight_pct": 0.1459,
+      "return_pct": 0.3534,
+      "contribution_bps": 0.052
+    },
+    {
+      "name": "State Street Corp",
+      "ticker": "STT",
+      "weight_pct": 0.0675,
+      "return_pct": 0.7548,
+      "contribution_bps": 0.051
+    },
+    {
+      "name": "American International Group",
+      "ticker": "AIG",
+      "weight_pct": 0.0624,
+      "return_pct": 0.804,
+      "contribution_bps": 0.05
+    },
+    {
+      "name": "Vylor Inc",
+      "ticker": "VYLR",
+      "weight_pct": 0.0707,
+      "return_pct": 0.702,
+      "contribution_bps": 0.05
+    },
+    {
+      "name": "Dr Horton Inc",
+      "ticker": "DHI",
+      "weight_pct": 0.0509,
+      "return_pct": 0.9694,
+      "contribution_bps": 0.049
+    },
+    {
+      "name": "The Cigna Group",
+      "ticker": "CI",
+      "weight_pct": 0.1093,
+      "return_pct": 0.4473,
+      "contribution_bps": 0.049
+    },
+    {
+      "name": "Xcel Energy Inc",
+      "ticker": "XEL",
+      "weight_pct": 0.0804,
+      "return_pct": 0.5955,
+      "contribution_bps": 0.048
+    },
+    {
+      "name": "Truist Financial Corp",
+      "ticker": "TFC",
+      "weight_pct": 0.0802,
+      "return_pct": 0.5926,
+      "contribution_bps": 0.048
+    },
+    {
+      "name": "Extra Space Storage Inc",
+      "ticker": "EXR",
+      "weight_pct": 0.0517,
+      "return_pct": 0.9149,
+      "contribution_bps": 0.047
+    },
+    {
+      "name": "Hershey Co/The",
+      "ticker": "HSY",
+      "weight_pct": 0.0393,
+      "return_pct": 1.2003,
+      "contribution_bps": 0.047
+    },
+    {
+      "name": "Medtronic Plc",
+      "ticker": "MDT",
+      "weight_pct": 0.1806,
+      "return_pct": 0.2578,
+      "contribution_bps": 0.047
+    },
+    {
+      "name": "Dte Energy Company",
+      "ticker": "DTE",
+      "weight_pct": 0.0446,
+      "return_pct": 1.0391,
+      "contribution_bps": 0.046
+    },
+    {
+      "name": "Chipotle Mexican Grill Inc",
+      "ticker": "CMG",
+      "weight_pct": 0.0737,
+      "return_pct": 0.6248,
+      "contribution_bps": 0.046
+    },
+    {
+      "name": "Consolidated Edison Inc",
+      "ticker": "ED",
+      "weight_pct": 0.0682,
+      "return_pct": 0.6735,
+      "contribution_bps": 0.046
+    },
+    {
+      "name": "Republic Services Inc",
+      "ticker": "RSG",
+      "weight_pct": 0.0759,
+      "return_pct": 0.6042,
+      "contribution_bps": 0.046
+    },
+    {
+      "name": "Cintas Corp",
+      "ticker": "CTAS",
+      "weight_pct": 0.1215,
+      "return_pct": 0.3656,
+      "contribution_bps": 0.044
+    },
+    {
+      "name": "Tractor Supply Company",
+      "ticker": "TSCO",
+      "weight_pct": 0.0286,
+      "return_pct": 1.5508,
+      "contribution_bps": 0.044
+    },
+    {
+      "name": "Ford Motor Co",
+      "ticker": "F",
+      "weight_pct": 0.078,
+      "return_pct": 0.5591,
+      "contribution_bps": 0.044
+    },
+    {
+      "name": "Kkr + Co Inc",
+      "ticker": "KKR",
+      "weight_pct": 0.1009,
+      "return_pct": 0.432,
+      "contribution_bps": 0.044
+    },
+    {
+      "name": "Cencora Inc",
+      "ticker": "COR",
+      "weight_pct": 0.1088,
+      "return_pct": 0.3978,
+      "contribution_bps": 0.043
+    },
+    {
+      "name": "Flex Ltd",
+      "ticker": "FLEX",
+      "weight_pct": 0.0494,
+      "return_pct": 0.8754,
+      "contribution_bps": 0.043
+    },
+    {
+      "name": "Fifth Third Bancorp",
+      "ticker": "FITB",
+      "weight_pct": 0.067,
+      "return_pct": 0.6441,
+      "contribution_bps": 0.043
+    },
+    {
+      "name": "Prudential Financial Inc",
+      "ticker": "PRU",
+      "weight_pct": 0.0596,
+      "return_pct": 0.723,
+      "contribution_bps": 0.043
+    },
+    {
+      "name": "Cadence Design Sys Inc",
+      "ticker": "CDNS",
+      "weight_pct": 0.1209,
+      "return_pct": 0.3493,
+      "contribution_bps": 0.042
+    },
+    {
+      "name": "Intuit Inc",
+      "ticker": "INTU",
+      "weight_pct": 0.1178,
+      "return_pct": 0.3525,
+      "contribution_bps": 0.042
+    },
+    {
+      "name": "Wec Energy Group Inc",
+      "ticker": "WEC",
+      "weight_pct": 0.0604,
+      "return_pct": 0.6733,
+      "contribution_bps": 0.041
+    },
+    {
+      "name": "Coinbase Global Inc  Class A",
+      "ticker": "COIN",
+      "weight_pct": 0.0344,
+      "return_pct": 1.1846,
+      "contribution_bps": 0.041
+    },
+    {
+      "name": "Simon Property Group Inc",
+      "ticker": "SPG",
+      "weight_pct": 0.1133,
+      "return_pct": 0.3565,
+      "contribution_bps": 0.04
+    },
+    {
+      "name": "Constellation Brands Inc A",
+      "ticker": "STZ",
+      "weight_pct": 0.0314,
+      "return_pct": 1.2865,
+      "contribution_bps": 0.04
+    },
+    {
+      "name": "Synchrony Financial",
+      "ticker": "SYF",
+      "weight_pct": 0.031,
+      "return_pct": 1.2761,
+      "contribution_bps": 0.04
+    },
+    {
+      "name": "Genuine Parts Co",
+      "ticker": "GPC",
+      "weight_pct": 0.0255,
+      "return_pct": 1.5171,
+      "contribution_bps": 0.039
+    },
+    {
+      "name": "Weyerhaeuser Co",
+      "ticker": "WY",
+      "weight_pct": 0.0215,
+      "return_pct": 1.8018,
+      "contribution_bps": 0.039
+    },
+    {
+      "name": "American Tower Corp",
+      "ticker": "AMT",
+      "weight_pct": 0.1476,
+      "return_pct": 0.2591,
+      "contribution_bps": 0.038
+    },
+    {
+      "name": "Tyson Foods Inc Cl A",
+      "ticker": "TSN",
+      "weight_pct": 0.0279,
+      "return_pct": 1.3655,
+      "contribution_bps": 0.038
+    },
+    {
+      "name": "Live Nation Entertainment In",
+      "ticker": "LYV",
+      "weight_pct": 0.0489,
+      "return_pct": 0.7716,
+      "contribution_bps": 0.038
+    },
+    {
+      "name": "Williams Sonoma Inc",
+      "ticker": "WSM",
+      "weight_pct": 0.0328,
+      "return_pct": 1.1459,
+      "contribution_bps": 0.038
+    },
+    {
+      "name": "Ge Healthcare Technology",
+      "ticker": "GEHC",
+      "weight_pct": 0.0563,
+      "return_pct": 0.6621,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "Verisk Analytics Inc",
+      "ticker": "VRSK",
+      "weight_pct": 0.0429,
+      "return_pct": 0.8687,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "Citizens Financial Group",
+      "ticker": "CFG",
+      "weight_pct": 0.0364,
+      "return_pct": 1.0228,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "Domino S Pizza Inc",
+      "ticker": "DPZ",
+      "weight_pct": 0.0192,
+      "return_pct": 1.9254,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "Apollo Global Management Inc",
+      "ticker": "APO",
+      "weight_pct": 0.0863,
+      "return_pct": 0.4254,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "C.H. Robinson Worldwide Inc",
+      "ticker": "CHRW",
+      "weight_pct": 0.0267,
+      "return_pct": 1.3688,
+      "contribution_bps": 0.037
+    },
+    {
+      "name": "Mccormick + Co Non Vtg Shrs",
+      "ticker": "MKC",
+      "weight_pct": 0.0189,
+      "return_pct": 1.9091,
+      "contribution_bps": 0.036
+    },
+    {
+      "name": "Kraft Heinz Co/The",
+      "ticker": "KHC",
+      "weight_pct": 0.0325,
+      "return_pct": 1.0998,
+      "contribution_bps": 0.036
+    },
+    {
+      "name": "Packaging Corp Of America",
+      "ticker": "PKG",
+      "weight_pct": 0.0321,
+      "return_pct": 1.1067,
+      "contribution_bps": 0.035
+    },
+    {
+      "name": "Ameriprise Financial Inc",
+      "ticker": "AMP",
+      "weight_pct": 0.0655,
+      "return_pct": 0.5357,
+      "contribution_bps": 0.035
+    },
+    {
+      "name": "Huntington Bancshares Inc",
+      "ticker": "HBAN",
+      "weight_pct": 0.0424,
+      "return_pct": 0.8283,
+      "contribution_bps": 0.035
+    },
+    {
+      "name": "General Dynamics Corp",
+      "ticker": "GD",
+      "weight_pct": 0.1521,
+      "return_pct": 0.2273,
+      "contribution_bps": 0.035
+    },
+    {
+      "name": "Cvs Health Corp",
+      "ticker": "CVS",
+      "weight_pct": 0.1606,
+      "return_pct": 0.2147,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Insulet Corp",
+      "ticker": "PODD",
+      "weight_pct": 0.0153,
+      "return_pct": 2.249,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Ameren Corporation",
+      "ticker": "AEE",
+      "weight_pct": 0.0475,
+      "return_pct": 0.7234,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Hp Inc",
+      "ticker": "HPQ",
+      "weight_pct": 0.0455,
+      "return_pct": 0.7552,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Textron Inc",
+      "ticker": "TXT",
+      "weight_pct": 0.0219,
+      "return_pct": 1.5656,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Essex Property Trust Inc",
+      "ticker": "ESS",
+      "weight_pct": 0.0281,
+      "return_pct": 1.2149,
+      "contribution_bps": 0.034
+    },
+    {
+      "name": "Eversource Energy",
+      "ticker": "ES",
+      "weight_pct": 0.041,
+      "return_pct": 0.815,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "Copart Inc",
+      "ticker": "CPRT",
+      "weight_pct": 0.0449,
+      "return_pct": 0.7445,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "Generac Holdings Inc",
+      "ticker": "GNRC",
+      "weight_pct": 0.0206,
+      "return_pct": 1.6205,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "Cdw Corp/De",
+      "ticker": "CDW",
+      "weight_pct": 0.0361,
+      "return_pct": 0.9226,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "Charles River Laboratories",
+      "ticker": "CRL",
+      "weight_pct": 0.0265,
+      "return_pct": 1.2486,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "T Mobile Us Inc",
+      "ticker": "TMUS",
+      "weight_pct": 0.1278,
+      "return_pct": 0.2544,
+      "contribution_bps": 0.033
+    },
+    {
+      "name": "Nrg Energy Inc",
+      "ticker": "NRG",
+      "weight_pct": 0.0359,
+      "return_pct": 0.8996,
+      "contribution_bps": 0.032
+    },
+    {
+      "name": "Nasdaq Inc",
+      "ticker": "NDAQ",
+      "weight_pct": 0.0791,
+      "return_pct": 0.4043,
+      "contribution_bps": 0.032
+    },
+    {
+      "name": "Royal Caribbean Cruises Ltd",
+      "ticker": "RCL",
+      "weight_pct": 0.1213,
+      "return_pct": 0.2591,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Kimberly Clark Corp",
+      "ticker": "KMB",
+      "weight_pct": 0.0984,
+      "return_pct": 0.3162,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Mid America Apartment Comm",
+      "ticker": "MAA",
+      "weight_pct": 0.0222,
+      "return_pct": 1.4035,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Dollar Tree Inc",
+      "ticker": "DLTR",
+      "weight_pct": 0.0437,
+      "return_pct": 0.7074,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Jm Smucker Co/The",
+      "ticker": "SJM",
+      "weight_pct": 0.0214,
+      "return_pct": 1.4454,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Aon Plc Class A",
+      "ticker": "AON",
+      "weight_pct": 0.1085,
+      "return_pct": 0.2817,
+      "contribution_bps": 0.031
+    },
+    {
+      "name": "Centerpoint Energy Inc",
+      "ticker": "CNP",
+      "weight_pct": 0.0422,
+      "return_pct": 0.7226,
+      "contribution_bps": 0.03
+    },
+    {
+      "name": "M + T Bank Corp",
+      "ticker": "MTB",
+      "weight_pct": 0.0432,
+      "return_pct": 0.703,
+      "contribution_bps": 0.03
+    },
+    {
+      "name": "Realty Income Corp",
+      "ticker": "O",
+      "weight_pct": 0.0888,
+      "return_pct": 0.3396,
+      "contribution_bps": 0.03
+    },
+    {
+      "name": "Hunt (Jb) Transprt Svcs Inc",
+      "ticker": "JBHT",
+      "weight_pct": 0.0259,
+      "return_pct": 1.1439,
+      "contribution_bps": 0.03
+    },
+    {
+      "name": "Kimco Realty Corp",
+      "ticker": "KIM",
+      "weight_pct": 0.0259,
+      "return_pct": 1.1396,
+      "contribution_bps": 0.03
+    },
+    {
+      "name": "Northern Trust Corp",
+      "ticker": "NTRS",
+      "weight_pct": 0.0444,
+      "return_pct": 0.6593,
+      "contribution_bps": 0.029
+    },
+    {
+      "name": "Amcor Plc",
+      "ticker": "AMCR",
+      "weight_pct": 0.0297,
+      "return_pct": 0.985,
+      "contribution_bps": 0.029
+    },
+    {
+      "name": "Reddit Inc Cl A",
+      "ticker": "RDDT",
+      "weight_pct": 0.0265,
+      "return_pct": 1.0768,
+      "contribution_bps": 0.029
+    },
+    {
+      "name": "F5 Inc",
+      "ticker": "FFIV",
+      "weight_pct": 0.0399,
+      "return_pct": 0.708,
+      "contribution_bps": 0.028
+    },
+    {
+      "name": "Firstenergy Corp",
+      "ticker": "FE",
+      "weight_pct": 0.0373,
+      "return_pct": 0.754,
+      "contribution_bps": 0.028
+    },
+    {
+      "name": "Autozone Inc",
+      "ticker": "AZO",
+      "weight_pct": 0.0757,
+      "return_pct": 0.3679,
+      "contribution_bps": 0.028
+    },
+    {
+      "name": "Phillips 66",
+      "ticker": "PSX",
+      "weight_pct": 0.1555,
+      "return_pct": 0.1791,
+      "contribution_bps": 0.028
+    },
+    {
+      "name": "Hilton Worldwide Holdings In",
+      "ticker": "HLT",
+      "weight_pct": 0.1239,
+      "return_pct": 0.2221,
+      "contribution_bps": 0.028
+    },
+    {
+      "name": "Ball Corp",
+      "ticker": "BALL",
+      "weight_pct": 0.0264,
+      "return_pct": 1.0423,
+      "contribution_bps": 0.027
+    },
+    {
+      "name": "Steris Plc",
+      "ticker": "STE",
+      "weight_pct": 0.0383,
+      "return_pct": 0.6833,
+      "contribution_bps": 0.026
+    },
+    {
+      "name": "Invitation Homes Inc",
+      "ticker": "INVH",
+      "weight_pct": 0.0228,
+      "return_pct": 1.1297,
+      "contribution_bps": 0.026
+    },
+    {
+      "name": "Slb Ltd",
+      "ticker": "SLB",
+      "weight_pct": 0.1083,
+      "return_pct": 0.2377,
+      "contribution_bps": 0.026
+    },
+    {
+      "name": "Northrop Grumman Corp",
+      "ticker": "NOC",
+      "weight_pct": 0.1223,
+      "return_pct": 0.2096,
+      "contribution_bps": 0.026
+    },
+    {
+      "name": "Cms Energy Corp",
+      "ticker": "CMS",
+      "weight_pct": 0.0346,
+      "return_pct": 0.7321,
+      "contribution_bps": 0.025
+    },
+    {
+      "name": "Brown + Brown Inc",
+      "ticker": "BRO",
+      "weight_pct": 0.0328,
+      "return_pct": 0.7724,
+      "contribution_bps": 0.025
+    },
+    {
+      "name": "Snap On Inc",
+      "ticker": "SNA",
+      "weight_pct": 0.0286,
+      "return_pct": 0.8647,
+      "contribution_bps": 0.025
+    },
+    {
+      "name": "Conocophillips",
+      "ticker": "COP",
+      "weight_pct": 0.2536,
+      "return_pct": 0.0961,
+      "contribution_bps": 0.024
+    },
+    {
+      "name": "Udr Inc",
+      "ticker": "UDR",
+      "weight_pct": 0.0171,
+      "return_pct": 1.4156,
+      "contribution_bps": 0.024
+    },
+    {
+      "name": "Otis Worldwide Corp",
+      "ticker": "OTIS",
+      "weight_pct": 0.0427,
+      "return_pct": 0.5657,
+      "contribution_bps": 0.024
+    },
+    {
+      "name": "Ppl Corp",
+      "ticker": "PPL",
+      "weight_pct": 0.0395,
+      "return_pct": 0.6055,
+      "contribution_bps": 0.024
+    },
+    {
+      "name": "Halliburton Co",
+      "ticker": "HAL",
+      "weight_pct": 0.0399,
+      "return_pct": 0.5935,
+      "contribution_bps": 0.024
+    },
+    {
+      "name": "Evergy Inc",
+      "ticker": "EVRG",
+      "weight_pct": 0.0309,
+      "return_pct": 0.7454,
+      "contribution_bps": 0.023
+    },
+    {
+      "name": "Regions Financial Corp",
+      "ticker": "RF",
+      "weight_pct": 0.0325,
+      "return_pct": 0.7034,
+      "contribution_bps": 0.023
+    },
+    {
+      "name": "Stanley Black + Decker Inc",
+      "ticker": "SWK",
+      "weight_pct": 0.0238,
+      "return_pct": 0.9566,
+      "contribution_bps": 0.023
+    },
+    {
+      "name": "Xylem Inc",
+      "ticker": "XYL",
+      "weight_pct": 0.0352,
+      "return_pct": 0.6306,
+      "contribution_bps": 0.022
+    },
+    {
+      "name": "Devon Energy Corp",
+      "ticker": "DVN",
+      "weight_pct": 0.0773,
+      "return_pct": 0.2808,
+      "contribution_bps": 0.022
+    },
+    {
+      "name": "Universal Health Services B",
+      "ticker": "UHS",
+      "weight_pct": 0.0154,
+      "return_pct": 1.39,
+      "contribution_bps": 0.021
+    },
+    {
+      "name": "Boeing Co/The",
+      "ticker": "BA",
+      "weight_pct": 0.2024,
+      "return_pct": 0.1056,
+      "contribution_bps": 0.021
+    },
+    {
+      "name": "Keycorp",
+      "ticker": "KEY",
+      "weight_pct": 0.0255,
+      "return_pct": 0.838,
+      "contribution_bps": 0.021
+    },
+    {
+      "name": "Healthpeak Properties Inc",
+      "ticker": "DOC",
+      "weight_pct": 0.0225,
+      "return_pct": 0.9277,
+      "contribution_bps": 0.021
+    },
+    {
+      "name": "Church + Dwight Co Inc",
+      "ticker": "CHD",
+      "weight_pct": 0.0412,
+      "return_pct": 0.4925,
+      "contribution_bps": 0.02
+    },
+    {
+      "name": "Omnicom Group",
+      "ticker": "OMC",
+      "weight_pct": 0.0388,
+      "return_pct": 0.5165,
+      "contribution_bps": 0.02
+    },
+    {
+      "name": "Camden Property Trust",
+      "ticker": "CPT",
+      "weight_pct": 0.0158,
+      "return_pct": 1.2431,
+      "contribution_bps": 0.02
+    },
+    {
+      "name": "Arch Capital Group Ltd",
+      "ticker": "ACGL",
+      "weight_pct": 0.0524,
+      "return_pct": 0.3627,
+      "contribution_bps": 0.019
+    },
+    {
+      "name": "Everest Group Ltd",
+      "ticker": "EG",
+      "weight_pct": 0.0215,
+      "return_pct": 0.875,
+      "contribution_bps": 0.019
+    },
+    {
+      "name": "Atmos Energy Corp",
+      "ticker": "ATO",
+      "weight_pct": 0.0442,
+      "return_pct": 0.4249,
+      "contribution_bps": 0.019
+    },
+    {
+      "name": "Cboe Global Markets Inc",
+      "ticker": "CBOE",
+      "weight_pct": 0.0614,
+      "return_pct": 0.3011,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Edison International",
+      "ticker": "EIX",
+      "weight_pct": 0.0392,
+      "return_pct": 0.4683,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Jack Henry + Associates Inc",
+      "ticker": "JKHY",
+      "weight_pct": 0.017,
+      "return_pct": 1.0693,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Corpay Inc",
+      "ticker": "CPAY",
+      "weight_pct": 0.0471,
+      "return_pct": 0.3835,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Global Payments Inc",
+      "ticker": "GPN",
+      "weight_pct": 0.0314,
+      "return_pct": 0.5734,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Assurant Inc",
+      "ticker": "AIZ",
+      "weight_pct": 0.0235,
+      "return_pct": 0.7596,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Quest Diagnostics Inc",
+      "ticker": "DGX",
+      "weight_pct": 0.047,
+      "return_pct": 0.3785,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "P G + E Corp",
+      "ticker": "PCG",
+      "weight_pct": 0.0516,
+      "return_pct": 0.3392,
+      "contribution_bps": 0.018
+    },
+    {
+      "name": "Nisource Inc",
+      "ticker": "NI",
+      "weight_pct": 0.0327,
+      "return_pct": 0.5355,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Rollins Inc",
+      "ticker": "ROL",
+      "weight_pct": 0.0177,
+      "return_pct": 0.9755,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Zebra Technologies Corp Cl A",
+      "ticker": "ZBRA",
+      "weight_pct": 0.024,
+      "return_pct": 0.7134,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Lennar Corp A",
+      "ticker": "LEN",
+      "weight_pct": 0.0191,
+      "return_pct": 0.8923,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Ares Management Corp   A",
+      "ticker": "ARES",
+      "weight_pct": 0.0463,
+      "return_pct": 0.3686,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Smurfit Westrock Plc",
+      "ticker": "SW",
+      "weight_pct": 0.0318,
+      "return_pct": 0.5245,
+      "contribution_bps": 0.017
+    },
+    {
+      "name": "Aptiv Plc",
+      "ticker": "APTV",
+      "weight_pct": 0.0119,
+      "return_pct": 1.3583,
+      "contribution_bps": 0.016
+    },
+    {
+      "name": "Avery Dennison Corp",
+      "ticker": "AVY",
+      "weight_pct": 0.0205,
+      "return_pct": 0.778,
+      "contribution_bps": 0.016
+    },
+    {
+      "name": "Jacobs Solutions Inc",
+      "ticker": "J",
+      "weight_pct": 0.0268,
+      "return_pct": 0.5921,
+      "contribution_bps": 0.016
+    },
+    {
+      "name": "Dupont De Nemours Inc",
+      "ticker": "DD",
+      "weight_pct": 0.0316,
+      "return_pct": 0.4854,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Expeditors Intl Wash Inc",
+      "ticker": "EXPD",
+      "weight_pct": 0.0412,
+      "return_pct": 0.3689,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Veralto Corp",
+      "ticker": "VLTO",
+      "weight_pct": 0.0448,
+      "return_pct": 0.3364,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Globe Life Inc",
+      "ticker": "GL",
+      "weight_pct": 0.0169,
+      "return_pct": 0.8607,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Ulta Beauty Inc",
+      "ticker": "ULTA",
+      "weight_pct": 0.0414,
+      "return_pct": 0.352,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Principal Financial Group",
+      "ticker": "PFG",
+      "weight_pct": 0.0301,
+      "return_pct": 0.4823,
+      "contribution_bps": 0.015
+    },
+    {
+      "name": "Revvity Inc",
+      "ticker": "RVTY",
+      "weight_pct": 0.0279,
+      "return_pct": 0.5095,
+      "contribution_bps": 0.014
+    },
+    {
+      "name": "Fortive Corp",
+      "ticker": "FTV",
+      "weight_pct": 0.0304,
+      "return_pct": 0.466,
+      "contribution_bps": 0.014
+    },
+    {
+      "name": "Aflac Inc",
+      "ticker": "AFL",
+      "weight_pct": 0.0803,
+      "return_pct": 0.1738,
+      "contribution_bps": 0.014
+    },
+    {
+      "name": "Raymond James Financial Inc",
+      "ticker": "RJF",
+      "weight_pct": 0.0419,
+      "return_pct": 0.3329,
+      "contribution_bps": 0.014
+    },
+    {
+      "name": "Ppg Industries Inc",
+      "ticker": "PPG",
+      "weight_pct": 0.0406,
+      "return_pct": 0.3372,
+      "contribution_bps": 0.014
+    },
+    {
+      "name": "Bxp Inc",
+      "ticker": "BXP",
+      "weight_pct": 0.0159,
+      "return_pct": 0.8291,
+      "contribution_bps": 0.013
+    },
+    {
+      "name": "Accenture Plc Cl A",
+      "ticker": "ACN",
+      "weight_pct": 0.2096,
+      "return_pct": 0.0626,
+      "contribution_bps": 0.013
+    },
+    {
+      "name": "Iqvia Holdings Inc",
+      "ticker": "IQV",
+      "weight_pct": 0.071,
+      "return_pct": 0.1839,
+      "contribution_bps": 0.013
+    },
+    {
+      "name": "Dexcom Inc",
+      "ticker": "DXCM",
+      "weight_pct": 0.0475,
+      "return_pct": 0.2738,
+      "contribution_bps": 0.013
+    },
+    {
+      "name": "Bristol Myers Squibb Co",
+      "ticker": "BMY",
+      "weight_pct": 0.1817,
+      "return_pct": 0.0713,
+      "contribution_bps": 0.013
+    },
+    {
+      "name": "Msci Inc",
+      "ticker": "MSCI",
+      "weight_pct": 0.0728,
+      "return_pct": 0.1697,
+      "contribution_bps": 0.012
+    },
+    {
+      "name": "Exelon Corp",
+      "ticker": "EXC",
+      "weight_pct": 0.0714,
+      "return_pct": 0.1605,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Apa Corp",
+      "ticker": "APA",
+      "weight_pct": 0.022,
+      "return_pct": 0.5077,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Hormel Foods Corp",
+      "ticker": "HRL",
+      "weight_pct": 0.0085,
+      "return_pct": 1.3143,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Align Technology Inc",
+      "ticker": "ALGN",
+      "weight_pct": 0.0152,
+      "return_pct": 0.7152,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Mgm Resorts International",
+      "ticker": "MGM",
+      "weight_pct": 0.0091,
+      "return_pct": 1.1696,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Davita Inc",
+      "ticker": "DVA",
+      "weight_pct": 0.0086,
+      "return_pct": 1.2157,
+      "contribution_bps": 0.011
+    },
+    {
+      "name": "Solventum Corp",
+      "ticker": "SOLV",
+      "weight_pct": 0.0203,
+      "return_pct": 0.5095,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Ralph Lauren Corp",
+      "ticker": "RL",
+      "weight_pct": 0.0223,
+      "return_pct": 0.4585,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Centene Corp",
+      "ticker": "CNC",
+      "weight_pct": 0.05,
+      "return_pct": 0.2038,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Baxter International Inc",
+      "ticker": "BAX",
+      "weight_pct": 0.0217,
+      "return_pct": 0.4566,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Labcorp Holdings Inc",
+      "ticker": "LH",
+      "weight_pct": 0.0488,
+      "return_pct": 0.2005,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Zoetis Inc",
+      "ticker": "ZTS",
+      "weight_pct": 0.0533,
+      "return_pct": 0.1812,
+      "contribution_bps": 0.01
+    },
+    {
+      "name": "Crown Castle Inc",
+      "ticker": "CCI",
+      "weight_pct": 0.061,
+      "return_pct": 0.1549,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Synopsys Inc",
+      "ticker": "SNPS",
+      "weight_pct": 0.1282,
+      "return_pct": 0.0734,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Nvr Inc",
+      "ticker": "NVR",
+      "weight_pct": 0.019,
+      "return_pct": 0.4935,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Tapestry Inc",
+      "ticker": "TPR",
+      "weight_pct": 0.0382,
+      "return_pct": 0.245,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Interactive Brokers Gro Cl A",
+      "ticker": "IBKR",
+      "weight_pct": 0.0589,
+      "return_pct": 0.1585,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Cincinnati Financial Corp",
+      "ticker": "CINF",
+      "weight_pct": 0.0434,
+      "return_pct": 0.2132,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Loews Corp",
+      "ticker": "L",
+      "weight_pct": 0.0274,
+      "return_pct": 0.333,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Automatic Data Processing",
+      "ticker": "ADP",
+      "weight_pct": 0.1956,
+      "return_pct": 0.0448,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Las Vegas Sands Corp",
+      "ticker": "LVS",
+      "weight_pct": 0.0139,
+      "return_pct": 0.6287,
+      "contribution_bps": 0.009
+    },
+    {
+      "name": "Pultegroup Inc",
+      "ticker": "PHM",
+      "weight_pct": 0.0329,
+      "return_pct": 0.2572,
+      "contribution_bps": 0.008
+    },
+    {
+      "name": "News Corp   Class A",
+      "ticker": "NWSA",
+      "weight_pct": 0.0151,
+      "return_pct": 0.49,
+      "contribution_bps": 0.007
+    },
+    {
+      "name": "Federal Realty Invs Trust",
+      "ticker": "FRT",
+      "weight_pct": 0.0137,
+      "return_pct": 0.5049,
+      "contribution_bps": 0.007
+    },
+    {
+      "name": "Intl Flavors + Fragrances",
+      "ticker": "IFF",
+      "weight_pct": 0.0311,
+      "return_pct": 0.2042,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Dollar General Corp",
+      "ticker": "DG",
+      "weight_pct": 0.0493,
+      "return_pct": 0.121,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Incyte Corp",
+      "ticker": "INCY",
+      "weight_pct": 0.0308,
+      "return_pct": 0.1929,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Waters Corp",
+      "ticker": "WAT",
+      "weight_pct": 0.0751,
+      "return_pct": 0.0789,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Norwegian Cruise Line Holdin",
+      "ticker": "NCLH",
+      "weight_pct": 0.0135,
+      "return_pct": 0.4348,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Willis Towers Watson Plc",
+      "ticker": "WTW",
+      "weight_pct": 0.0511,
+      "return_pct": 0.1144,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Equifax Inc",
+      "ticker": "EFX",
+      "weight_pct": 0.0317,
+      "return_pct": 0.182,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Invesco Ltd",
+      "ticker": "IVZ",
+      "weight_pct": 0.0195,
+      "return_pct": 0.2865,
+      "contribution_bps": 0.006
+    },
+    {
+      "name": "Lennox International Inc",
+      "ticker": "LII",
+      "weight_pct": 0.0173,
+      "return_pct": 0.3161,
+      "contribution_bps": 0.005
+    },
+    {
+      "name": "Brown Forman Corp Class B",
+      "ticker": "BF.B",
+      "weight_pct": 0.0076,
+      "return_pct": 0.6625,
+      "contribution_bps": 0.005
+    },
+    {
+      "name": "Erie Indemnity Company Cl A",
+      "ticker": "ERIE",
+      "weight_pct": 0.0101,
+      "return_pct": 0.4928,
+      "contribution_bps": 0.005
+    },
+    {
+      "name": "Broadridge Financial Solutio",
+      "ticker": "BR",
+      "weight_pct": 0.0353,
+      "return_pct": 0.1373,
+      "contribution_bps": 0.005
+    },
+    {
+      "name": "Moody S Corp",
+      "ticker": "MCO",
+      "weight_pct": 0.1133,
+      "return_pct": 0.0415,
+      "contribution_bps": 0.005
+    },
+    {
+      "name": "News Corp   Class B",
+      "ticker": "NWS",
+      "weight_pct": 0.0058,
+      "return_pct": 0.769,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Kroger Co",
+      "ticker": "KR",
+      "weight_pct": 0.0594,
+      "return_pct": 0.0733,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Sempra",
+      "ticker": "SRE",
+      "weight_pct": 0.0817,
+      "return_pct": 0.0508,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Fidelity National Info Serv",
+      "ticker": "FIS",
+      "weight_pct": 0.0202,
+      "return_pct": 0.2037,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Allegion Plc",
+      "ticker": "ALLE",
+      "weight_pct": 0.0242,
+      "return_pct": 0.1661,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Wr Berkley Corp",
+      "ticker": "WRB",
+      "weight_pct": 0.0265,
+      "return_pct": 0.1489,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Franklin Templeton Inc",
+      "ticker": "BEN",
+      "weight_pct": 0.0147,
+      "return_pct": 0.2567,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Progressive Corp",
+      "ticker": "PGR",
+      "weight_pct": 0.209,
+      "return_pct": 0.0176,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Regency Centers Corp",
+      "ticker": "REG",
+      "weight_pct": 0.0191,
+      "return_pct": 0.1923,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Cooper Cos Inc/The",
+      "ticker": "COO",
+      "weight_pct": 0.0178,
+      "return_pct": 0.2033,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Air Products + Chemicals Inc",
+      "ticker": "APD",
+      "weight_pct": 0.1034,
+      "return_pct": 0.0341,
+      "contribution_bps": 0.004
+    },
+    {
+      "name": "Vici Properties Inc",
+      "ticker": "VICI",
+      "weight_pct": 0.0415,
+      "return_pct": 0.0842,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "Henry Schein Inc",
+      "ticker": "HSIC",
+      "weight_pct": 0.0129,
+      "return_pct": 0.2684,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "Pentair Plc",
+      "ticker": "PNR",
+      "weight_pct": 0.0164,
+      "return_pct": 0.198,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "Smith (A.O.) Corp",
+      "ticker": "AOS",
+      "weight_pct": 0.0105,
+      "return_pct": 0.2948,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "Ptc Inc",
+      "ticker": "PTC",
+      "weight_pct": 0.0338,
+      "return_pct": 0.0866,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "Deckers Outdoor Corp",
+      "ticker": "DECK",
+      "weight_pct": 0.0161,
+      "return_pct": 0.1728,
+      "contribution_bps": 0.003
+    },
+    {
+      "name": "West Pharmaceutical Services",
+      "ticker": "WST",
+      "weight_pct": 0.042,
+      "return_pct": 0.0475,
+      "contribution_bps": 0.002
+    },
+    {
+      "name": "Verisign Inc",
+      "ticker": "VRSN",
+      "weight_pct": 0.0433,
+      "return_pct": 0.0385,
+      "contribution_bps": 0.002
+    },
+    {
+      "name": "Alliant Energy Corp",
+      "ticker": "LNT",
+      "weight_pct": 0.0288,
+      "return_pct": 0.0426,
+      "contribution_bps": 0.001
+    },
+    {
+      "name": "T Rowe Price Group Inc",
+      "ticker": "TROW",
+      "weight_pct": 0.0316,
+      "return_pct": -0.0213,
+      "contribution_bps": -0.001
+    },
+    {
+      "name": "Eog Resources Inc",
+      "ticker": "EOG",
+      "weight_pct": 0.1204,
+      "return_pct": -0.0068,
+      "contribution_bps": -0.001
+    },
+    {
+      "name": "Huntington Ingalls Industrie",
+      "ticker": "HII",
+      "weight_pct": 0.0198,
+      "return_pct": -0.0598,
+      "contribution_bps": -0.001
+    },
+    {
+      "name": "Edwards Lifesciences Corp",
+      "ticker": "EW",
+      "weight_pct": 0.0965,
+      "return_pct": -0.0189,
+      "contribution_bps": -0.002
+    },
+    {
+      "name": "Best Buy Co Inc",
+      "ticker": "BBY",
+      "weight_pct": 0.029,
+      "return_pct": -0.0648,
+      "contribution_bps": -0.002
+    },
+    {
+      "name": "Hasbro Inc",
+      "ticker": "HAS",
+      "weight_pct": 0.0241,
+      "return_pct": -0.093,
+      "contribution_bps": -0.002
+    },
+    {
+      "name": "Tko Group Holdings Inc",
+      "ticker": "TKO",
+      "weight_pct": 0.0211,
+      "return_pct": -0.116,
+      "contribution_bps": -0.002
+    },
+    {
+      "name": "Sba Communications Corp",
+      "ticker": "SBAC",
+      "weight_pct": 0.0313,
+      "return_pct": -0.0793,
+      "contribution_bps": -0.002
+    },
+    {
+      "name": "Darden Restaurants Inc",
+      "ticker": "DRI",
+      "weight_pct": 0.0438,
+      "return_pct": -0.0616,
+      "contribution_bps": -0.003
+    },
+    {
+      "name": "Mettler Toledo International",
+      "ticker": "MTD",
+      "weight_pct": 0.0528,
+      "return_pct": -0.0586,
+      "contribution_bps": -0.003
+    },
+    {
+      "name": "Qnity Electronics Inc",
+      "ticker": "Q",
+      "weight_pct": 0.0364,
+      "return_pct": -0.0914,
+      "contribution_bps": -0.003
+    },
+    {
+      "name": "Leidos Holdings Inc",
+      "ticker": "LDOS",
+      "weight_pct": 0.027,
+      "return_pct": -0.1575,
+      "contribution_bps": -0.004
+    },
+    {
+      "name": "Fair Isaac Corp",
+      "ticker": "FICO",
+      "weight_pct": 0.0214,
+      "return_pct": -0.2489,
+      "contribution_bps": -0.005
+    },
+    {
+      "name": "General Mills Inc",
+      "ticker": "GIS",
+      "weight_pct": 0.0257,
+      "return_pct": -0.2309,
+      "contribution_bps": -0.006
+    },
+    {
+      "name": "Idex Corp",
+      "ticker": "IEX",
+      "weight_pct": 0.0269,
+      "return_pct": -0.2384,
+      "contribution_bps": -0.006
+    },
+    {
+      "name": "Idexx Laboratories Inc",
+      "ticker": "IDXX",
+      "weight_pct": 0.0904,
+      "return_pct": -0.0717,
+      "contribution_bps": -0.006
+    },
+    {
+      "name": "Host Hotels + Resorts Inc",
+      "ticker": "HST",
+      "weight_pct": 0.0262,
+      "return_pct": -0.249,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Texas Pacific Land Corp",
+      "ticker": "TPL",
+      "weight_pct": 0.0257,
+      "return_pct": -0.2568,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Albemarle Corp",
+      "ticker": "ALB",
+      "weight_pct": 0.0155,
+      "return_pct": -0.4463,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Dover Corp",
+      "ticker": "DOV",
+      "weight_pct": 0.0413,
+      "return_pct": -0.1686,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Fox Corp   Class B",
+      "ticker": "FOX",
+      "weight_pct": 0.0139,
+      "return_pct": -0.5048,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Hartford Insurance Group Inc",
+      "ticker": "HIG",
+      "weight_pct": 0.0543,
+      "return_pct": -0.1329,
+      "contribution_bps": -0.007
+    },
+    {
+      "name": "Wynn Resorts Ltd",
+      "ticker": "WYNN",
+      "weight_pct": 0.009,
+      "return_pct": -0.9666,
+      "contribution_bps": -0.009
+    },
+    {
+      "name": "Trimble Inc",
+      "ticker": "TRMB",
+      "weight_pct": 0.0206,
+      "return_pct": -0.4412,
+      "contribution_bps": -0.009
+    },
+    {
+      "name": "Masco Corp",
+      "ticker": "MAS",
+      "weight_pct": 0.0237,
+      "return_pct": -0.4001,
+      "contribution_bps": -0.009
+    },
+    {
+      "name": "Gartner Inc",
+      "ticker": "IT",
+      "weight_pct": 0.0171,
+      "return_pct": -0.5747,
+      "contribution_bps": -0.01
+    },
+    {
+      "name": "Bunge Global Sa",
+      "ticker": "BG",
+      "weight_pct": 0.022,
+      "return_pct": -0.5122,
+      "contribution_bps": -0.011
+    },
+    {
+      "name": "L3Harris Technologies Inc",
+      "ticker": "LHX",
+      "weight_pct": 0.0809,
+      "return_pct": -0.1419,
+      "contribution_bps": -0.011
+    },
+    {
+      "name": "Illumina Inc",
+      "ticker": "ILMN",
+      "weight_pct": 0.0557,
+      "return_pct": -0.2409,
+      "contribution_bps": -0.013
+    },
+    {
+      "name": "Skydance Corp",
+      "ticker": "SKYD",
+      "weight_pct": 0.0075,
+      "return_pct": -1.8519,
+      "contribution_bps": -0.014
+    },
+    {
+      "name": "Nordson Corp",
+      "ticker": "NDSN",
+      "weight_pct": 0.0275,
+      "return_pct": -0.5485,
+      "contribution_bps": -0.015
+    },
+    {
+      "name": "Vistra Corp",
+      "ticker": "VST",
+      "weight_pct": 0.075,
+      "return_pct": -0.2024,
+      "contribution_bps": -0.015
+    },
+    {
+      "name": "Cf Industries Holdings Inc",
+      "ticker": "CF",
+      "weight_pct": 0.0256,
+      "return_pct": -0.6167,
+      "contribution_bps": -0.016
+    },
+    {
+      "name": "Eqt Corp",
+      "ticker": "EQT",
+      "weight_pct": 0.0482,
+      "return_pct": -0.3306,
+      "contribution_bps": -0.016
+    },
+    {
+      "name": "Factset Research Systems Inc",
+      "ticker": "FDS",
+      "weight_pct": 0.0173,
+      "return_pct": -0.9768,
+      "contribution_bps": -0.017
+    },
+    {
+      "name": "Veeva Systems Inc Class A",
+      "ticker": "VEEV",
+      "weight_pct": 0.0647,
+      "return_pct": -0.2747,
+      "contribution_bps": -0.018
+    },
+    {
+      "name": "Target Corp",
+      "ticker": "TGT",
+      "weight_pct": 0.1159,
+      "return_pct": -0.1556,
+      "contribution_bps": -0.018
+    },
+    {
+      "name": "Fox Corp   Class A",
+      "ticker": "FOXA",
+      "weight_pct": 0.0403,
+      "return_pct": -0.4514,
+      "contribution_bps": -0.018
+    },
+    {
+      "name": "Clorox Company",
+      "ticker": "CLX",
+      "weight_pct": 0.0202,
+      "return_pct": -0.9267,
+      "contribution_bps": -0.019
+    },
+    {
+      "name": "Travelers Cos Inc/The",
+      "ticker": "TRV",
+      "weight_pct": 0.1247,
+      "return_pct": -0.1537,
+      "contribution_bps": -0.019
+    },
+    {
+      "name": "Tyler Technologies Inc",
+      "ticker": "TYL",
+      "weight_pct": 0.0239,
+      "return_pct": -0.808,
+      "contribution_bps": -0.019
+    },
+    {
+      "name": "Agilent Technologies Inc",
+      "ticker": "A",
+      "weight_pct": 0.0823,
+      "return_pct": -0.2442,
+      "contribution_bps": -0.02
+    },
+    {
+      "name": "Lyondellbasell Indu Cl A",
+      "ticker": "LYB",
+      "weight_pct": 0.0195,
+      "return_pct": -1.0362,
+      "contribution_bps": -0.02
+    },
+    {
+      "name": "Twilio Inc   A",
+      "ticker": "TWLO",
+      "weight_pct": 0.043,
+      "return_pct": -0.4739,
+      "contribution_bps": -0.02
+    },
+    {
+      "name": "Doordash Inc   A",
+      "ticker": "DASH",
+      "weight_pct": 0.1051,
+      "return_pct": -0.2001,
+      "contribution_bps": -0.021
+    },
+    {
+      "name": "Archer Daniels Midland Co",
+      "ticker": "ADM",
+      "weight_pct": 0.0465,
+      "return_pct": -0.4543,
+      "contribution_bps": -0.021
+    },
+    {
+      "name": "Gen Digital Inc",
+      "ticker": "GEN",
+      "weight_pct": 0.0278,
+      "return_pct": -0.8003,
+      "contribution_bps": -0.022
+    },
+    {
+      "name": "Cognizant Tech Solutions A",
+      "ticker": "CTSH",
+      "weight_pct": 0.0426,
+      "return_pct": -0.5495,
+      "contribution_bps": -0.023
+    },
+    {
+      "name": "Pinnacle West Capital",
+      "ticker": "PNW",
+      "weight_pct": 0.0193,
+      "return_pct": -1.2594,
+      "contribution_bps": -0.024
+    },
+    {
+      "name": "Take Two Interactive Softwre",
+      "ticker": "TTWO",
+      "weight_pct": 0.0592,
+      "return_pct": -0.4194,
+      "contribution_bps": -0.025
+    },
+    {
+      "name": "Akamai Technologies Inc",
+      "ticker": "AKAM",
+      "weight_pct": 0.0271,
+      "return_pct": -0.9276,
+      "contribution_bps": -0.025
+    },
+    {
+      "name": "Expand Energy Corp",
+      "ticker": "EXE",
+      "weight_pct": 0.0313,
+      "return_pct": -0.8034,
+      "contribution_bps": -0.025
+    },
+    {
+      "name": "Skyworks Solutions Inc",
+      "ticker": "SWKS",
+      "weight_pct": 0.0286,
+      "return_pct": -0.9007,
+      "contribution_bps": -0.026
+    },
+    {
+      "name": "Monster Beverage Corp",
+      "ticker": "MNST",
+      "weight_pct": 0.1011,
+      "return_pct": -0.2695,
+      "contribution_bps": -0.027
+    },
+    {
+      "name": "Carnival Corp Ltd",
+      "ticker": "CCL",
+      "weight_pct": 0.0606,
+      "return_pct": -0.4584,
+      "contribution_bps": -0.028
+    },
+    {
+      "name": "First Solar Inc",
+      "ticker": "FSLR",
+      "weight_pct": 0.026,
+      "return_pct": -1.0765,
+      "contribution_bps": -0.028
+    },
+    {
+      "name": "Diamondback Energy Inc",
+      "ticker": "FANG",
+      "weight_pct": 0.0561,
+      "return_pct": -0.5028,
+      "contribution_bps": -0.028
+    },
+    {
+      "name": "Dow Inc",
+      "ticker": "DOW",
+      "weight_pct": 0.0297,
+      "return_pct": -0.9623,
+      "contribution_bps": -0.029
+    },
+    {
+      "name": "Viatris Inc",
+      "ticker": "VTRS",
+      "weight_pct": 0.0359,
+      "return_pct": -0.813,
+      "contribution_bps": -0.029
+    },
+    {
+      "name": "American Water Works Co Inc",
+      "ticker": "AWK",
+      "weight_pct": 0.0483,
+      "return_pct": -0.6265,
+      "contribution_bps": -0.03
+    },
+    {
+      "name": "Block Inc",
+      "ticker": "XYZ",
+      "weight_pct": 0.0641,
+      "return_pct": -0.5251,
+      "contribution_bps": -0.034
+    },
+    {
+      "name": "Targa Resources Corp",
+      "ticker": "TRGP",
+      "weight_pct": 0.1062,
+      "return_pct": -0.365,
+      "contribution_bps": -0.039
+    },
+    {
+      "name": "Godaddy Inc   Class A",
+      "ticker": "GDDY",
+      "weight_pct": 0.0202,
+      "return_pct": -2.0103,
+      "contribution_bps": -0.041
+    },
+    {
+      "name": "Teledyne Technologies Inc",
+      "ticker": "TDY",
+      "weight_pct": 0.0494,
+      "return_pct": -0.8862,
+      "contribution_bps": -0.044
+    },
+    {
+      "name": "Marriott International  Cl A",
+      "ticker": "MAR",
+      "weight_pct": 0.1341,
+      "return_pct": -0.3421,
+      "contribution_bps": -0.046
+    },
+    {
+      "name": "Motorola Solutions Inc",
+      "ticker": "MSI",
+      "weight_pct": 0.1485,
+      "return_pct": -0.3125,
+      "contribution_bps": -0.046
+    },
+    {
+      "name": "Applovin Corp Class A",
+      "ticker": "APP",
+      "weight_pct": 0.2116,
+      "return_pct": -0.2231,
+      "contribution_bps": -0.047
+    },
+    {
+      "name": "Rocket Cos Inc Class A",
+      "ticker": "RKT",
+      "weight_pct": 0.0243,
+      "return_pct": -2.0408,
+      "contribution_bps": -0.05
+    },
+    {
+      "name": "Costar Group Inc",
+      "ticker": "CSGP",
+      "weight_pct": 0.0205,
+      "return_pct": -2.4572,
+      "contribution_bps": -0.05
+    },
+    {
+      "name": "Occidental Petroleum Corp",
+      "ticker": "OXY",
+      "weight_pct": 0.0605,
+      "return_pct": -0.8402,
+      "contribution_bps": -0.051
+    },
+    {
+      "name": "Adobe Inc",
+      "ticker": "ADBE",
+      "weight_pct": 0.1271,
+      "return_pct": -0.4031,
+      "contribution_bps": -0.051
+    },
+    {
+      "name": "Keysight Technologies In",
+      "ticker": "KEYS",
+      "weight_pct": 0.0852,
+      "return_pct": -0.7046,
+      "contribution_bps": -0.06
+    },
+    {
+      "name": "Cheniere Energy Inc",
+      "ticker": "LNG",
+      "weight_pct": 0.1009,
+      "return_pct": -0.6293,
+      "contribution_bps": -0.063
+    },
+    {
+      "name": "Datadog Inc   Class A",
+      "ticker": "DDOG",
+      "weight_pct": 0.1051,
+      "return_pct": -0.6363,
+      "contribution_bps": -0.067
+    },
+    {
+      "name": "Airbnb Inc Class A",
+      "ticker": "ABNB",
+      "weight_pct": 0.1243,
+      "return_pct": -0.5471,
+      "contribution_bps": -0.068
+    },
+    {
+      "name": "Oracle Corp",
+      "ticker": "ORCL",
+      "weight_pct": 0.3678,
+      "return_pct": -0.2033,
+      "contribution_bps": -0.075
+    },
+    {
+      "name": "Danaher Corp",
+      "ticker": "DHR",
+      "weight_pct": 0.2357,
+      "return_pct": -0.3327,
+      "contribution_bps": -0.078
+    },
+    {
+      "name": "Workday Inc Class A",
+      "ticker": "WDAY",
+      "weight_pct": 0.0514,
+      "return_pct": -1.5305,
+      "contribution_bps": -0.079
+    },
+    {
+      "name": "Costco Wholesale Corp",
+      "ticker": "COST",
+      "weight_pct": 0.7363,
+      "return_pct": -0.1079,
+      "contribution_bps": -0.079
+    },
+    {
+      "name": "Blackstone Inc",
+      "ticker": "BX",
+      "weight_pct": 0.1361,
+      "return_pct": -0.6301,
+      "contribution_bps": -0.086
+    },
+    {
+      "name": "Roper Technologies Inc",
+      "ticker": "ROP",
+      "weight_pct": 0.071,
+      "return_pct": -1.3648,
+      "contribution_bps": -0.097
+    },
+    {
+      "name": "Intl Business Machines Corp",
+      "ticker": "IBM",
+      "weight_pct": 0.4209,
+      "return_pct": -0.2422,
+      "contribution_bps": -0.102
+    },
+    {
+      "name": "Axon Enterprise Inc",
+      "ticker": "AXON",
+      "weight_pct": 0.0557,
+      "return_pct": -1.8658,
+      "contribution_bps": -0.104
+    },
+    {
+      "name": "Marathon Petroleum Corp",
+      "ticker": "MPC",
+      "weight_pct": 0.1586,
+      "return_pct": -0.6835,
+      "contribution_bps": -0.108
+    },
+    {
+      "name": "Expedia Group Inc",
+      "ticker": "EXPE",
+      "weight_pct": 0.0429,
+      "return_pct": -2.5463,
+      "contribution_bps": -0.109
+    },
+    {
+      "name": "Salesforce Inc",
+      "ticker": "CRM",
+      "weight_pct": 0.2019,
+      "return_pct": -0.5753,
+      "contribution_bps": -0.116
+    },
+    {
+      "name": "Servicenow Inc",
+      "ticker": "NOW",
+      "weight_pct": 0.1299,
+      "return_pct": -1.0393,
+      "contribution_bps": -0.135
+    },
+    {
+      "name": "Autodesk Inc",
+      "ticker": "ADSK",
+      "weight_pct": 0.073,
+      "return_pct": -1.9626,
+      "contribution_bps": -0.143
+    },
+    {
+      "name": "Ebay Inc",
+      "ticker": "EBAY",
+      "weight_pct": 0.0634,
+      "return_pct": -2.7984,
+      "contribution_bps": -0.177
+    },
+    {
+      "name": "Booking Holdings Inc",
+      "ticker": "BKNG",
+      "weight_pct": 0.1803,
+      "return_pct": -1.0535,
+      "contribution_bps": -0.19
+    },
+    {
+      "name": "Alphabet Inc Cl C",
+      "ticker": "GOOG",
+      "weight_pct": 2.1765,
+      "return_pct": -0.1818,
+      "contribution_bps": -0.396
+    },
+    {
+      "name": "Alphabet Inc Cl A",
+      "ticker": "GOOGL",
+      "weight_pct": 2.7074,
+      "return_pct": -0.1725,
+      "contribution_bps": -0.467
+    },
+    {
+      "name": "Micron Technology Inc",
+      "ticker": "MU",
+      "weight_pct": 1.3888,
+      "return_pct": -0.3734,
+      "contribution_bps": -0.519
+    },
+    {
+      "name": "Meta Platforms Inc Class A",
+      "ticker": "META",
+      "weight_pct": 2.5711,
+      "return_pct": -0.2486,
+      "contribution_bps": -0.639
     }
   ],
   "method": {
